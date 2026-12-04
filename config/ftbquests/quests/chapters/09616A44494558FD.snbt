@@ -1,0 +1,483 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	default_quest_size: 1.6d
+	filename: "09616A44494558FD"
+	group: ""
+	icon: "aether:present"
+	id: "09616A44494558FD"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["68E28A68DF2D19CF"]
+			icon: "angelring:angel_ring"
+			id: "3FEFE4E27732058C"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "2D0F4AA078E78281"
+				item: "odventure:diamond_ring_material"
+				type: "item"
+			}]
+			size: 1.6d
+			tasks: [
+				{
+					id: "5F6A0C66E7964634"
+					title: "简单模式"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "2714BE9DAE3EEA6C"
+					item: "minecraft:rotten_flesh"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6220A044A9D88A61"
+					item: "minecraft:bone"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "4A71AD461081AC0A"
+					item: "minecraft:gunpowder"
+					type: "item"
+				}
+			]
+			title: "简单飞行"
+			x: -1.6d
+			y: -1.6d
+		}
+		{
+			dependencies: ["68E28A68DF2D19CF"]
+			description: [""]
+			icon: "toms_storage:ts.inventory_connector"
+			id: "4819C7544AA382CB"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "221CD579BBBBF252"
+					item: "toms_storage:ts.inventory_connector"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54A22AEF2C0DDCF2"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			size: 1.6d
+			tasks: [
+				{
+					id: "545E6F16BC135106"
+					title: "简单开局存储"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "71F8D056A699AAB8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:chests"
+						}
+					}
+					title: "Any #forge:chests"
+					type: "item"
+				}
+			]
+			title: "简单开局存储"
+			x: -1.6d
+			y: 1.6d
+		}
+		{
+			dependencies: ["68E28A68DF2D19CF"]
+			icon: "refinedstorage:creative_controller"
+			id: "797E3554E1FAA3A6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "07B5E4E12E507071"
+					item: "refinedstorage:creative_controller"
+					type: "item"
+				}
+				{
+					id: "256288AE73DB7254"
+					item: "refinedstorage:disk_drive"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "68E89EE14E23745E"
+					item: "refinedstorage:64k_storage_disk"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "3C4F900A22EBCB30"
+					item: "refinedstorage:4096k_fluid_storage_disk"
+					type: "item"
+				}
+				{
+					id: "618D1ED6B31A1080"
+					item: "refinedstorage:crafting_grid"
+					type: "item"
+				}
+				{
+					id: "241D6026EA887E72"
+					item: "refinedstorage:fluid_grid"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "350D1D4203A65FCC"
+					item: "refinedstorage:cable"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4A853CDA8B7706E3"
+					item: "refinedstorage:crafter"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "65BF94C925AD1D66"
+					item: "refinedstorage:interface"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "3CEAA3AA43FD1C24"
+					item: "refinedstorage:fluid_interface"
+					type: "item"
+				}
+				{
+					id: "01C2E2C980E8C473"
+					item: "refinedstorage:crafter_manager"
+					type: "item"
+				}
+				{
+					id: "06EDBA76DC5F3EFE"
+					item: "refinedstorage:crafting_monitor"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "54AE7D12D29E5E7A"
+					item: "refinedstorage:network_transmitter"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "46C561C3D42760BE"
+					item: "refinedstorage:network_receiver"
+					type: "item"
+				}
+				{
+					id: "6315749543B38D20"
+					item: "refinedstorage:network_card"
+					type: "item"
+				}
+				{
+					id: "6BC6B11C51222A12"
+					item: "refinedstorage:wireless_transmitter"
+					type: "item"
+				}
+				{
+					id: "19537B3F76BCA2A3"
+					item: "rsinfinitybooster:infinity_card"
+					type: "item"
+				}
+				{
+					id: "3E6F5E8C0697B0A9"
+					item: "rsinfinitybooster:dimension_card"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "0EC2B3DD6DD99E98"
+					item: "refinedstorage:controller"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6E09FCF5B881CEF2"
+					title: "RS大礼包"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "68E3B78D377A2884"
+					item: "refinedstorage:quartz_enriched_iron_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "7F18770551AFA46F"
+					item: "minecraft:quartz_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0ED05E4E265508CB"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "38ED78B35BA4117E"
+					item: "minecraft:gold_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "6C484D934E05E98F"
+					item: "minecraft:diamond_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "22F20AB5E62DFFCD"
+					item: "minecraft:slime_block"
+					type: "item"
+				}
+				{
+					id: "3E61905F6993F0D7"
+					item: "minecraft:copper_block"
+					type: "item"
+				}
+			]
+			title: "RS大礼包"
+			x: 1.6d
+			y: 1.6d
+		}
+		{
+			description: [
+				"本章节适合&e多周目玩家/熟练玩家&r，可以助你缩短前期流程。"
+				""
+				"&e不建议对模组不够熟悉的玩家选择。&r"
+				""
+				"本章任务均为可选任务，可按自己的需要进行选择。"
+			]
+			id: "68E28A68DF2D19CF"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "54981BBBC7AC0547"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3B681EE4C90312B2"
+				type: "checkmark"
+			}]
+			title: "开局豪礼"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["68E28A68DF2D19CF"]
+			icon: "ae2:mysterious_cube"
+			id: "22C81DB8612265D6"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "793A9B51702AF813"
+					item: "ae2:fluix_smart_cable"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4F8ADD8F047D03A8"
+					item: "ae2:fluix_smart_dense_cable"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "237F8AF2D3B31160"
+					item: "ae2:controller"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7020C69DB0DEDF57"
+					item: "ae2:terminal"
+					type: "item"
+				}
+				{
+					id: "25F310830D3A095C"
+					item: "ae2:crafting_terminal"
+					type: "item"
+				}
+				{
+					id: "3D6A54DE3E1B3D7D"
+					item: "ae2:pattern_access_terminal"
+					type: "item"
+				}
+				{
+					id: "060A5C8BF33707D6"
+					item: "ae2:pattern_encoding_terminal"
+					type: "item"
+				}
+				{
+					id: "025D681D91319138"
+					item: "ae2:wireless_access_point"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5EFCD1287FB145FE"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					id: "1533F8BD9DA5E5A9"
+					item: "ae2:io_port"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "08EC3F82EEA87552"
+					item: {
+						Count: 1
+						id: "ae2:item_storage_cell_256k"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 2
+					id: "2BAACE6008894853"
+					item: {
+						Count: 1
+						id: "ae2:fluid_storage_cell_256k"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 16
+					id: "51318FD2CA019BB9"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "40F4B9A96C0FACBF"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+				{
+					id: "59F2DD4A6E05FEBB"
+					item: "aeinfinitybooster:infinity_card"
+					type: "item"
+				}
+				{
+					id: "2EBFC5039815CC32"
+					item: "aeinfinitybooster:dimension_card"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4784DDB30F792D97"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "666A09E519F52C9B"
+					item: "ae2:molecular_assembler"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "25B8A5E6EB8EB9D6"
+					item: "ae2:interface"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4D2AA2D499199882"
+					item: "ae2:flawed_budding_quartz"
+					type: "item"
+				}
+				{
+					id: "2A31D886D0DEAC83"
+					item: "ae2wtlib:quantum_bridge_card"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "70EBDEFC65BD3363"
+					item: "ae2:crystal_resonance_generator"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "0771F14B5805698B"
+					title: "AE大礼包"
+					type: "checkmark"
+				}
+				{
+					consume_items: true
+					id: "069FD85975089AA9"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0FC13FE9CF5D6EFA"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "23757B49CEC9663C"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "0A4CB7EACB4FBD9F"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "67B76F329F97BFEA"
+					item: "ae2:quartz_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "626D8BAD0A19D928"
+					item: "ae2:fluix_block"
+					type: "item"
+				}
+				{
+					consume_items: true
+					id: "62B5237B1E3E89C9"
+					item: "minecraft:slime_block"
+					type: "item"
+				}
+			]
+			x: 1.6d
+			y: -1.6d
+		}
+	]
+	title: "豪礼"
+}

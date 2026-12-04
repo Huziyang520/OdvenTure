@@ -1,0 +1,3334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shoucangguan"
+	group: "66EAA9D54FB968A2"
+	icon: "ringsofascension:ring_flight"
+	id: "089E5F57D137C69C"
+	images: [
+		{
+			height: 3.0d
+			image: "relics:item/magma_walker_fire"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 9.226190476190482d
+			y: 0.6190476190475991d
+		}
+		{
+			height: 3.0d
+			image: "relics:textures/entities/experience/relics/relic_experience_5.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 13.583333333333343d
+			y: 0.8333333333333144d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "15536B3ADF84BEFC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C40AE8C9A82415A"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5D5B05E5D83FA383"
+				item: "artifacts:digging_claws"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			id: "678902E218489995"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11EF32C18A1E8442"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "square"
+			tasks: [{
+				id: "3E700C20DD522413"
+				item: "artifacts:night_vision_goggles"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -1.5d
+		}
+		{
+			description: [
+				"奇异饰品：地下会刷新营地，营地的箱子可能是宝箱怪。击杀宝箱怪一定会掉落一个饰品。"
+				""
+				"Relics：遗物技能按住Alt预览技能，滑动滚轮选择，再次左键使用（默认按键）。"
+			]
+			id: "15ED5AC4B7D7CF82"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "60625D1715432BB3"
+				item: "minecraft:golden_carrot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1BD1208E9A417FA7"
+				title: "收藏馆"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "16395ECCCEEBC8D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A5975173425C701"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "76C9047F9874E52E"
+				item: "artifacts:umbrella"
+				type: "item"
+			}]
+			x: -22.0d
+			y: -1.0d
+		}
+		{
+			id: "7C8A49856847E040"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2B5659E665E6916D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5A538C624EBFB00D"
+				item: "artifacts:everlasting_beef"
+				type: "item"
+			}]
+			x: -22.0d
+			y: 0.5d
+		}
+		{
+			id: "3A4CFCE39949D837"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7BE4A72B1C4C30CE"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "12B16766316E0D97"
+				item: "artifacts:plastic_drinking_hat"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -3.0d
+		}
+		{
+			id: "31A5D4FC3EE4B3F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2BC37CA5D393A314"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "328AA482B6CBACF0"
+				item: "artifacts:novelty_drinking_hat"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -3.0d
+		}
+		{
+			id: "665D6CEFD3D64D5D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "066459D1ADBBAAD4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1300DA928D6EB7B5"
+				item: "artifacts:snorkel"
+				type: "item"
+			}]
+			x: -9.5d
+			y: -1.5d
+		}
+		{
+			id: "69C1567A608D205B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "00D71EE1051D2DA2"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "31E5D531CDACB738"
+				item: "artifacts:villager_hat"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			id: "5773BFCE677EA48B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "49D2B3F2A5CE9ADF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "58E790F5A72BFC24"
+				item: "artifacts:superstitious_hat"
+				type: "item"
+			}]
+			x: -12.5d
+			y: -3.0d
+		}
+		{
+			id: "1C0EA23EB907A17F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "50D345C94F25944F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "28BB8FB4327919BF"
+				item: "artifacts:cowboy_hat"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -3.0d
+		}
+		{
+			id: "05B8E74123377938"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "611B907A2BFF9DE4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4F1E4272E8A03A96"
+				item: "artifacts:anglers_hat"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			id: "660D7790A7B1347F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "38676D9C01CDCC2A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "7BE80B262E910DCA"
+				item: "artifacts:lucky_scarf"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -4.5d
+		}
+		{
+			id: "6676C3AF63180144"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "18C25039AEF285F3"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4459A219F0BF584C"
+				item: "artifacts:scarf_of_invisibility"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -3.0d
+		}
+		{
+			id: "7C35126BC51346E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0CF3BE76D7812615"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "135C6FF28BB0E7D5"
+				item: "artifacts:cross_necklace"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -4.5d
+		}
+		{
+			id: "1A0279FCEF3316E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F3CE710B871A4BA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "23991898D7F85987"
+				item: "artifacts:panic_necklace"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -3.0d
+		}
+		{
+			id: "6A2F73185FE5CA0F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "553F5247F660E809"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4E9D503070F1F112"
+				item: "artifacts:shock_pendant"
+				type: "item"
+			}]
+			x: -20.0d
+			y: -3.0d
+		}
+		{
+			id: "3B4479B634CC2073"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6D97A7E7803E6270"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "37751D952A63A28D"
+				item: "artifacts:flame_pendant"
+				type: "item"
+			}]
+			x: -20.0d
+			y: -4.5d
+		}
+		{
+			id: "659150338F334E3F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "047BB865C1FFB1E8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1E796DD31F04B86E"
+				item: "artifacts:thorn_pendant"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -4.5d
+		}
+		{
+			id: "598584367F120C26"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A7E1D05DD32BB1D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "054602294C47AC35"
+				item: "artifacts:charm_of_sinking"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -3.0d
+		}
+		{
+			id: "14B6079B86262A5F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "75D8BCFB727D092A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "274102F4FDFF08CF"
+				item: "artifacts:cloud_in_a_bottle"
+				type: "item"
+			}]
+			x: -18.5d
+			y: -1.0d
+		}
+		{
+			id: "4F76779E0AB2D5D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01F8C3361CB0C109"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4795CA68A172E164"
+				item: "artifacts:obsidian_skull"
+				type: "item"
+			}]
+			x: -17.0d
+			y: -1.0d
+		}
+		{
+			id: "3D31B7F9511FFBB5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27BC2A534084D4E4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "39E2910F6BF18F83"
+				item: "artifacts:antidote_vessel"
+				type: "item"
+			}]
+			x: -15.5d
+			y: 0.5d
+		}
+		{
+			id: "44C8F0FC2328F95A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "48C97B96A83ECE61"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3A5A7DABAE5028F3"
+				item: "artifacts:universal_attractor"
+				type: "item"
+			}]
+			x: -18.5d
+			y: 0.5d
+		}
+		{
+			id: "387BA77AAAC7B6EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5FB89518C6778BA5"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "148B39864D82EB38"
+				item: "artifacts:crystal_heart"
+				type: "item"
+			}]
+			x: -20.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["65D0E60EB592EB8F"]
+			description: [
+				"“&6潭中鱼可百许头，皆若空游无所依。&r”"
+				""
+				"前期廉价的飞行方式，可堪一用。"
+			]
+			id: "45B3F612F0D41038"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "744546966C62E6A1"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "179AE18B8B6C6A72"
+					item: "artifacts:helium_flamingo"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "6CAE34F22D490FD2"
+				item: "artifacts:helium_flamingo"
+				type: "item"
+			}]
+			x: -15.5d
+			y: -1.0d
+		}
+		{
+			id: "2AAA1A4B6F345AF9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0273ABB2E0831603"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "48834214663DFAAA"
+				item: "artifacts:chorus_totem"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 0.5d
+		}
+		{
+			id: "346541EB8B3EF089"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3AA13420D2E8E3A0"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "176FFBF986A9A70C"
+				item: "artifacts:feral_claws"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			id: "1055C1B784747E53"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11ED4704657C0F9F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0BAD82698AB74220"
+				item: "artifacts:power_glove"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.5d
+		}
+		{
+			id: "7B679A4D85A63D4D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "057FBEE9BA8691C1"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "6AA9F93DBC02122E"
+				item: "artifacts:fire_gauntlet"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 2.0d
+		}
+		{
+			id: "679869FDAF024F45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "37B985F2B9289EAA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4A5939F01E4A0635"
+				item: "artifacts:pocket_piston"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 3.5d
+		}
+		{
+			id: "41AFE148DD5AD958"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1357B51A0C0920F8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2E9982FDAC9547D1"
+				item: "artifacts:vampiric_glove"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 3.5d
+		}
+		{
+			id: "3F74BA3FBE44185D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01194E773B74E10E"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1D1FDFA8DAC281B0"
+				item: "artifacts:golden_hook"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.5d
+		}
+		{
+			id: "3F3A975F3B04F18A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56A1070A721025F4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "63A338087FAB66C2"
+				item: "artifacts:onion_ring"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"跟暮色森林的炽铁镐不太一样。。。"
+				""
+				"不可以将挖下来的下界石英熔炼成硅。"
+			]
+			id: "5A9EA03AB72DC4BE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7AF8D74DB33CE057"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "square"
+			tasks: [{
+				id: "2B43C2FD5F2C305D"
+				item: "artifacts:pickaxe_heater"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			id: "167FF18E307B2220"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "60AF393F4860A3DF"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0814E56CDB6B7DEE"
+				item: "artifacts:aqua_dashers"
+				type: "item"
+			}]
+			x: -18.5d
+			y: 4.0d
+		}
+		{
+			id: "297090F98AC488DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5FE9329B679938C8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "01B211CF1DD51F6E"
+				item: "artifacts:bunny_hoppers"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 4.0d
+		}
+		{
+			id: "196373B80C951706"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A681698CEB278F4"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "77844C5EAB3D59F0"
+				item: "artifacts:kitty_slippers"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 2.5d
+		}
+		{
+			id: "62D224E262BA4F56"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5B3B185BBBA8D000"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3ED089542DFFCB0B"
+				item: "artifacts:running_shoes"
+				type: "item"
+			}]
+			x: -15.5d
+			y: 4.0d
+		}
+		{
+			id: "12763414BD483543"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5DFF8B05E825498F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "56495DA0AE1D22F9"
+				item: "artifacts:snowshoes"
+				type: "item"
+			}]
+			x: -20.0d
+			y: 4.0d
+		}
+		{
+			id: "40E158CB5B7A2D86"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "65682D99E56FA421"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "64CA65AD9F3667BB"
+				item: "artifacts:steadfast_spikes"
+				type: "item"
+			}]
+			x: -15.5d
+			y: 2.5d
+		}
+		{
+			id: "2228410853636F47"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4EC5F7FDAA2A5621"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "30075A8D799E4417"
+				item: "artifacts:flippers"
+				type: "item"
+			}]
+			x: -17.0d
+			y: 2.5d
+		}
+		{
+			id: "7F81EA6E812B9A40"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A778092C64257C6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1A1B8AB56ECF88C2"
+				item: "artifacts:rooted_boots"
+				type: "item"
+			}]
+			x: -18.5d
+			y: 2.5d
+		}
+		{
+			id: "1E81882DA7B37BB2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "010B95A5CB1EEA55"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2EC5312D30422C01"
+				item: {
+					Count: 1
+					id: "relics:amphibian_boot"
+					tag: {
+						abilities: {
+							gills: {
+								points: 0
+								stats: {
+									chance: 0.04254d
+								}
+							}
+							slipping: {
+								points: 0
+								stats: {
+									duration: 24.39693d
+									speed: 0.00541d
+								}
+							}
+							swimming: {
+								points: 0
+								stats: {
+									duration: 26.69449d
+									speed: 0.00738d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: 3.5d
+		}
+		{
+			id: "4571708F8F2490B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "57A695C79D3222E0"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "28D93A061CC34760"
+				item: {
+					Count: 1
+					id: "relics:aqua_walker"
+					tag: {
+						abilities: {
+							walking: {
+								points: 0
+								stats: {
+									time: 58.4772d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: 2.0d
+		}
+		{
+			id: "4D3D25426B73DD72"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "36A7CC2C0FC68E44"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41E646E42DF2B94D"
+				item: {
+					Count: 1
+					id: "relics:arrow_quiver"
+					tag: {
+						abilities: {
+							agility: {
+								points: 0
+								stats: {
+									modifier: 1.0d
+								}
+							}
+							leap: {
+								points: 0
+								stats: {
+									cooldown: 13.76149d
+									duration: 4.56109d
+									multiplier: 0.41834d
+								}
+							}
+							rain: {
+								points: 0
+								stats: {
+									delay: 0.85999d
+									duration: 12.25755d
+									radius: 4.17444d
+								}
+							}
+							receptacle: {
+								points: 0
+								stats: {
+									slots: 4.00325d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: -3.5d
+		}
+		{
+			id: "68FC35A865CF9170"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "33997E473739687E"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "13925ED83F801323"
+				item: {
+					Count: 1
+					id: "relics:bastion_ring"
+					tag: {
+						abilities: {
+							trade: {
+								points: 0
+								stats: {
+									rolls: 0.64314d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			id: "256C450BA3187ED2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "712705BCEEE66854"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A986E8ECA2C4B00"
+				item: {
+					Count: 1
+					id: "relics:blazing_flask"
+					tag: {
+						abilities: {
+							bonfire: {
+								points: 0
+								stats: {
+									height: 3.34166d
+									speed: 0.01125d
+									step: 1.07456d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: -3.5d
+		}
+		{
+			id: "7A6579EAC1878426"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "257E48D4603C60AB"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5EC8D49B6E5FD90A"
+				item: {
+					Count: 1
+					id: "relics:chorus_inhibitor"
+					tag: {
+						abilities: {
+							blink: {
+								points: 0
+								stats: {
+									cooldown: 7.88032d
+									distance: 26.64132d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			id: "0B1929F7CD1E1021"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6D940138BEEBEE9B"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3DD76E503590D7FF"
+				item: {
+					Count: 1
+					id: "relics:drowned_belt"
+					tag: {
+						abilities: {
+							anchor: {
+								points: 0
+								stats: {
+									sinking: 4.9326d
+									slowness: 0.40818d
+								}
+							}
+							pressure: {
+								points: 0
+								stats: {
+									damage: 1.53726d
+								}
+							}
+							riptide: {
+								points: 0
+								stats: {
+									cooldown: 5.08785d
+								}
+							}
+							slots: {
+								points: 0
+								stats: {
+									charm: 1.94755d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			id: "02A9DE4616109E98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "68479EFA392B061A"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "213F09B3EF605DA4"
+				item: {
+					Count: 1
+					id: "relics:elytra_booster"
+					tag: {
+						abilities: {
+							boost: {
+								points: 0
+								stats: {
+									capacity: 89.63711d
+									speed: 1.46441d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: 0.0d
+		}
+		{
+			id: "2E302942364C44FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7E508585FBB3765E"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B2824FCFE336A95"
+				item: {
+					Count: 1
+					id: "relics:enders_hand"
+					tag: {
+						abilities: {
+							swap: {
+								points: 0
+								stats: {
+									distance: 18.40437d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			id: "327EDB5CD344EF66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "08C057C63DB055D4"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "401AA9CEB9678ACD"
+				item: {
+					Count: 1
+					id: "relics:holy_locket"
+					tag: {
+						abilities: {
+							belief: {
+								points: 0
+								stats: {
+									amount: 0.16157d
+									capacity: 11.49512d
+									count: 2.68233d
+									radius: 3.73355d
+								}
+							}
+							blessing: {
+								points: 0
+								stats: {
+									consumption: 7.16797d
+								}
+								temp: {
+									ticking: 1b
+								}
+							}
+							repentance: {
+								points: 0
+								stats: {
+									damage: 0.1383d
+									radius: 2.27995d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			id: "1FA371D698C15CFD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "071609C6698B1DB8"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D695FCDD98A8D0B"
+				item: {
+					Count: 1
+					id: "relics:horse_flute"
+					tag: {
+						abilities: {
+							heal: {
+								points: 0
+								stats: {
+									amount: 0.09022d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -3.5d
+		}
+		{
+			id: "780711B7681C33D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3A184D2F88730AB0"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "260C6AAB86535993"
+				item: {
+					Count: 1
+					id: "relics:hunter_belt"
+					tag: {
+						abilities: {
+							slots: {
+								points: 0
+								stats: {
+									charm: 1.65238d
+								}
+							}
+							training: {
+								points: 0
+								stats: {
+									damage: 1.74898d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: 3.5d
+		}
+		{
+			id: "3E44CB13BAB58B6E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "468A87B5A4B2CDED"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0AA632046357F21B"
+				item: {
+					Count: 1
+					id: "relics:ice_breaker"
+					tag: {
+						abilities: {
+							impact: {
+								points: 0
+								stats: {
+									damage: 3.64733d
+									size: 2.86531d
+								}
+							}
+							sustainability: {
+								points: 0
+								stats: {
+									modifier: 0.50881d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: 2.0d
+		}
+		{
+			id: "52C934A6DA7DE105"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3609612E8FA6D4B8"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38F8C3165834B80B"
+				item: {
+					Count: 1
+					id: "relics:ice_skates"
+					tag: {
+						abilities: {
+							ram: {
+								points: 0
+								stats: {
+									damage: 0.1499d
+								}
+							}
+							skating: {
+								points: 0
+								stats: {
+									duration: 28.49245d
+									speed: 0.03006d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 2.0d
+		}
+		{
+			id: "70A186D83D0FE66A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "41F39478AD7498A7"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4350FB77D327B8B0"
+				item: {
+					Count: 1
+					id: "relics:infinity_ham"
+					tag: {
+						abilities: {
+							autophagy: {
+								points: 0
+								stats: {
+									feed: 1.43756d
+								}
+							}
+							infusion: {
+								points: 0
+								stats: {
+									duration: 2.08282d
+								}
+							}
+						}
+						pieces: 10
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: -2.0d
+		}
+		{
+			id: "509CBA51453EFBDE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "43ADA8D5C066D8ED"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "40D4130F21D08219"
+				item: {
+					Count: 1
+					id: "relics:jellyfish_necklace"
+					tag: {
+						abilities: {
+							paralysis: {
+								points: 0
+								stats: {
+									duration: 0.679d
+								}
+							}
+							shock: {
+								points: 0
+								stats: {
+									damage: 2.18922d
+								}
+								temp: {
+									ticking: 1b
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			id: "3E6EC19CADF759F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "169DA62929E10032"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D0A9D4AB1092DAB"
+				item: {
+					Count: 1
+					id: "relics:leather_belt"
+					tag: {
+						abilities: {
+							slots: {
+								points: 0
+								stats: {
+									charm: 2.09329d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: 3.5d
+		}
+		{
+			id: "3AD1E87538640BA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "042F37B8E0555D1F"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C6DF6FAA92EDCB3"
+				item: {
+					Count: 1
+					id: "relics:magic_mirror"
+					tag: {
+						abilities: {
+							teleport: {
+								points: 0
+								stats: {
+									cooldown: 86.54703d
+									distance: 848.00693d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 15.0d
+			y: -3.5d
+		}
+		{
+			id: "4F4288855998D096"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "75EDE9357968C792"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2002AF272CC21674"
+				item: {
+					Count: 1
+					id: "relics:magma_walker"
+					tag: {
+						abilities: {
+							pace: {
+								points: 0
+								stats: {
+									time: 24.89544d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 19.5d
+			y: 3.5d
+		}
+		{
+			id: "002D0343B9901DDE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "4577D445E7A05CA0"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21DEC87FCB0B9AC1"
+				item: {
+					Count: 1
+					id: "relics:midnight_robe"
+					tag: {
+						abilities: {
+							backstab: {
+								points: 0
+								stats: {
+									damage: 1.44665d
+									distance: 19.67355d
+								}
+							}
+							vanish: {
+								points: 0
+								stats: {
+									light: 1.69061d
+									speed: 0.2977d
+								}
+								temp: {
+									ticking: 1b
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			id: "3D1BA45960A330D2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "62DEB9E39A3361CE"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C0AA637F55DA622"
+				item: {
+					Count: 1
+					id: "relics:rage_glove"
+					tag: {
+						abilities: {
+							phlebotomy: {
+								points: 0
+								stats: {
+									attack_speed: 0.00652d
+									heal: 1.7E-4d
+									movement_speed: 0.0129d
+								}
+							}
+							rage: {
+								points: 0
+								stats: {
+									dealt_damage: 0.05548d
+									duration: 2.54271d
+									incoming_damage: 0.04885d
+								}
+							}
+							spurt: {
+								points: 0
+								stats: {
+									cooldown: 16.73878d
+									damage: 0.22646d
+									distance: 7.20396d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			id: "67D8107809BF408E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "004116220DAA4AF1"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "73FF7CF765657860"
+				item: {
+					Count: 1
+					id: "relics:reflection_necklace"
+					tag: {
+						abilities: {
+							explode: {
+								points: 0
+								stats: {
+									capacity: 33.87716d
+									damage: 0.37916d
+									stun: 0.08427d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: -3.5d
+		}
+		{
+			id: "2D02E010B093CE00"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3A1145636ACEC0ED"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7222AA6BB63502E4"
+				item: {
+					Count: 1
+					id: "relics:roller_skates"
+					tag: {
+						abilities: {
+							skating: {
+								points: 0
+								stats: {
+									duration: 29.08803d
+									speed: 0.00408d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 3.5d
+		}
+		{
+			id: "69373A55A949C9D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "0CB66547D7B64ACA"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4C9047BA57657E60"
+				item: {
+					Count: 1
+					id: "relics:shadow_glaive"
+					tag: {
+						abilities: {
+							glaive: {
+								points: 0
+								stats: {
+									bounces: 3.32019d
+									damage: 2.03291d
+									radius: 4.99561d
+									recharge: 25.87871d
+								}
+							}
+							saw: {
+								points: 0
+								stats: {
+									damage: 1.0339d
+									speed: 18.71359d
+								}
+							}
+						}
+						charges: 8
+					}
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: -2.0d
+		}
+		{
+			id: "390CD3BF2B1EFD74"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "66F181A8B8940268"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "03D633F3145BD119"
+				item: {
+					Count: 1
+					id: "relics:space_dissector"
+					tag: {
+						abilities: {
+							dissection: {
+								points: 0
+								stats: {
+									distance: 21.34727d
+									time: 7.78191d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			id: "4E820B1EC94A4E28"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "04278424D1ED4C31"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "09F96B55A13E9B79"
+				item: {
+					Count: 1
+					id: "relics:spatial_sign"
+					tag: {
+						abilities: {
+							seal: {
+								points: 0
+								stats: {
+									time: 3.93359d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			id: "031E39DCF0AD9112"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "769B1934B91A845E"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2780164882050152"
+				item: {
+					Count: 1
+					id: "relics:spore_sack"
+					tag: {
+						abilities: {
+							buffer: {
+								points: 0
+								stats: {
+									capacity: 4.69447d
+									chance: 0.02869d
+								}
+							}
+							explosion: {
+								points: 0
+								stats: {
+									size: 0.13256d
+								}
+							}
+							multiplying: {
+								points: 0
+								stats: {
+									amount: 0.05308d
+									chance: 0.08504d
+									size: 0.09657d
+								}
+							}
+							spore: {
+								points: 0
+								stats: {
+									cooldown: 10.92458d
+									damage: 0.4317d
+									duration: 3.7742d
+									size: 0.3872d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			id: "55E495065C361E17"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "44049A3EE25F327A"
+				item: "relics:relic_experience_bottle"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23FC0C13CC353BF3"
+				item: {
+					Count: 1
+					id: "relics:wool_mitten"
+					tag: {
+						abilities: {
+							mold: {
+								points: 0
+								stats: {
+									damage: 0.12932d
+									freeze: 1.75373d
+									size: 24.68666d
+									stun: 0.04794d
+								}
+							}
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"6A5AA40FB7758523"
+				"45614041055BBE31"
+				"3F474849D2931741"
+				"147E1C3E5E87D5D9"
+			]
+			hide_dependency_lines: true
+			id: "65EABA534197BAD9"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "2BB27D0C0B83B094"
+				title: "饰品-终章"
+				type: "checkmark"
+			}]
+			x: 0.21190476190479046d
+			y: 19.149999999999977d
+		}
+		{
+			dependencies: [
+				"15ED5AC4B7D7CF82"
+				"327EDB5CD344EF66"
+				"2D02E010B093CE00"
+				"55E495065C361E17"
+				"2E302942364C44FB"
+				"1FA371D698C15CFD"
+				"4F4288855998D096"
+				"3E44CB13BAB58B6E"
+				"0B1929F7CD1E1021"
+				"67D8107809BF408E"
+				"52C934A6DA7DE105"
+				"390CD3BF2B1EFD74"
+				"70A186D83D0FE66A"
+				"002D0343B9901DDE"
+				"3AD1E87538640BA5"
+				"02A9DE4616109E98"
+				"4571708F8F2490B3"
+				"68FC35A865CF9170"
+				"1E81882DA7B37BB2"
+				"256C450BA3187ED2"
+				"509CBA51453EFBDE"
+				"7A6579EAC1878426"
+				"3D1BA45960A330D2"
+				"3E6EC19CADF759F0"
+				"780711B7681C33D4"
+				"69373A55A949C9D6"
+				"031E39DCF0AD9112"
+				"4D3D25426B73DD72"
+				"4E820B1EC94A4E28"
+			]
+			hide_dependency_lines: true
+			id: "6A5AA40FB7758523"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "061BF03924DD2459"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				id: "11FACE9D9E18687C"
+				title: "Relics"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15ED5AC4B7D7CF82"
+				"7B679A4D85A63D4D"
+				"2228410853636F47"
+				"7F81EA6E812B9A40"
+				"6676C3AF63180144"
+				"1055C1B784747E53"
+				"44C8F0FC2328F95A"
+				"598584367F120C26"
+				"7C8A49856847E040"
+				"5773BFCE677EA48B"
+				"1C0EA23EB907A17F"
+				"196373B80C951706"
+				"31A5D4FC3EE4B3F6"
+				"16395ECCCEEBC8D3"
+				"3B4479B634CC2073"
+				"45B3F612F0D41038"
+				"4F76779E0AB2D5D5"
+				"15536B3ADF84BEFC"
+				"3A4CFCE39949D837"
+				"3F74BA3FBE44185D"
+				"660D7790A7B1347F"
+				"14B6079B86262A5F"
+				"297090F98AC488DB"
+				"40E158CB5B7A2D86"
+				"62D224E262BA4F56"
+				"6A2F73185FE5CA0F"
+				"3D31B7F9511FFBB5"
+				"679869FDAF024F45"
+				"41AFE148DD5AD958"
+				"12763414BD483543"
+				"7C35126BC51346E7"
+				"167FF18E307B2220"
+				"3F3A975F3B04F18A"
+				"1A0279FCEF3316E1"
+				"387BA77AAAC7B6EA"
+				"2AAA1A4B6F345AF9"
+				"69C1567A608D205B"
+				"659150338F334E3F"
+				"678902E218489995"
+				"05B8E74123377938"
+				"5A9EA03AB72DC4BE"
+				"665D6CEFD3D64D5D"
+				"346541EB8B3EF089"
+			]
+			hide_dependency_lines: true
+			id: "45614041055BBE31"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D12CE959FA3C195"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				id: "7D31BC3CD2459D72"
+				title: "奇异饰品"
+				type: "checkmark"
+			}]
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"15ED5AC4B7D7CF82"
+				"7BFE1EE138E2E23C"
+				"365C36B98D891F68"
+				"3620F784DE073526"
+				"13A3AB08A888D42B"
+				"501C771BAC4A8644"
+				"3286837AFFEDD91B"
+				"36809D0B7FA8752E"
+				"717AB2FE3BE5036C"
+				"1ADBB339F79FA1E9"
+				"57713BF5DF3F092C"
+				"6B28BCB56E5813DC"
+				"32F277123F1FA265"
+				"0B4325C81D1E4F0E"
+				"26F89D4A912DFAC4"
+				"0E32C1055725EECE"
+				"30D49A42BFB5823F"
+				"20AFD55E125EA38B"
+				"2A6383CBCB9F3107"
+				"7777432D503BBF50"
+				"79EAF4618636F14C"
+				"62D044CB33E6218F"
+				"5A3C2FCAF0A33C61"
+				"1AEFED230EA0C618"
+				"52CF6AF5873B13F4"
+				"448B5EB224068587"
+				"679FE8FB2B82F81F"
+				"6CFB4E4DA22F8BE5"
+			]
+			hide_dependency_lines: true
+			id: "147E1C3E5E87D5D9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "029FA109ECF9EC1D"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				id: "5D19FFE190DD2282"
+				title: "魔戒"
+				type: "checkmark"
+			}]
+			title: "提升魔戒"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"15ED5AC4B7D7CF82"
+				"0FBEDFE7790DE7FB"
+				"2BBCA8376475167F"
+				"0388210B938D6F8A"
+				"0B7DCD43F5CEA276"
+				"6A20BCD0E873D604"
+				"65D962BA36AF46CB"
+				"1CA7B1ED91D1FA9C"
+				"7FB9683E6B89C684"
+				"5EDD1D997BEE6E21"
+				"346B2EDA6644FA79"
+				"3E687FE74EB0F3B2"
+				"3C2B3C0C38B60E01"
+				"4A026DB4E89264B0"
+				"064101E69C4CD07E"
+				"119B2410C65E1942"
+				"4BAD3918084005EF"
+				"2C3DB71EBC89E330"
+				"464EDA03262845FE"
+				"3A829998F7E648E3"
+				"6BF99EDE472A5F2F"
+				"28455C361ACDE01C"
+				"79809EC7D4E60602"
+				"649B1D02AF806BB5"
+				"6CB9063E84524DF8"
+				"6D77D69D3892744A"
+				"0A1B4445EF66D58B"
+				"17C4F7E18DCCCB5C"
+				"73BABB27FC47BE6C"
+				"369C6D773C0E63D2"
+				"6439C34612ED10A5"
+				"536A379FB07A3237"
+				"1E397B9192251635"
+				"1A59E50AD73CBB57"
+				"777E3D77CDAD401C"
+				"2A383B54EF3F4EEE"
+				"7D5960ED2110AB1B"
+				"5DFE2F0722ECFAD5"
+				"1F0E401ACA845DD4"
+				"215B30A2BEF9BEC5"
+				"2F706120A0300226"
+				"4A47F78EA6BB2E23"
+				"051522C90E381031"
+				"3892880A25435A8D"
+				"6D4C0959A8682C2A"
+				"16D94A01B7E89CE8"
+				"6AE94C11F3B05A12"
+				"594F98AC23A18D1D"
+				"41C07DD5F36AF81F"
+				"047091FF12EFD202"
+				"52AE0DD5D7AF0DB7"
+				"0104A3061C9C8D7B"
+				"578C281A2FC155B1"
+				"555650DBB2317D55"
+				"5573DFF5647FA790"
+				"2E0427C56C7CC956"
+				"11EC8B9CEA7F3764"
+				"25BF373DC27B5692"
+				"7E8A5F823DCDB828"
+				"47F2D3D7C956361C"
+				"5CC2D0884825049C"
+				"175DB47578CCBE1C"
+				"05483FB12F99F219"
+				"62DE9FBFBF76476E"
+				"3EA97304EB21B4F2"
+				"6E3649C321B56B3F"
+			]
+			hide_dependency_lines: true
+			id: "3F474849D2931741"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2C471AEC70D24BBF"
+				type: "xp_levels"
+				xp_levels: 25
+			}]
+			tasks: [{
+				id: "521C665F886FAF1F"
+				title: "丰富的饰品"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			id: "448B5EB224068587"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "026892BB3F0BF619"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "48FE6EEF748407E2"
+				item: "ringsofascension:ring_fire_resistance"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -8.5d
+		}
+		{
+			id: "13A3AB08A888D42B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5BAAB328ADBEFD75"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "3AE95602F0447633"
+				item: "ringsofascension:ring_invisibility"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -8.5d
+		}
+		{
+			id: "7777432D503BBF50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4B0D73ED436CD4DD"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "39991AB30AAD1932"
+				item: "ringsofascension:ring_regeneration"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -8.5d
+		}
+		{
+			id: "79EAF4618636F14C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D1AC4C65448C655"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "25515CDE9E7AADAC"
+				item: "ringsofascension:ring_slow_falling"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -8.5d
+		}
+		{
+			id: "0E32C1055725EECE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1F4CFF8E54710B7B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4E7C8805C24CBB2F"
+				item: "ringsofascension:ring_strength"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			id: "0B4325C81D1E4F0E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29322E4E4B9EE2EB"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "2818A10AB80D1F92"
+				item: "ringsofascension:ring_water_breathing"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -8.5d
+		}
+		{
+			id: "36809D0B7FA8752E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01A03DD7D807C209"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "145F757F4AD3915A"
+				item: "ringsofascension:ring_speed"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -8.5d
+		}
+		{
+			id: "717AB2FE3BE5036C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0F75D2CD2288C3C8"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "60962E6702BF66C6"
+				item: "ringsofascension:ring_night_vision"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -8.5d
+		}
+		{
+			id: "2A6383CBCB9F3107"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "11D25EC02CB2BEAA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "072032FF55F29A7E"
+				item: "ringsofascension:ring_jump_boost"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			id: "679FE8FB2B82F81F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "71572E3A15F25B69"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "338F5E8F46C07706"
+				item: "ringsofascension:ring_mining"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -7.0d
+		}
+		{
+			description: ["只影响钓鱼。。。"]
+			id: "57713BF5DF3F092C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "12399BA4DB889D8F"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4439DA1E23935130"
+				item: "ringsofascension:ring_luck"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -7.0d
+		}
+		{
+			id: "20AFD55E125EA38B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A156B53A469FA10"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5C0F0D3AE2121433"
+				item: "ringsofascension:ring_dolphin"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			id: "1ADBB339F79FA1E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3D1B3A26A5D40E77"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "398F5E9BABD8E648"
+				item: "ringsofascension:ring_magnetism"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.0d
+		}
+		{
+			id: "6B28BCB56E5813DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E178FB5D66D07E6"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "1158EF82D7EC8FDF"
+				item: "ringsofascension:ring_poison_resistance"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.0d
+		}
+		{
+			id: "26F89D4A912DFAC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "036CD63708582F95"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4465BC492E090264"
+				item: "ringsofascension:ring_hungerless"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			id: "3620F784DE073526"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "72029EDE91262D9A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "0B978650290A5029"
+				item: "ringsofascension:ring_growth"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			id: "7BFE1EE138E2E23C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A092EBDE5143A50"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "5D3ABA43EB7C117F"
+				item: "ringsofascension:ring_knockback_resistance"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			id: "3286837AFFEDD91B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63C00484D2233995"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "30ED7BCDD4FC6EE7"
+				item: "ringsofascension:ring_health"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -5.5d
+		}
+		{
+			id: "365C36B98D891F68"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B35CE385AD048BA"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "341230FF5AD3E112"
+				item: "ringsofascension:ring_sponge"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			id: "5A3C2FCAF0A33C61"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0DD8E027EF011C63"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4C8D3319EAF1C514"
+				item: "ringsofascension:ring_lava_sponge"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			id: "32F277123F1FA265"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7259EF628845C040"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "365B923FFA9CE09A"
+				item: "ringsofascension:ring_experience"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["240745837DD27BD7"]
+			id: "62D044CB33E6218F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "35E2BE1EA610906E"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "square"
+			size: 1.0d
+			tasks: [{
+				id: "1F1000ED1107B4CC"
+				item: "ringsofascension:ring_flight"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			id: "6CFB4E4DA22F8BE5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "08E912EB6A49055A"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "41BE4A20A1C35AC6"
+				item: "ringsofascension:ring_water_walking"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			id: "501C771BAC4A8644"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1A601AD8BE9DFD15"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "53D86F446FEB6B71"
+				item: "ringsofascension:ring_wither"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			description: ["很强对吧，不过冷却时间很长。"]
+			id: "1AEFED230EA0C618"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C443D9F82696A93"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4764C1D8EF7FDA7C"
+				item: "ringsofascension:ring_undying"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			id: "30D49A42BFB5823F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "26364F95CC73254B"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "034178A885701285"
+				item: "ringsofascension:ring_slow_resistance"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			description: ["平滑上坡。"]
+			id: "52CF6AF5873B13F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01DE6D76750F142D"
+				type: "xp"
+				xp: 200
+			}]
+			tasks: [{
+				id: "4984A396108A235D"
+				item: "ringsofascension:ring_steadfast_steps"
+				type: "item"
+			}]
+			title: "步伐辅助戒指"
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			id: "0FBEDFE7790DE7FB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5B41EB0DA1B8583B"
+				item: "bountifulbaubles:spectral_silt"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "3C2B3C0C38B60E01"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4811A56BEF299E32"
+				item: "bountifulbaubles:broken_heart"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 11.5d
+		}
+		{
+			id: "73BABB27FC47BE6C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6D937215C3378866"
+				item: "bountifulbaubles:magic_mirror"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			id: "6BF99EDE472A5F2F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4DF2231FBCF59119"
+				item: "bountifulbaubles:wormhole_mirror"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 10.0d
+		}
+		{
+			id: "3BDF256DBD8BB124"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "42280DA95DC5DACA"
+				item: "bountifulbaubles:disintegration_tablet"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.0d
+		}
+		{
+			id: "555650DBB2317D55"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "413CF52D38B0FFC7"
+				item: "bountifulbaubles:balloon"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 10.0d
+		}
+		{
+			id: "2A383B54EF3F4EEE"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "70C05314A72B33E1"
+				item: "bountifulbaubles:obsidian_skull"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.0d
+		}
+		{
+			id: "4BAD3918084005EF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "606D17A679C599F3"
+				item: "bountifulbaubles:sunglasses"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 10.0d
+		}
+		{
+			id: "2E0427C56C7CC956"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00E45B1840CA4510"
+				item: "bountifulbaubles:apple"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 8.5d
+		}
+		{
+			id: "6A20BCD0E873D604"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D133EC42C0ED441"
+				item: "bountifulbaubles:vitamins"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			id: "536A379FB07A3237"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0D869D557701A00D"
+				item: "bountifulbaubles:ring_overclocking"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			id: "3A829998F7E648E3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "08EF9AB8CF0C3F38"
+				item: "bountifulbaubles:shulker_heart"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["536A379FB07A3237"]
+			id: "65D962BA36AF46CB"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "3B3B214E1B261D5C"
+				item: "bountifulbaubles:ring_free_action"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			id: "6E3649C321B56B3F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "348C66864D736DDB"
+				item: "bountifulbaubles:bezoar"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.5d
+		}
+		{
+			id: "119B2410C65E1942"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "23CB8C07C004980B"
+				item: "bountifulbaubles:mixed_dragon_scale"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 8.5d
+		}
+		{
+			id: "52AE0DD5D7AF0DB7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "356BE7D8CF469DF4"
+				item: "bountifulbaubles:lucky_horseshoe"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"6A20BCD0E873D604"
+				"65D962BA36AF46CB"
+				"119B2410C65E1942"
+				"4BAD3918084005EF"
+				"2E0427C56C7CC956"
+			]
+			id: "47F2D3D7C956361C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "4FCCC14620346193"
+				item: "bountifulbaubles:ankh_charm"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"52AE0DD5D7AF0DB7"
+				"555650DBB2317D55"
+			]
+			id: "2BBCA8376475167F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "549BA44524F87762"
+				item: "bountifulbaubles:horseshoe_balloon"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			id: "1E397B9192251635"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6FDB045E029A03E6"
+				item: "bountifulbaubles:cross_necklace"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"3C2B3C0C38B60E01"
+				"73BABB27FC47BE6C"
+			]
+			id: "5DFE2F0722ECFAD5"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "624C7280EDAC8DB0"
+				item: "bountifulbaubles:phylactery_charm"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 11.5d
+		}
+		{
+			dependencies: ["713047A29D461486"]
+			id: "2F706120A0300226"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "0E9E652721CE8CAA"
+				item: "bountifulbaubles:pride_pendant"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 7.0d
+		}
+		{
+			id: "713047A29D461486"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0714214A094EE54D"
+				item: "bountifulbaubles:amulet_sin_empty"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			id: "3303A3C1C79E91B3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "322596294591996E"
+				item: "bountifulbaubles:ender_dragon_scale"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3303A3C1C79E91B3"]
+			id: "4406522457652769"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "385285F057476157"
+				item: "bountifulbaubles:black_dragon_scale"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["713047A29D461486"]
+			id: "369C6D773C0E63D2"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5B1005142A94CE16"
+				item: "bountifulbaubles:wrath_pendant"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0FBEDFE7790DE7FB"]
+			id: "4B0784DE7A2B16E0"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "00683161A273C3E9"
+				item: "bountifulbaubles:resplendent_token"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["713047A29D461486"]
+			id: "79809EC7D4E60602"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "23149B3888CECB5A"
+				item: "bountifulbaubles:gluttony_pendant"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 7.0d
+		}
+		{
+			id: "17C4F7E18DCCCB5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0B743115A173FB87"
+				item: "bountifulbaubles:curious_ring"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			id: "051522C90E381031"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F8FF1F174398ABB"
+				item: "bountifulbaubles:curious_amulet"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 11.5d
+		}
+		{
+			id: "7E8A5F823DCDB828"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "198BEFF2710C6B35"
+				item: "bountifulbaubles:curious_crown"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 11.5d
+		}
+		{
+			id: "7D5960ED2110AB1B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D9CBFAFC59089B6"
+				item: "bountifulbaubles:curious_knuckles"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 7.0d
+		}
+		{
+			id: "6439C34612ED10A5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3E7D212401B1201D"
+				item: "bountifulbaubles:auto_torch"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			id: "1CA7B1ED91D1FA9C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4109D0A6BD86791E"
+				item: "bountifulbaubles:bottled_cloud"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 13.0d
+		}
+		{
+			id: "346B2EDA6644FA79"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61686557BDD5A74A"
+				item: "bountifulbaubles:endless_pearl"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 13.0d
+		}
+		{
+			id: "3E687FE74EB0F3B2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7DD60612976A1E30"
+				item: "bountifulbaubles:vampiric_glove"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.0d
+		}
+		{
+			id: "2C3DB71EBC89E330"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "58B2B18CAADA4435"
+				item: "bountifulbaubles:gauntlets_dexterity"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 8.5d
+		}
+		{
+			id: "6CB9063E84524DF8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D986A72BBB28CDB"
+				item: {
+					Count: 1
+					id: "bountifulbaubles:infinite_totem_of_undying"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			id: "3892880A25435A8D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5A85C70AB66A8F53"
+				item: {
+					Count: 1
+					id: "bountifulbaubles:cobalt_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["3892880A25435A8D"]
+			id: "28455C361ACDE01C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "17F9656B8CA031CC"
+				item: {
+					Count: 1
+					id: "bountifulbaubles:obsidian_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["28455C361ACDE01C"]
+			id: "05483FB12F99F219"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "0C9BFC002EB65E2E"
+				item: {
+					Count: 1
+					id: "bountifulbaubles:ankh_shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 13.0d
+		}
+		{
+			id: "73EC6CA9C32C4796"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "64BBDCE1F1EF99A2"
+				item: "bountifulbaubles:potion_wormhole"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			id: "6C4837E52E6C1CA1"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "63C073FA34CCD1E3"
+				item: "bountifulbaubles:potion_recall"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.5d
+		}
+		{
+			id: "649B1D02AF806BB5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4959A37D4E78F950"
+				item: "bountifulbaubles:minds_eye"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 13.0d
+		}
+		{
+			id: "0B7DCD43F5CEA276"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3F1217925F254A5D"
+				item: "bountifulbaubles:luck_coin"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 10.0d
+		}
+		{
+			id: "1A59E50AD73CBB57"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F84D0A5C9F3E829"
+				item: "bountifulbaubles:dragon_breath"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 11.5d
+		}
+		{
+			id: "047091FF12EFD202"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B4E013553662D35"
+				item: "bountifulbaubles:ice_shard"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 11.5d
+		}
+		{
+			id: "5EDD1D997BEE6E21"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07D574DD2F25D051"
+				item: "bountifulbaubles:tha_spider"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 13.0d
+		}
+		{
+			id: "11EC8B9CEA7F3764"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C9B3D0A77E1B373"
+				item: "bountifulbaubles:creepo"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 14.5d
+		}
+		{
+			id: "5CC2D0884825049C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2DAB1895DE33650E"
+				item: "bountifulbaubles:tha_wizard"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 14.5d
+		}
+		{
+			id: "4A026DB4E89264B0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C5895F351CF9738"
+				item: "bountifulbaubles:book_o_enchanting"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 13.0d
+		}
+		{
+			id: "594F98AC23A18D1D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "73CBA3035D55CD63"
+				item: "bountifulbaubles:warm_void"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			id: "41C07DD5F36AF81F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28F751BC960A4E47"
+				item: "bountifulbaubles:golden_melon"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 14.5d
+		}
+		{
+			id: "0388210B938D6F8A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "67E335CC998EAE9E"
+				item: "bountifulbaubles:fire_mind"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 14.5d
+		}
+		{
+			id: "064101E69C4CD07E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "502F201317CA2559"
+				item: "bountifulbaubles:drop_spindle"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 14.5d
+		}
+		{
+			id: "0A1B4445EF66D58B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2823409491C1CD74"
+				item: "bountifulbaubles:dark_egg"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 14.5d
+		}
+		{
+			id: "6D4C0959A8682C2A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "729B11363E50342D"
+				item: "bountifulbaubles:mossy_ring"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 14.5d
+		}
+		{
+			id: "578C281A2FC155B1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "62FBA74651A0A707"
+				item: "bountifulbaubles:mossy_belt"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 16.0d
+		}
+		{
+			id: "464EDA03262845FE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1884E4E802A0531D"
+				item: "bountifulbaubles:mad_aura"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 16.0d
+		}
+		{
+			id: "6AE94C11F3B05A12"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "154BAE8C31B462B0"
+				item: "bountifulbaubles:turtle_shell"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 16.0d
+		}
+		{
+			id: "1F0E401ACA845DD4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1E24BF90E84AAE5D"
+				item: "bountifulbaubles:dark_dagger"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 16.0d
+		}
+		{
+			id: "7FB9683E6B89C684"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "429B852C4D0DC266"
+				item: "bountifulbaubles:ember"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 16.0d
+		}
+		{
+			id: "5573DFF5647FA790"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03BD16D229983D5B"
+				item: "bountifulbaubles:wither_nail"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 16.0d
+		}
+		{
+			id: "6D77D69D3892744A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "36AC6C3F023A28FB"
+				item: "bountifulbaubles:serpent_tooth"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 16.0d
+		}
+		{
+			id: "62DE9FBFBF76476E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6BA2FFC922296736"
+				item: "bountifulbaubles:blaze_heart"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 16.0d
+		}
+		{
+			id: "0104A3061C9C8D7B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5B65B1B927386104"
+				item: "bountifulbaubles:starfish"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 17.5d
+		}
+		{
+			id: "777E3D77CDAD401C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "220E415BC2CB8CE4"
+				item: "bountifulbaubles:golden_skull"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 17.5d
+		}
+		{
+			id: "175DB47578CCBE1C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "77758FDE12C1B1DF"
+				item: "bountifulbaubles:butchers_cleaver"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 17.5d
+		}
+		{
+			id: "215B30A2BEF9BEC5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "26E4BCE2BAB23579"
+				item: "bountifulbaubles:karma"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 17.5d
+		}
+		{
+			id: "25BF373DC27B5692"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B41E08A0A5AFACE"
+				item: "bountifulbaubles:oxalis"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 17.5d
+		}
+		{
+			id: "4A47F78EA6BB2E23"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E2379F372A81BFD"
+				item: "bountifulbaubles:glory_shards"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 17.5d
+		}
+		{
+			description: ["？！菜鸡保护！？"]
+			id: "3EA97304EB21B4F2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C7EBD70E382A67C"
+				item: "bountifulbaubles:ruby_heart"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 17.5d
+		}
+		{
+			id: "16D94A01B7E89CE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B03863402CD0CAF"
+				item: "bountifulbaubles:rock_candy"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 17.5d
+		}
+	]
+	title: "收藏馆"
+}

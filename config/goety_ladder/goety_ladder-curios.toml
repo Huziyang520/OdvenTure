@@ -1,0 +1,122 @@
+
+["Goety Ladder Items"]
+
+	["Goety Ladder Items"."Void Light Robe"]
+
+		["Goety Ladder Items"."Void Light Robe"."VoidLight Set"]
+			#Health percentage threshold to trigger Void Empower (0.5 = 50% health), Default: 0.5
+			#Range: 0.0 ~ 1.0
+			voidLightRobeSetEmpowerThreshold = 0.5
+			#Enable Void Empower effect with full set, Default: true
+			voidLightRobeSetEmpowerEnabled = true
+			#Make Void mobs neutral when wearing full Void Light Set (Crown + Robe), Default: true
+			voidLightSetVoidMobNeutraEnabled = true
+
+		["Goety Ladder Items"."Void Light Robe".Attributes]
+			#Chance to teleport when hit (0.1 = 10%), Default: 0.1
+			#Range: 0.0 ~ 1.0
+			voidLightRobeTeleportChance = 0.10000000149011612
+			#Soul cost discount from Void Robe (0.6 = 60% discount), Default: 0.6
+			#Range: 0.0 ~ 1.0
+			voidLightRobeDiscount = 0.6
+			#Void spell damage resistance multiplier (0.2 = 80% reduction), Default: 0.2
+			#Range: 0.0 ~ 1.0
+			voidLightRobeSpellResistance = 0.20000000298023224
+			#Teleport cooldown in ticks after teleporting, Default: 20 (1 second)
+			#Range: 0 ~ 600
+			voidLightRobeTeleportCooldown = 20
+			#Damage reduction after teleport (0.8 = 20% reduction), Default: 0.8
+			#Range: 0.0 ~ 1.0
+			voidLightRobeTeleportDamageReduction = 0.800000011920929
+
+		["Goety Ladder Items"."Void Light Robe".Features]
+			#Enable Void Light Robe reduce effects, Default: true
+			voidLightRobeEnabled = true
+			#Enable Void spell resistance, Default: true
+			voidLightRobeResistanceEnabled = true
+			#Enable teleport on hit, Default: true
+			voidLightRobeTeleportEnabled = true
+
+	["Goety Ladder Items"."Void Charm"]
+		#Enable Void Charm effect (removes Void Resonance and Electrified), Default: true
+		voidCharmEnabled = true
+
+	["Goety Ladder Items"."Void Core Relic"]
+
+		["Goety Ladder Items"."Void Core Relic".Attributes]
+			#Soul cost discount from Void Core Relic (0.1 = 10% discount), Default: 0.1
+			#Range: 0.0 ~ 1.0
+			voidCoreDiscount = 0.1
+			#Potency bonus from Void Core Relic, Default: 1
+			#Range: 0 ~ 10
+			voidCorePotency = 1
+			#Void damage resistance when attacked (0.7 = 30% reduction), Default: 0.7
+			#Range: 0.0 ~ 1.0
+			voidCoreDamageResistance = 0.699999988079071
+			#Erosion damage percentage from Void Core Relic (0.05 = 5% of attack damage), Default: 0.05
+			#Range: 0.0 ~ 1.0
+			voidCoreErosionDamage = 0.05000000074505806
+			#Void damage multiplier when attacking (2.0 = 200% damage), Default: 2.0
+			#Range: 1.0 ~ 10.0
+			voidCoreDamageMultiplier = 2.0
+
+		["Goety Ladder Items"."Void Core Relic".Features]
+			#Enable Void Core Relic extra damage on hit, Default: true
+			voidCoreRelicDamageEnabled = true
+			#Enable damage boost when attacking with Void damage, Default: true
+			voidCoreDamageBoostEnabled = true
+			#Enable Void Core Relic reduce effects, Default: true
+			voidCoreEnabled = true
+			#Enable Void Erosion effect on non-player targets, Default: true
+			voidCoreErosionEnabled = true
+			#Enable damage resistance when receiving Void damage, Default: true
+			voidCoreResistanceEnabled = true
+
+	["Goety Ladder Items"."Void Light Crown"]
+
+		["Goety Ladder Items"."Void Light Crown".Attributes]
+			#Void damage boost multiplier (1.1 = 10% more damage), Default: 1.1
+			#Range: 1.0 ~ 5.0
+			voidLightCrownDamageBoost = 1.100000023841858
+			#Soul cost discount from Void Crown (0.1 = 10% discount), Default: 0.1
+			#Range: 0.0 ~ 1.0
+			voidLightCrownDiscount = 0.1
+			#Chance to apply retaliation effects when hit (0.1 = 10%), Default: 0.1
+			#Range: 0.0 ~ 1.0
+			voidLightCrownRetaliationChance = 0.10000000149011612
+			#Void damage resistance when attacked (0.8 = 20% reduction), Default: 0.8
+			#Range: 0.0 ~ 1.0
+			voidLightCrownDamageResistance = 0.800000011920929
+
+		["Goety Ladder Items"."Void Light Crown".Features]
+			#Enable damage boost for Void spells, Default: true
+			voidLightCrownDamageBoostEnabled = true
+			#Enable damage resistance when receiving Void damage, Default: true
+			voidLightCrownResistanceEnabled = true
+			#Enable Void Light Crown add effects, Default: true
+			voidLightCrownEnabled = true
+			#Enable retaliation effects when hit, Default: true
+			voidLightCrownRetaliationEnabled = true
+
+	["Goety Ladder Items"."Clear Charm"]
+
+		["Goety Ladder Items"."Clear Charm".Attributes]
+			#Soul cost multiplier per effect level (1.5 = 50% more per level), Default: 1.5
+			#Range: 1.0 ~ 10.0
+			clearCharmCostMultiplier = 1.5
+			#Interval in ticks between each purification check, Default: 100 (5 seconds)
+			#Range: 20 ~ 1200
+			clearCharmInterval = 100
+			#Maximum soul cost per purification, Default: 500
+			#Range: > 10
+			clearCharmMaxSoulCost = 500
+			#Magic damage reduction percentage (0.98 = 2% reduction), Default: 0.98
+			#Range: 0.0 ~ 1.0
+			clearCharmMagicResistance = 0.9800000190734863
+
+		["Goety Ladder Items"."Clear Charm".Features]
+			#Enable Clear Charm magic resistance, Default: true
+			clearCharmMagicResistEnabled = true
+			#Enable Clear Charm purification effect, Default: true
+			clearCharmEnabled = true
+

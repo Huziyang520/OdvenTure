@@ -1,0 +1,14 @@
+{
+	id: "1AE658634EA806A7"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{ count: 2, item: "mekanism:basic_control_circuit", random_bonus: 2, weight: 1.5f }
+		{ count: 2, item: "mekanism:alloy_infused", random_bonus: 2, weight: 1.5f }
+		{ item: "alltheores:steel_ingot", random_bonus: 1 }
+		{ count: 2, item: "alltheores:osmium_ingot", random_bonus: 3 }
+		{ count: 2, item: "alltheores:tin_ingot", random_bonus: 3 }
+		{ count: 2, item: "alltheores:lead_ingot", random_bonus: 3 }
+	]
+	title: "Mek原始资源"
+}

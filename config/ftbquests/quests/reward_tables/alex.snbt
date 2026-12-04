@@ -1,0 +1,68 @@
+{
+	id: "40401A92FCF8970F"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:magnetic_caves"
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:primordial_caves"
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:toxic_caves"
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:abyssal_chasm"
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:forlorn_hollows"
+				}
+			}
+		}
+		{
+			count: 4
+			item: {
+				Count: 1
+				id: "alexscaves:cave_tablet"
+				tag: {
+					CaveBiome: "alexscaves:candy_cavity"
+				}
+			}
+		}
+	]
+	title: "alex洞穴-石板"
+}

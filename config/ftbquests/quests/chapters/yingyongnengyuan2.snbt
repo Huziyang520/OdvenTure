@@ -1,0 +1,2297 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "yingyongnengyuan2"
+	group: "1FA69F45C281D6B9"
+	icon: "ae2:mysterious_cube"
+	id: "0814B9C82830BCB3"
+	images: [
+		{
+			height: 4.0d
+			image: "ae2:block/controller_lights"
+			order: 1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 3.0d
+			image: "ae2:item/certus_quartz_crystal_charged"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: -9.0d
+			y: -6.0d
+		}
+		{
+			height: 3.0d
+			image: "ae2:item/fluix_crystal"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: -9.0d
+			y: -1.0d
+		}
+		{
+			height: 3.0d
+			image: "ae2:item/quantum_entangled_singularity"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			height: 1.0d
+			image: "ae2:block/pattern_provider_alternate_arrow"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 180.0d
+			width: 1.0d
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			height: 4.0d
+			image: "ftbquests:textures/pictures/020.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			height: 5.0d
+			image: "ftbquests:textures/pictures/019.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 15.0d
+			x: 0.5d
+			y: -12.5d
+		}
+	]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"应用能源2是一款经典且实用的物流模组，本章旨在为您提供其基本功能的基本教程。"
+				""
+				"&e若你从未使用过应用能源2，本模组上手可能需要一定时间，但不会太难，请保持耐心。&r"
+				"{image:ftbquests:textures/pictures/022.png width:150 height:150 align:center}"
+			]
+			icon: "ae2:mysterious_cube"
+			id: "279EC44D054EA6D7"
+			min_width: 200
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6B1DF15B66998B74"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "4A8CD9B998EB98B1"
+				type: "checkmark"
+			}]
+			title: "AE2"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["279EC44D054EA6D7"]
+			description: [
+				"将指南针放进充能器中，你可以用能量线缆为其供电，也可以用木制曲柄。"
+				""
+				"同时，充能器还是福鲁伊克斯研究员的工作方块。"
+			]
+			icon: "ae2:charger"
+			id: "005E12397D3FDEA3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CC4B81BAEAD2A81"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "5B4825C4D88E6C5F"
+					item: "ae2:charger"
+					type: "item"
+				}
+				{
+					id: "127068F9C7A983B1"
+					item: "ae2:crank"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["005E12397D3FDEA3"]
+			description: [
+				"寻找陨石，请使用铁镐或以上等级的镐子挖掘陨石。"
+				""
+				"挖开神秘方块，里面有你需要的几种压印模板。"
+				""
+				"挖一些赛特斯石英相关的方块，注意，无暇的赛特斯石英母岩可以通过空间塔或者纸箱带走，你可以暂时不挖掘。"
+			]
+			id: "681E97D82B288B84"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "73B5C357BA0F3D9E"
+				table_id: 4542763558491069150L
+				type: "random"
+			}]
+			tasks: [{
+				id: "630495A1598F4939"
+				item: "ae2:meteorite_compass"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["681E97D82B288B84"]
+			description: [
+				"破坏陨石中的神秘方块即可获得四种压印模板。"
+				""
+				"压印模板可以再生。"
+			]
+			id: "76899A837B4C5CEC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1216F3D120E99A34"
+					item: "ae2:crank"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62BA768F5EDEBE2E"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					id: "22A3AFF3D2542303"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "639E60EA5B083C90"
+					item: "ae2:calculation_processor_press"
+					type: "item"
+				}
+				{
+					id: "4AB5E41A8BDABEB7"
+					item: "ae2:engineering_processor_press"
+					type: "item"
+				}
+				{
+					id: "4A9A38A00E151A2C"
+					item: "ae2:logic_processor_press"
+					type: "item"
+				}
+				{
+					id: "34804DF131CD99D1"
+					item: "ae2:silicon_press"
+					type: "item"
+				}
+				{
+					id: "36BF300DD1EA40FD"
+					item: "ae2:inscriber"
+					type: "item"
+				}
+			]
+			title: "压印模板"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["76899A837B4C5CEC"]
+			id: "7CB8361802FCDFF7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "41ACE1E237B40249"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					count: 6
+					id: "6ABA2670611F00D1"
+					item: "ae2:certus_quartz_crystal"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6CE6DFE9B0B06C4B"
+				item: "ae2:printed_calculation_processor"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["76899A837B4C5CEC"]
+			id: "690C9446214B772E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6A19AB3C6ACDD2EA"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					count: 6
+					id: "6DF1BD9A44AC9600"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "04C7673B9CBAB606"
+				item: "ae2:printed_logic_processor"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["76899A837B4C5CEC"]
+			id: "56AD288276A4345E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "3D492E1ABBD875EC"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39AB6A93ACC74312"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4FC80BDC42A1C500"
+				item: "ae2:printed_engineering_processor"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["76899A837B4C5CEC"]
+			description: ["制作每种电路板都要用到硅板。"]
+			id: "52BE7109FB692405"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "1632AC68A5906196"
+					item: "ae2:printed_silicon"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4AC0FC7DDF33A2C0"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2E1624F31B6925DD"
+				item: "ae2:printed_silicon"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7CB8361802FCDFF7"]
+			id: "570383E668440AB1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "15D6D34524693A59"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "12FA3F1B3FA5F693"
+				item: "ae2:calculation_processor"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["690C9446214B772E"]
+			id: "5070E519F6AFA53B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5206D74543F75CED"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "239FD5D5BEE251C3"
+				item: "ae2:logic_processor"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["56AD288276A4345E"]
+			id: "4ED2D438C7906B40"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "16F5EA9D697CC728"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "61C865D925A602D6"
+				item: "ae2:engineering_processor"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4ED2D438C7906B40"]
+			description: [
+				"开始搭建你的AE2网络吧。"
+				""
+				"控制器的作用是&e接收/储存能量和提供更多频道&r，可以直线连接，但不能十字连接或者摆成2×2正方形。"
+				""
+				"同一个网络中不能存在两个未连接的控制器。"
+				""
+				"控制器在一个直线方向上最多延展七格，你可以搭建成一个7×7×7的立方体。"
+				"{image:ftbquests:textures/pictures/018.png width:100 height:100 align:center}"
+			]
+			icon_scale: 1.4d
+			id: "5ED640720F0BF11A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "63B572C06C553678"
+				item: "ae2:engineering_processor"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "200627D7D19A121E"
+				item: "ae2:controller"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["681E97D82B288B84"]
+			description: [
+				"赛特斯石英可以批量自动化生产。"
+				""
+				"首先，你需要一块有瑕的赛特斯石英母岩。"
+				""
+				"将赛特斯石英块或赛特斯石英母岩和充能的赛特斯石英水晶一起投入水中，可以升级为损坏程度更小的赛特斯石英母岩，但无法升级到无瑕品质。"
+			]
+			id: "1685F830DFFA3133"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4A987F4E38CC8758"
+					table_id: 7285527060494627670L
+					type: "choice"
+				}
+				{
+					id: "73CBC23A41538E7C"
+					item: "ae2:formation_plane"
+					type: "item"
+				}
+				{
+					id: "4C397B0687BDFF28"
+					item: "ae2:import_bus"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7E05B5B4CD65FDBA"
+				item: "ae2:flawed_budding_quartz"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5961AD5175FCB485"]
+			description: [
+				"用线缆可以传递能量和频道。"
+				""
+				"玻璃线缆/智能线缆/包层线缆只能传递八个频道，简易使用智能线缆。"
+				""
+				"若频道过载，整条线路将瘫痪！！！"
+			]
+			id: "413FD844787D0ED2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "6F9355531266ADD0"
+				item: "ae2:fluix_glass_cable"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "7089D812EB752B05"
+				item: { Count: 8, id: "ae2:fluix_glass_cable" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["72386F2202536FB1"]
+			description: ["智能线缆可以显示使用的频道数量。"]
+			id: "175F30D594879B3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "52D7FBF7FA7E1A68"
+					item: "ae2:fluix_smart_cable"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "731F818A70055AC5"
+					item: "ae2:purple_smart_dense_cable"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "6B41124D53479744"
+					item: { Count: 8, id: "ae2:fluix_smart_cable" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "63A86FA668DF4E8C"
+					item: { Count: 8, id: "ae2:fluix_smart_dense_cable" }
+					type: "item"
+				}
+			]
+			title: "智能线缆"
+			x: 5.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["5ED640720F0BF11A"]
+			description: ["制作线缆的材料，也可以传递能量，但无法传递频道。"]
+			id: "5961AD5175FCB485"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "2C1281B973D923D9"
+				item: "ae2:quartz_fiber"
+				type: "item"
+			}]
+			tasks: [{
+				count: 3L
+				id: "3F31BDDD3CFF6A44"
+				item: "ae2:quartz_fiber"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["413FD844787D0ED2"]
+			description: ["制作智能线缆的材料。"]
+			id: "72386F2202536FB1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "1829349A03007CE3"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "4125EC566A40E1DD"
+					item: "ae2:fluix_covered_cable"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 8L
+				id: "050902BBCC946D5A"
+				item: { Count: 8, id: "ae2:fluix_covered_cable" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["49AE74729A717AFD"]
+			description: [
+				"如果一个设备它不占用频道，或者没有成功被分配到频道，那么它仅仅和网络有能量的交互，不会产生其它交互。线缆连接机器可以为其提供频道，AE2的机器相邻链接也可以传递频道。"
+				""
+				"若没有控制器，一个网络最多拥有8个频道。若需要更多频道，则需要添加控制器。一条粗线缆可以传递32个频道，一个控制器每一个面都可以连接一条线缆，一个控制器最多提供32×6=193个频道。"
+			]
+			id: "4B5CB00B45212CFD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "19B40ABE8CF1C1A5"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "71E3BC93C3DBF853"
+				title: "频道"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["413FD844787D0ED2"]
+			description: [
+				"ME网络指的是网络设备相互连接，构成的一个结构。"
+				""
+				"同一个网络内的设备可以互相协作完成基础的工作。"
+				""
+				"注意，AE2的网络可以不加控制器。"
+			]
+			id: "49AE74729A717AFD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CFF8688D6EACF2D"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "78E9881696FDAC4A"
+				title: "网络"
+				type: "checkmark"
+			}]
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["4B5CB00B45212CFD"]
+			description: [
+				"除开我们日常所用的“主网络”，搭建小型ME网络来实现各种功能，这些小型网络可以称为子网。"
+				""
+				"你可以用子网实现物流功能。"
+				""
+				"染色线缆不能互相连接，而都可以与原色线缆连接，利用这一点可以防止网络交叉。"
+			]
+			id: "36467879C3D2C69B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C76973E1F26ED77"
+				item: "ae2:semi_dark_monitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C49C852B184A064"
+				title: "子网"
+				type: "checkmark"
+			}]
+			x: 10.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["369C6FCA5E1578D1"]
+			description: [
+				"ME接口可以作为外部向存储网络的输入口（物品，流体，化学品等均可以）。拥有极高的传输速度。"
+				""
+				"ME接口可以设置缓存，将物品拖入上方的格子（也可以从JEI拖入，流体也可以，通过齿轮图标设置缓存量），ME接口会尝试保持上格子物品数量相同。"
+			]
+			id: "6F0C15BEB8A78053"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F6414F4F3F33309"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "17CB8EDF5B8657E0"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:interface"
+					}
+				}
+				title: "Any #ae2:interface"
+				type: "item"
+			}]
+			title: "接口"
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["36467879C3D2C69B"]
+			description: ["网络A的ME存储总线贴着网络B的ME接口，网络A就可以读取到网络B存储网络中的所有物品。"]
+			id: "2081964443E3ACED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "462BB27FA8AC4DC9"
+					item: "ae2:interface"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "67196AAAB5B2C0B3"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "26A7A1D6789BD273"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:interface"
+					}
+				}
+				title: "Any #ae2:interface"
+				type: "item"
+			}]
+			title: "ME接口的特殊用法"
+			x: 10.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1D16DD3C8F63BDB4"]
+			description: [
+				"样板供应器只负责发配原料，存储网络会检测产物返回，检测到产物全部返回即完成自动合成任务，哪怕产物是你自己放进去的。"
+				""
+				"样板供应器可以用扳手调成单向发配模式。"
+				""
+				"如果样板中的原料既包含了物品，又包含了流体，可以发配到ME接口。"
+			]
+			id: "369C6FCA5E1578D1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36B47BF15345C799"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7E66962CC8105080"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:pattern_provider"
+					}
+				}
+				title: "Any #ae2:pattern_provider"
+				type: "item"
+			}]
+			title: "样板供应器"
+			x: 6.5d
+			y: 4.0d
+		}
+		{
+			id: "49184BCF70AE5208"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4DA22A66C06371F6"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3DEE210C773EA789"
+				title: "AE2原件与设备"
+				type: "checkmark"
+			}]
+			title: "元件"
+			x: -5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["681E97D82B288B84"]
+			description: [
+				"还是一种燃料发电机。"
+				""
+				"为谐振仓提供燃料，它可以为你产生AE能源。"
+			]
+			id: "026E7ECE891760FA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "748FE9151E7BD6DE"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5CAF135EF5EFAB32"
+				item: "ae2:vibration_chamber"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["36467879C3D2C69B"]
+			description: [
+				"水晶谐振发电机（共振生成器）可以凭空产生能量，可以用于为你的子网供电。"
+				""
+				"也推荐使用石英纤维供电。"
+			]
+			id: "2C3AD6F593BBDA8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 6
+					id: "50499F72C59187A9"
+					item: "ae2:crystal_resonance_generator"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3B02216255F431D6"
+					item: "ae2:quartz_fiber"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "175C5EC7866268F7"
+				item: "ae2:crystal_resonance_generator"
+				type: "item"
+			}]
+			title: "水晶谐振发电机"
+			x: 10.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"4ED2D438C7906B40"
+				"279EC44D054EA6D7"
+			]
+			description: [
+				"驱动器用于存放各种磁盘。"
+				""
+				"你可以为驱动器单独设置子网。"
+			]
+			icon_scale: 1.4d
+			id: "186C05B20ED57A8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0D4720D9D637E77F"
+					item: "ae2:drive"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7127F7D31AFE944A"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "01E1F7C6DDB9E4BA"
+				item: "ae2:drive"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["186C05B20ED57A8A"]
+			id: "62D0ADC66DBC612E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1D3A74D7174A0241"
+				title: "磁盘"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["62D0ADC66DBC612E"]
+			description: [
+				"你的物品将被"
+				"磁盘有种类和数量的限制，更高级的磁盘不会增加种类上限，都是63种类。"
+				""
+				"前期更简易使用1k，4k的存储组件。"
+			]
+			id: "2897ED1FA3B8FB43"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 9
+					id: "03725493C840FE05"
+					item: "ae2:cell_component_1k"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "71BCC6FCAA93CE69"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2662D1736BCA0B48"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19FCBB3466F0A2E9"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73A3FD35E704F94D"
+				item: "ae2:cell_component_1k"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2897ED1FA3B8FB43"]
+			id: "6A915EA3F86EA16D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "312E6BCA01226CEA"
+					item: "ae2:cell_component_4k"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2FA4F9D9CED50FE0"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "57B61F36CD183A57"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F23971ADF5AEA4D"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "168466B33AC86B56"
+				item: "ae2:cell_component_4k"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2897ED1FA3B8FB43"]
+			id: "3B1B223E04D155D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0C2BA0C6105C1A4A"
+					item: "ae2:cell_component_16k"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "70A313AFFAE5C271"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D10AF356B257733"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25D48720033C140F"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "49F389B9DE4DC89D"
+				item: "ae2:cell_component_16k"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2897ED1FA3B8FB43"]
+			id: "0AC14333C4E38797"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0DE0E32DFD2BBA82"
+					item: "ae2:cell_component_64k"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7457B7D0717348F3"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BB3399A6B99C2C9"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "66B7FF351C8AE172"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "626813F07BCAC4A0"
+				item: "ae2:cell_component_64k"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2897ED1FA3B8FB43"]
+			id: "763E85A7351E53C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "70AB51B5557B1155"
+					item: "ae2:cell_component_256k"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05E1E402476F13BD"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "177494C1F5E79D7B"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45CC578E2356777A"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6A7E0090482FE359"
+				item: "ae2:cell_component_256k"
+				type: "item"
+			}]
+			x: 10.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["62D0ADC66DBC612E"]
+			id: "202E1B17DA978036"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 9
+					id: "4D05E68730BD7DEB"
+					item: "ae2:item_cell_housing"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5282E7B38CC42824"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "031D7FE96F5E1898"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AE537DA0BE7C3CA"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1341B301FC89BE14"
+				item: "ae2:item_cell_housing"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"26DACBFBC19A01AC"
+				"222DCF3FA6385474"
+			]
+			description: ["用于访问存储网络内的物品，升级为合成终端后可以用终端内物品进行合成。"]
+			id: "2418934A2BBA0112"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "24805DCC921C4DF0"
+				item: "minecraft:crafting_table"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72173B3BEA8C94B1"
+				item: "ae2:terminal"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["36467879C3D2C69B"]
+			description: [
+				"用网络工具检查子网。"
+				""
+				"也可以用ME终端检查子网的存储网络。"
+			]
+			id: "694597C985AE685E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "335243ECC8CE822A"
+				item: "ae2:semi_dark_monitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "57630C458A0C7155"
+				title: "检查子网"
+				type: "checkmark"
+			}]
+			title: "检查网络"
+			x: 12.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["570383E668440AB1"]
+			description: ["用网络工具可以检查网络情况。"]
+			id: "1CA2C57748B7F857"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "744041AD113F6056"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "564746CD01B31E63"
+				item: "ae2:network_tool"
+				type: "item"
+			}]
+			title: "网络工具"
+			x: 1.0d
+			y: -8.0d
+		}
+		{
+			dependencies: ["681E97D82B288B84"]
+			id: "5006BDB270EF14F2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6CAE3254ADD54EBC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "ae2:quartz_wrench"
+					}
+				}
+				title: "Any #ae2:quartz_wrench"
+				type: "item"
+			}]
+			title: "扳手"
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "4F4B64F0F2382D12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3844AC1395DA3265"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BC27E3DECB6CA2D"
+				item: "ae2:storage_bus"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "1905F47708B8D0C2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2967373B8C5038D0"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1E7F506F574D99BC"
+				item: "ae2:import_bus"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "23675787A8F9AA8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2CB2C2ECDC185370"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "53037FC5DDA8F48E"
+				item: "ae2:export_bus"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "1BF7790C16A68675"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D7DED3F934E61EB"
+				table_id: 108221522772011316L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3109232D5565D38A"
+				item: "ae2:toggle_bus"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "3950438D1B406642"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "03C0240DAC2E96E4"
+				table_id: 108221522772011316L
+				type: "random"
+			}]
+			tasks: [{
+				id: "702E199D86B00D7E"
+				item: "ae2:inverted_toggle_bus"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "7B60526E4BF031BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D50B69AE3F8C261"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "052EA8517F0848AE"
+				item: "ae2:annihilation_plane"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "439167ED31A151FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DF2C0128CF6F86A"
+				table_id: 7285527060494627670L
+				type: "random"
+			}]
+			tasks: [{
+				id: "64F3420212CC15A6"
+				item: "ae2:formation_plane"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["49184BCF70AE5208"]
+			id: "0994D071344D1EC3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B4B3F507A45496B"
+				table_id: 108221522772011316L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5B8465C323EE3381"
+				item: "expatternprovider:active_formation_plane"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"4F4B64F0F2382D12"
+				"23675787A8F9AA8A"
+				"7B60526E4BF031BD"
+				"439167ED31A151FB"
+				"1BF7790C16A68675"
+				"1905F47708B8D0C2"
+				"0994D071344D1EC3"
+				"3950438D1B406642"
+			]
+			hide_dependency_lines: true
+			id: "2A6868018937B430"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4A20A0F031C685CC"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "22381362B68FCE11"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E10EE987E17EF36"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "74671B0B6D2DAB3F"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "39CB3AE8938B0665"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C45F1CC7E5ABA78"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "409DA1B8F0122FEA"
+				title: "原件"
+				type: "checkmark"
+			}]
+			title: "元件"
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			id: "71357D7C57634522"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30B9F8A62F6D67E4"
+				title: "升级"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["71357D7C57634522"]
+			id: "45F081A1258A2CD6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "53AFC75A65BEEE00"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6FACCDA207DF9F39"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7FB91B3D34820B88"
+				item: "ae2:basic_card"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["71357D7C57634522"]
+			id: "1851DEA415F3C586"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3BAA29605A609BE7"
+				table_id: 108221522772011316L
+				type: "random"
+			}]
+			tasks: [{
+				id: "56788F79D5FD4774"
+				item: "ae2:advanced_card"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["45F081A1258A2CD6"]
+			id: "560CF7CDD53A48AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "5BC6B133798A1E72"
+				item: "ae2:basic_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1EB6A3BF3FF6C295"
+				item: "ae2:redstone_card"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["45F081A1258A2CD6"]
+			id: "6B0E148A2B37355F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "75AC72276B020116"
+				item: "ae2:basic_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3D18EF7AF7AD7EC4"
+				item: "ae2:capacity_card"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45F081A1258A2CD6"]
+			id: "0A980C7F073BF5EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1CA8A71E219C27E6"
+				item: "ae2:basic_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1452E53A8CDF4986"
+				item: "ae2:void_card"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1851DEA415F3C586"]
+			id: "05753D6231302F47"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3BA20A18D5AF7225"
+				item: "ae2:advanced_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1186B6271273F9ED"
+				item: "ae2:speed_card"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1851DEA415F3C586"]
+			id: "48C9CF10E48F1323"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6FA9C0663B06361B"
+				item: "ae2:advanced_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D2E5AB215D226D7"
+				item: "ae2:inverter_card"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1851DEA415F3C586"]
+			id: "69E5D92FD75EE557"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "05013FD034B449CD"
+				item: "ae2:advanced_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26CF1BA580163B16"
+				item: "ae2:fuzzy_card"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1851DEA415F3C586"]
+			id: "1B364F14263AA6B9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A2FD304CF84CB3C"
+				item: "ae2:advanced_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "04EC85D226EBF664"
+				item: "ae2:equal_distribution_card"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["45F081A1258A2CD6"]
+			id: "76022B193C9FB722"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "0EE8AF94309F6E64"
+				item: "ae2:basic_card"
+				type: "item"
+			}]
+			tasks: [{
+				id: "60BD876AD678E46B"
+				item: "ae2:crafting_card"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"05753D6231302F47"
+				"1B364F14263AA6B9"
+				"69E5D92FD75EE557"
+				"48C9CF10E48F1323"
+				"76022B193C9FB722"
+				"0A980C7F073BF5EA"
+				"560CF7CDD53A48AC"
+				"6B0E148A2B37355F"
+			]
+			hide_dependency_lines: true
+			id: "10E6808E5935B881"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "44E2C19754C64320"
+					table_id: 7654529160775902388L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10CBD215CD8490D6"
+					table_id: 7654529160775902388L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "645309A950BD2BD2"
+					table_id: 7654529160775902388L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4EF13BFD44BC9B09"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19AA2F692AF9553A"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BBB1B16E5BDA9EA"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "4C85FA3D079146ED"
+				title: "升级"
+				type: "checkmark"
+			}]
+			title: "升级"
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5070E519F6AFA53B"]
+			id: "222DCF3FA6385474"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "50ABFADF43AEE63E"
+				item: "ae2:formation_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6D7078A822DF008F"
+				item: "ae2:formation_core"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5070E519F6AFA53B"]
+			id: "26DACBFBC19A01AC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "12D3F361A1C8DC75"
+				item: "ae2:annihilation_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3E8AD17D5836CF01"
+				item: "ae2:annihilation_core"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["186C05B20ED57A8A"]
+			description: ["自动合成需要CPU。"]
+			id: "590F647A475AEFE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21FCF8E6BA432433"
+				title: "自动合成"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["369C6FCA5E1578D1"]
+			description: [""]
+			id: "7DD8B664009512F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "692893BCCCF7FE02"
+				table_id: 7654529160775902388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "754D666C3DFD8904"
+				item: "ae2:molecular_assembler"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["590F647A475AEFE8"]
+			description: [
+				"合成单元与存储组件合成合成存储器。"
+				""
+				"合成处理器的容量决定你合成任务最大发配原料数量。"
+				""
+				"合成CPU需摆成立方体结构，合成存储器/并从处理单元/存储监控器之间可用合成单元填充。"
+			]
+			id: "6D7D8FBDF664ACA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6141DCDBB83CB65B"
+				item: "ae2:cell_component_4k"
+				type: "item"
+			}]
+			tasks: [{
+				id: "128ED164020F9ADA"
+				item: "ae2:crafting_unit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6D7D8FBDF664ACA5"]
+			description: ["合成监控器可以现场查看合成状态，但它不是必须的。"]
+			id: "19280B1BD118C019"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "751756DEE7D199A8"
+				table_id: 7654529160775902388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "064F01B778C09101"
+				item: "ae2:crafting_monitor"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6D7D8FBDF664ACA5"]
+			description: ["能够增加CPU发配材料的性能。"]
+			id: "6994F6BEDB0A71F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6F838A12B0A2EEEE"
+				item: "ae2:crafting_accelerator"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7FF6636D6B3F8B9B"
+				item: "ae2:crafting_accelerator"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["590F647A475AEFE8"]
+			description: [
+				"将编写好的样板放入样板供应器中，在终端中发起自动合成请求后，样板供应器会尝试将原料发配到相邻的分子装配室/容器/机器中。"
+				""
+				"除处理样板之外的样板，原料需发配到分子装配式中进行合成。"
+				""
+				"处理样板原料可以发配到机器，也可以先发配到容器，在用管道输入到机器。"
+			]
+			id: "1D16DD3C8F63BDB4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "6828D27535D56CB4"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			tasks: [{
+				id: "128E8E207D5AE5C3"
+				item: "ae2:blank_pattern"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1D16DD3C8F63BDB4"]
+			description: [""]
+			id: "139E91BDBC173797"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7CAF3F785AEF91E3"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					count: 6
+					id: "645C1E9D2CFEF78C"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "55465361CBDF68AD"
+				item: "ae2:pattern_encoding_terminal"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1D16DD3C8F63BDB4"]
+			description: ["快速放入/管理样板。"]
+			id: "22BF56CE0A656917"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E437D666794FEEA"
+				item: "ae2:pattern_access_terminal"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["369C6FCA5E1578D1"]
+			description: [
+				"各类机器的配方都可以写入处理样板的配方。"
+				""
+				"将写好的样板放进贴着机器的样板供应器中（目的是发放材料到机器中，也可以通过其他方式发配到机器），ME接口和样板供应器可以接受产物（用任意方式回到存储网络即可，包括AE2子网物流或其他模组的管道）。"
+				""
+				"方块形式的样板供应器理论上可以向最多五个面发配原料。若要增加同时发配的原料组数，你需要增加并行处理单元。"
+			]
+			id: "290BE5A253B43A73"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2605CB80695BF022"
+					item: "ae2:pattern_provider"
+					type: "item"
+				}
+				{
+					id: "174D58F717241799"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									1612032754
+									-446086362
+									-1640182810
+									132649248
+								]
+								Name: "Huziyang_"
+								Properties: {
+									textures: [{
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc4MTk1OTg5MTE0OSwKICAicHJvZmlsZUlkIiA6ICI2MDE1YWFmMmU1Njk0MzI2OWUzY2NiZTYwN2U4MTEyMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJIdXppeWFuZ18iLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjAyZDBmMzQ4ZjY5MmMyZjU2MjY3NGU5MjVkMTJjYzZkYzczZDA4ZWE5NzczYmU2ZDRkOGE0ZWJhYjVhN2U4NiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjNTc5OTY4YzY0YzE3MTk3NDBmZDhjMmE0NTE0NjE4NzliMjM4MDAyNTc0ZmNlNDhmN2QxYTdjMzZhMWM3ZDQiCiAgICB9CiAgfQp9"
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "38352E567581B4D6"
+				title: "自动化"
+				type: "checkmark"
+			}]
+			x: 9.0d
+			y: 4.0d
+		}
+		{
+			description: [""]
+			hide_dependency_lines: true
+			id: "6CDC2DB200903711"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6DC2BA4A3D4CC4A5"
+				item: "ae2:semi_dark_monitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5F64C6F222E3C260"
+				title: "远程访问"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6CDC2DB200903711"]
+			description: [
+				"通过无线终端远程访问AE2网络。"
+				""
+				"可以直接升级为合成终端。"
+				""
+				"为正常使用无线终端，你需要无线访问点。"
+			]
+			id: "69CE8F7AA88D4503"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "18F3BED6194F9D31"
+					item: "ae2:charger"
+					type: "item"
+				}
+				{
+					id: "353386896117A749"
+					item: "ae2:calculation_processor"
+					type: "item"
+				}
+				{
+					id: "44BB7C0C9D348289"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3E9990D6914C7A28"
+				item: "ae2:wireless_terminal"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["6CDC2DB200903711"]
+			id: "3316A8A9FBA3ADF8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3ED6ABD67B029654"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A26DE7690F31F2D"
+					table_id: 7654529160775902388L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "225F3663842BACA8"
+				item: "ae2:wireless_access_point"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["3316A8A9FBA3ADF8"]
+			description: ["无线信号增幅器可以扩大无线访问范围，但会大幅增加能量消耗。"]
+			id: "351B31E8A9F21491"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5D4D30871BF54010"
+				item: "ae2:wireless_booster"
+				type: "item"
+			}]
+			tasks: [{
+				id: "67A902B8FDD720DA"
+				item: "ae2:wireless_booster"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["681E97D82B288B84"]
+			description: [
+				"能源接收器可以接收外界能源供AE2网络使用。（当然控制器也可以）"
+				""
+				"控制器能存储的能量有限，为防止网络断电，你最好准备一些能源原件。"
+				""
+				"致密能源元件可以缓存能源元件。"
+				""
+				"有时，你需要为子网添加（致密）能源元件。。。？"
+			]
+			id: "0A19CF8612B294F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2052EDCAA86659D1"
+					item: {
+						Count: 1
+						id: "ae2:energy_cell"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1133E4531727683E"
+					item: {
+						Count: 1
+						id: "ae2:dense_energy_cell"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2EB83F4786185C12"
+					item: {
+						Count: 1
+						id: "ae2:energy_cell"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "032AFB611294C25F"
+					item: "ae2:energy_acceptor"
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["69CE8F7AA88D4503"]
+			id: "5C38EC62FE7F1D22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C5848E980952E12"
+				table_id: 7654529160775902388L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1D6238E85080C33E"
+				item: "ae2wtlib:wireless_pattern_access_terminal"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["69CE8F7AA88D4503"]
+			id: "6BF6C641430D45BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5D579A6A2B5E403C"
+					table_id: 7654529160775902388L
+					type: "random"
+				}
+				{
+					count: 8
+					id: "7A87674CFC0F9684"
+					item: "ae2:blank_pattern"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6B1E28DDB634A4EA"
+				item: "ae2wtlib:wireless_pattern_encoding_terminal"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			description: [
+				"量子链接仓周围放置一圈量子环，形成量子网环结构。"
+				""
+				"将一对量子缠绕态奇点分别放入两个不同的量子网环中，形成量子网桥。每个量子网桥的两端会被并入同一网络。"
+				""
+				"请保证另一方的区块处于加载状态，否则可能会出一些问题。。。"
+			]
+			id: "635DE3D089F7AB20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "62E46C3D5450092C"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "677636420DBD88CC"
+					item: "ae2:quantum_ring"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7B3489BDEEE47E39"
+					item: "ae2:quantum_link"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2FCCEE7906CEC8AC"
+					item: { Count: 8, id: "ae2:quantum_ring" }
+					type: "item"
+				}
+			]
+			title: "量子环"
+			x: -1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"635DE3D089F7AB20"
+				"7F6CD87B2C8DC4D7"
+			]
+			description: [
+				"将奇点和末影粉丢在一起，爆炸后会形成一对量子缠绕态奇点。"
+				""
+				"迷你TNT可以实现小范围爆炸（不会破坏地形）。"
+			]
+			id: "22EDE53B5190311A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "5D7A7D4CEF39E0B3"
+					item: "ae2:ender_dust"
+					type: "item"
+				}
+				{
+					id: "633ECBC6968C2202"
+					item: "ae2:tiny_tnt"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "50B52B148886286C"
+					item: "ae2:singularity"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "28D422A2C50BFAB3"
+					item: { Count: 16, id: "ae2:matter_ball" }
+					type: "item"
+				}
+			]
+			title: "奇点与物质球"
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6CDC2DB200903711"]
+			description: [
+				"物质聚合器用于制造奇点和物质球。"
+				""
+				"你需要先放入一个存储组件。推荐物质球用1k，奇点用64k。"
+				""
+				"为提升生产效率，你需要一种&e快速输入的方式&r（&m或者叫快速存入&r）。"
+			]
+			id: "7F6CD87B2C8DC4D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "01DDE279E4C44219"
+					item: "ae2:cell_component_64k"
+					type: "item"
+				}
+				{
+					id: "6E94F5149C3126C7"
+					item: "ae2:storage_bus"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "444E862EF4066DB2"
+					item: "ae2:speed_card"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4DE36A2B2205355F"
+					item: {
+						Count: 1
+						id: "ae2:energy_cell"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1645253A7F4E496A"
+					item: "ae2:condenser"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "086573CECB6F1627"
+				item: "ae2:condenser"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["351B31E8A9F21491"]
+			description: [""]
+			id: "3B14EBBC31FFF0A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5760AF201A57369B"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+				{
+					count: 2
+					id: "4042DD5D355446D9"
+					item: "minecraft:ancient_debris"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "07A73DCD4656250E"
+				item: "aeinfinitybooster:infinity_card"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["22EDE53B5190311A"]
+			description: ["你的便携终端也可以成为量子网桥的一部分。。。"]
+			id: "58485DDF069446DE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "62D761E58018574F"
+				item: "ae2wtlib:quantum_bridge_card"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["62D0ADC66DBC612E"]
+			id: "001E52105B8DBAFE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1DF95836ABC84B9F"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F20E9D50AE3AC6E"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E18BC8FBB6E12DB"
+				item: "ae2:fluid_cell_housing"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["62D0ADC66DBC612E"]
+			id: "4A13A54882618AF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2F999B4D179651FB"
+					table_id: 7285527060494627670L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FB774C59F591978"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "48ECDC77EC52A44D"
+				item: "appmek:chemical_cell_housing"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+	]
+	title: "应用能源2"
+}

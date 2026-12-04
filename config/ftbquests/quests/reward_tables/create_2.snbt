@@ -1,0 +1,31 @@
+{
+	id: "71508935E76A7B2C"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{ count: 2, item: "create:rose_quartz", random_bonus: 1 }
+		{ count: 2, item: "create:polished_rose_quartz", random_bonus: 1 }
+		{ count: 2, item: "create:gearbox", random_bonus: 1 }
+		{ count: 2, item: "create:vertical_gearbox", random_bonus: 1 }
+		{ item: "create:clutch", random_bonus: 1, weight: 0.5f }
+		{ item: "create:gearshift", random_bonus: 1, weight: 0.5f }
+		{ item: "create:railway_casing", random_bonus: 1, weight: 0.2f }
+		{ count: 2, item: "create:mechanical_bearing", random_bonus: 1 }
+		{ count: 2, item: "create:windmill_bearing", random_bonus: 1 }
+		{ count: 2, item: "create:mechanical_piston", random_bonus: 1 }
+		{ item: "create:rope_pulley", random_bonus: 1, weight: 0.5f }
+		{ count: 2, item: "create:fluid_pipe", random_bonus: 1 }
+		{ item: "create:fluid_tank", random_bonus: 1, weight: 0.5f }
+		{ item: "create:speedometer", random_bonus: 1 }
+		{ item: "create:stressometer", random_bonus: 1 }
+		{ item: "create:stockpile_switch", random_bonus: 1, weight: 0.5f }
+		{ item: "create:content_observer", random_bonus: 1, weight: 0.5f }
+		{ count: 2, item: "create:experience_nugget", random_bonus: 2 }
+		{ item: "create:blaze_cake", random_bonus: 1, weight: 0.3f }
+		{ item: "create:bar_of_chocolate", random_bonus: 1 }
+		{ count: 2, item: "create:filter", random_bonus: 1 }
+		{ item: "create:attribute_filter", random_bonus: 1, weight: 0.5f }
+		{ item: "create:mechanical_arm", random_bonus: 1, weight: 0.3f }
+	]
+	title: "机械动力进阶"
+}

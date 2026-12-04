@@ -1,0 +1,18 @@
+{
+	id: "08F74AA746B1CCDE"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{ item: "integratedterminals:menril_glass", weight: 0.2f }
+		{ count: 3, item: "integrateddynamics:crystalized_menril_chunk", random_bonus: 3 }
+		{ count: 2, item: "integrateddynamics:variable_transformer_input", random_bonus: 2 }
+		{ count: 2, item: "integrateddynamics:variable_transformer_output", random_bonus: 2 }
+		{ item: "minecraft:piston", random_bonus: 1, weight: 0.5f }
+		{ item: "minecraft:sticky_piston", weight: 0.1f }
+		{ item: "minecraft:slime_ball", random_bonus: 1, weight: 0.12f }
+		{ item: "integrateddynamics:crystalized_menril_block" }
+		{ count: 16, item: "integrateddynamics:variable", random_bonus: 24 }
+		{ count: 4, item: "integrateddynamics:cable", random_bonus: 4 }
+	]
+	title: "ID"
+}

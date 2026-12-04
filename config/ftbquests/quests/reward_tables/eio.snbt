@@ -1,0 +1,16 @@
+{
+	id: "1D5EF12BECC01CF5"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{ count: 8, item: "enderio:grains_of_infinity", random_bonus: 16 }
+		{ item: "enderio:dark_steel_ingot", random_bonus: 3 }
+		{ count: 6, item: "enderio:conduit_binder_composite", random_bonus: 6 }
+		{ count: 10, item: "enderio:conduit_binder", random_bonus: 12 }
+		{ count: 2, item: "enderio:energy_conduit", random_bonus: 2, weight: 0.3f }
+		{ count: 2, item: "enderio:fluid_conduit", random_bonus: 2, weight: 0.3f }
+		{ count: 2, item: "enderio:item_conduit", random_bonus: 2, weight: 0.3f }
+		{ item: "enderio:extraction_speed_upgrade_1", weight: 0.6f }
+	]
+	title: "EIO"
+}

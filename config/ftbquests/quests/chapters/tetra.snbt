@@ -1,0 +1,14 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tetra"
+	group: "51C27C0EEAAF1774"
+	icon: "tetra:basic_workbench"
+	id: "5F9AB391CB1AFE91"
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [ ]
+	title: "Tetra"
+}

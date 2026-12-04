@@ -1,0 +1,11 @@
+{
+	id: "315888DD32FA40EB"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{ item: "ae2:logic_processor", random_bonus: 1, weight: 0.8f }
+		{ item: "ae2:calculation_processor", random_bonus: 2 }
+		{ item: "ae2:engineering_processor", weight: 0.5f }
+	]
+	title: "ae2 挑战"
+}

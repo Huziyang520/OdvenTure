@@ -1,0 +1,14 @@
+{
+	id: "01008C197B1E4BA3"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{ item: "immersiveengineering:component_steel", random_bonus: 1, weight: 0.5f }
+		{ item: "immersiveengineering:component_iron", random_bonus: 2 }
+		{ count: 4, item: "immersiveengineering:wirecoil_copper", random_bonus: 2 }
+		{ count: 2, item: "immersiveengineering:wirecoil_electrum", random_bonus: 2 }
+		{ count: 2, item: "immersiveengineering:connector_lv", random_bonus: 2 }
+		{ count: 2, item: "immersiveengineering:connector_mv", random_bonus: 2 }
+	]
+	title: "IE 基础"
+}

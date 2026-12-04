@@ -1,0 +1,182 @@
+
+["Goety Ladder Entities"]
+
+	["Goety Ladder Entities"."Void Gel"]
+
+		["Goety Ladder Entities"."Void Gel".Attributes]
+			#Void Gel base max health, Default: 30.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidGelHealth = 30.0
+			#Void Gel movement speed, Default: 0.23
+			#Range: 0.0 ~ 1.0
+			voidGelSpeed = 0.23
+			#Void Gel base attack damage, Default: 10.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidGelAttackDamage = 10.0
+			#Void Gel armor points, Default: 0.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidGelArmor = 0.0
+			#Void Gel knockback resistance, Default: 0.75
+			#Range: 0.0 ~ 1.0
+			voidGelKnockbackResist = 0.75
+			#Void Gel follow/aggro range, Default: 32.0
+			#Range: 4.0 ~ 128.0
+			voidGelFollowRange = 32.0
+
+		["Goety Ladder Entities"."Void Gel".Combat]
+			#Retaliate duration in seconds after being hit, Default: 3.0
+			#Range: 0.0 ~ 60.0
+			voidGelRetaliateDuration = 3.0
+			#Extra damage dealt during retaliate, Default: 10.0
+			#Range: 0.0 ~ 100.0
+			voidGelRetaliateExtraDamage = 10.0
+			#Damage dealt by death explosion, Default: 8.0
+			#Range: 0.0 ~ 100.0
+			voidGelDeathExplosionDamage = 8.0
+			#Death explosion radius in blocks, Default: 4.0
+			#Range: 0.5 ~ 32.0
+			voidGelDeathExplosionRadius = 4.0
+
+		["Goety Ladder Entities"."Void Gel".Features]
+			#Enable retaliate mechanic, Default: true
+			voidGelRetaliateEnabled = true
+			#Enable death explosion, Default: true
+			voidGelDeathExplosionEnabled = true
+			#Apply stored buffs to entities hit by death explosion, Default: true
+			voidGelDeathBuffApplyEnabled = true
+
+	["Goety Ladder Entities"."Void Skeleton Servant"]
+
+		["Goety Ladder Entities"."Void Skeleton Servant".Attributes]
+			#Void Skeleton max health, Default: 25.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidSkeletonHealth = 25.0
+			#Void Skeleton movement speed, Default: 0.27
+			#Range: 0.0 ~ 1.0
+			voidSkeletonSpeed = 0.27
+			#Void Skeleton melee damage, Default: 4.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidSkeletonAttackDamage = 4.0
+			#Void Skeleton armor points, Default: 2.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidSkeletonArmor = 2.0
+			#Void Skeleton follow range, Default: 32.0
+			#Range: 4.0 ~ 128.0
+			voidSkeletonFollowRange = 32.0
+
+		["Goety Ladder Entities"."Void Skeleton Servant".Arrows]
+			#Base arrow damage, Default: 5.0
+			#Range: 0.0 ~ 100.0
+			voidSkeletonArrowDamage = 5.0
+			#Arrow speed multiplier, Default: 2.2
+			#Range: 0.10000000149011612 ~ 10.0
+			voidSkeletonArrowSpeed = 2.200000047683716
+			#Default Void level for arrows (0-5), Default: 1
+			#Range: 0 ~ 5
+			voidSkeletonDefaultVoidLevel = 1
+			#Default slow duration from arrows in seconds, Default: 2
+			#Range: 0 ~ 60
+			voidSkeletonDefaultSlowDuration = 2
+			#Default Void damage percentage from arrows, Default: 0.05
+			#Range: 0.0 ~ 1.0
+			voidSkeletonDefaultVoidDamagePercent = 0.05000000074505806
+
+		["Goety Ladder Entities"."Void Skeleton Servant".Features]
+			#Enable hostile mode when unowned, Default: true
+			voidSkeletonHostileModeEnabled = true
+			#Enable Void damage for Void Skeleton projectiles, Default: true
+			voidSkeletonVoidDamageEnabled = true
+
+	["Goety Ladder Entities"."Void Totem"]
+
+		["Goety Ladder Entities"."Void Totem".Attributes]
+			#Void Totem max health, Default: 60.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidTotemHealth = 30.0
+			#Void Totem armor points, Default: 10.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidTotemArmor = 2.0
+			#Void Totem knockback resistance, Default: 1.0
+			#Range: 0.0 ~ 1.0
+			voidTotemKnockbackResist = 1.0
+
+		["Goety Ladder Entities"."Void Totem".Combat]
+			#Shoot interval in ticks, Default: 100
+			#Range: 5 ~ 6000
+			voidTotemShootInterval = 150
+			#Base projectile damage, Default: 8.0
+			#Range: 0.0 ~ 100.0
+			voidTotemShootDamage = 8.0
+			#Explosion base damage, Default: 24.0
+			#Range: 0.0 ~ 200.0
+			voidTotemExplosionDamage = 24.0
+			#Explosion radius in blocks, Default: 5.0
+			#Range: 0.5 ~ 32.0
+			voidTotemExplosionRadius = 5.0
+			#Health healed to owner on explosion, Default: 15.0
+			#Range: 0.0 ~ 100.0
+			voidTotemHealAmount = 15.0
+			#Damage multiplier when hit by Void damage, Default: 1.6
+			#Range: 0.10000000149011612 ~ 10.0
+			voidTotemVoidDamageMultiplier = 1.600000023841858
+			#Damage multiplier when hit by pickaxe, Default: 3.0
+			#Range: 0.10000000149011612 ~ 10.0
+			voidTotemPickaxeDamageMultiplier = 3.0
+			#Revenge tracking duration in seconds, Default: 10
+			#Range: 0 ~ 120
+			voidTotemRevengeDuration = 10
+			#Emerging time in ticks before activation, Default: 40.0
+			#Range: 0.0 ~ 200.0
+			voidTotemEmergingTime = 40.0
+
+		["Goety Ladder Entities"."Void Totem".Features]
+			#Enable explosion when destroyed, Default: true
+			voidTotemExplosionOnDeathEnabled = true
+			#Heal owner when totem explodes, Default: true
+			voidTotemHealOwnerOnExplosionEnabled = true
+			#Enable revenge mode - targets last attacker, Default: true
+			voidTotemRevengeModeEnabled = true
+			#Void Totem takes more damage from Void damage, Default: true
+			voidTotemVoidDamageWeaknessEnabled = true
+
+	["Goety Ladder Entities"."Void Zombie Servant"]
+
+		["Goety Ladder Entities"."Void Zombie Servant".Attributes]
+			#Void Zombie max health, Default: 30.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidZombieHealth = 30.0
+			#Void Zombie movement speed, Default: 0.25
+			#Range: 0.0 ~ 1.0
+			voidZombieSpeed = 0.25
+			#Void Zombie attack damage, Default: 4.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidZombieAttackDamage = 4.0
+			#Void Zombie armor points, Default: 2.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidZombieArmor = 2.0
+			#Void Zombie follow range, Default: 32.0
+			#Range: 4.0 ~ 128.0
+			voidZombieFollowRange = 32.0
+
+		["Goety Ladder Entities"."Void Zombie Servant"."Void Wane"]
+			#Default Void Wane duration in seconds in block, Default: 5
+			#Range: > 0
+			voidZombieDefaultWaneDuration = 0
+			#Default Void Wane level (0-5) in block, Default: 0
+			#Range: 0 ~ 5
+			voidZombieDefaultWaneLevel = 0
+
+		["Goety Ladder Entities"."Void Zombie Servant".Teleport]
+			#Teleport cooldown in ticks, Default: 60
+			#Range: 0 ~ 600
+			voidZombieTeleportCooldown = 60
+			#Chance to teleport when hit (0.5 = 50%), Default: 0.5
+			#Range: 0.0 ~ 1.0
+			voidZombieTeleportChance = 0.5
+
+		["Goety Ladder Entities"."Void Zombie Servant".Features]
+			#Enable teleport when hit, Default: true
+			voidZombieTeleportEnabled = true
+			#Enable hostile mode when unowned, Default: true
+			voidZombieHostileModeEnabled = true
+

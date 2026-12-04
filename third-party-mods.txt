@@ -1,0 +1,47 @@
+Third-Party Mods Not Hosted on CurseForge
+==========================================
+
+This modpack includes some mods that are not available on CurseForge.
+These mods are sourced from Modrinth and other approved platforms.
+
+Mods from Modrinth:
+-------------------
+1. OneEnoughItem (OEI) - https://modrinth.com/mod/one-enough-item
+   - License: GPL-3.0-only
+   - Author: MerrySnow
+   - Description: Item unification mod
+
+2. OneEnoughBlock (OEB) - Part of OE series
+   - License: GPL-3.0-only
+   - Author: MerrySnow
+
+3. OneEnoughFluid (OEF) - Part of OE series
+   - License: GPL-3.0-only
+   - Author: MerrySnow
+
+4. OELib (One Enough Lib) - https://modrinth.com/mod/oelib
+   - License: MIT
+   - Author: Flechazo098
+   - Description: Library for OE series mods
+
+5. odventure-core - https://modrinth.com/mod/odventure-core
+   - License: All Rights Reserved
+   - Author: liluo23
+   - Description: Display blocks for trophies and medals
+
+Other Third-Party Mods:
+-----------------------
+- capsidfix-1.0.0.jar
+- kjsindustrialforegoing-1.0.jar
+- kubejs_mystical_agriculture-0.1.0.jar
+- odventure_core-1.0.2.jar
+- searchonmcmod-forge-1.20.x-0.1.0.jar
+- visual_loot_edit-1.1.0.jar
+- visual_recipe_editor1.20.1-1.1.0.jar
+
+Notes:
+------
+- All third-party mods are included with proper licensing and author credits
+- Mods follow MIT/GPL or equivalent open licenses
+- No modifications were made to any mod files
+- This pack complies with CurseForge's Third Party Mods policy

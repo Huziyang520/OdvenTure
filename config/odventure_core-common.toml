@@ -1,0 +1,9 @@
+
+[gameplay]
+	#是否屏蔽铁砧对成品改名。
+	#Whether to block anvil renaming of finished items.
+	enableAnvilBlock = true
+	#是否支持潜行右键取回(关闭则只能破坏取回)。
+	#Whether sneak right-click retrieves the item (off = break only).
+	enableSneakRetrieve = true
+

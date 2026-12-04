@@ -1,0 +1,1512 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "0AFDE2E73DFE93AE"
+	group: "13C1AACD3766AB8A"
+	icon: "thermal:dynamo_stirling"
+	id: "0AFDE2E73DFE93AE"
+	images: [
+		{
+			height: 1.6d
+			image: "thermal:block/cells/fluid_cell_bottom"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.6d
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			height: 1.6d
+			image: "thermal:block/cells/energy_cell_side"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.6d
+			x: -1.0d
+			y: -4.0d
+		}
+	]
+	order_index: 7
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"老牌科技模组。"
+				""
+				"支持六个面的自定义物流配置。支持一些插件。"
+				""
+				"匠魂与热力有大量联动。"
+			]
+			id: "60D24ADC68A7A325"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73E3942F8E64D4C3"
+				item: "supplementaries:flax_seeds"
+				type: "item"
+			}]
+			size: 1.6d
+			subtitle: "RF起源"
+			tasks: [{
+				id: "222CCB053EEF41AB"
+				title: "热力系列"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "3F75B34CBA8AA67C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DCE6DEE5FD68016"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			subtitle: "依旧高级熔炉"
+			tasks: [{
+				id: "618BC3883271ADBE"
+				item: "thermal:machine_furnace"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "329317F0E997A10A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2FAFF66904219D71"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "13253B294390C7AF"
+				item: "thermal:machine_sawmill"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "2D4D4A8E73D860CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0904246D620807E0"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24EAE4B8DE0B4B15"
+				item: "thermal:machine_pulverizer"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			description: ["单方块合金制作机器。"]
+			id: "3BD8DA063B5DDFF2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0C17045F9748E715"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36FE6EB9EB8662E5"
+				item: "thermal:machine_smelter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "1A2000063B235B7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "38BEBA0BA9F248B5"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "232059F179D86186"
+				item: "thermal:machine_frame"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "68084774470C04ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "415BB73C38ABC856"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "62E84C052E9C368C"
+				item: "thermal:rf_coil"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "1BDC1F9B4CB16172"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CE63CD42A957781"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7C070682D74DEC4C"
+				item: "thermal:basalz_powder"
+				type: "item"
+			}]
+			title: "催化剂"
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "180D27A2E599C8F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "0B19C23B4EADC5CD"
+					item: "thermal:slag"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7897A9608646A694"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "00AC0B3E4A98CE38"
+				item: "thermal:slag"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3BD8DA063B5DDFF2"]
+			id: "5B52CAB12972427A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "12FB786B135DD656"
+					item: "thermal:rich_slag"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4BF5D859EA34AC5A"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2E148A39C31C9654"
+				item: "thermal:rich_slag"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5B52CAB12972427A"]
+			id: "579DCA46A3AACD0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "015ECCB8B58C8BB7"
+					item: "thermal:phytogro"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "687F97ED6398B6E1"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			subtitle: "超级肥料！"
+			tasks: [{
+				id: "2A1671EB920626E6"
+				item: "thermal:phytogro"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["68084774470C04ED"]
+			description: ["需要与真的树木相邻。"]
+			id: "49529969ED3804BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "217B5F7E831999A7"
+					item: "minecraft:acacia_sapling"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B4E6DE1858C88B8"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1CF275FCF524D9BC"
+				item: "thermal:device_tree_extractor"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["49529969ED3804BB"]
+			id: "0D835F28DF8BCF27"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4BC4432ECE6EA99D"
+					item: "thermal:latex_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40C930B925026D2E"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "60027DB024DF4894"
+				item: "thermal:latex_bucket"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0D835F28DF8BCF27"
+				"49529969ED3804BB"
+			]
+			id: "546C20986E2A45CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "400A139FA9EB6165"
+					item: "thermal:rubber"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A06801C69C052BF"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "637A4625D01E2C72"
+				item: "thermal:rubber"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["546C20986E2A45CA"]
+			id: "29F2D2F9018737B4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "2540DA422CBCA5CE"
+					item: "thermal:cured_rubber"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B0B2B4AF23A965B"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1FE07ED4D0955026"
+				item: "thermal:cured_rubber"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"4CF32FA4CE994CBC"
+				"29F2D2F9018737B4"
+			]
+			id: "24D373E5C49BC653"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1844BD93A5976ED4"
+					item: {
+						Count: 1
+						id: "thermal:energy_cell"
+						tag: {
+							BlockEntityTag: {
+								Energy: 0
+								EnergyMax: 1000000
+								EnergyRecv: 1000
+								EnergySend: 1000
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6D3072C7C48ABCA0"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "67DEE301E5DAA159"
+				item: {
+					Count: 1
+					id: "thermal:energy_cell"
+					tag: {
+						BlockEntityTag: {
+							Energy: 0
+							EnergyMax: 1000000
+							EnergyRecv: 1000
+							EnergySend: 1000
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			id: "4CF32FA4CE994CBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7438ABC1038081DD"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "44B959255B3FC9B3"
+				item: "thermal:energy_cell_frame"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "222DEF76AB2EFF5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4E451F485ADBFAC8"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "310F53A92640FD8F"
+					item: "thermal:machine_insolator"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7DA329E9904A86C4"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6B87709236267B12"
+				item: "thermal:machine_insolator"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["578DCE01EE4009B3"]
+			id: "3F628CC3BB230683"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "64963319413C82ED"
+					item: "thermal:compost"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7565A0C41C7C480A"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3E18848FAC3D03AF"
+				item: "thermal:compost"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["1BE1F59A5DF172D1"]
+			id: "578DCE01EE4009B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "18FED7FB295D6D2A"
+					item: "minecraft:bone_meal"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6599D368837E9695"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "104EC8EDC41609E6"
+				item: "thermal:device_composter"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			id: "1BE1F59A5DF172D1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "6716B5EFF01AFBA4"
+					item: "thermal:redstone_servo"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2533F8B802FF1BD8"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B3BDA22F27B9D95"
+				item: "thermal:redstone_servo"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"1BE1F59A5DF172D1"
+				"29F2D2F9018737B4"
+			]
+			id: "55FC8AF9116ABDDE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "357FE594B926D3B1"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "550F3958888D4D31"
+				item: {
+					Count: 1
+					id: "thermal:fluid_cell"
+					tag: {
+						BlockEntityTag: {
+							TankInv: [{
+								Amount: 0
+								Capacity: 32000
+								FluidName: "minecraft:empty"
+								Tank: 0b
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"55FC8AF9116ABDDE"
+				"1BE1F59A5DF172D1"
+				"29F2D2F9018737B4"
+			]
+			id: "6C0E1DC2908813DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "136C7727D51ED481"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "07F9F620B4D3153D"
+				item: {
+					Count: 1
+					id: "thermal:fluid_cell"
+					tag: {
+						BlockEntityTag: {
+							TankInv: [{
+								Amount: 0
+								Capacity: 32000
+								FluidName: "minecraft:empty"
+								Tank: 0b
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["68084774470C04ED"]
+			description: ["提供了9个格子的充能器。"]
+			id: "59C30107439F321B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "27F4038EEE2D32A0"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A83ED5B8DC60FC2"
+				item: "thermal:charge_bench"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["68084774470C04ED"]
+			description: ["充能与注液。"]
+			id: "20CD7B8571773779"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00E9682672EF3979"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "383009FC830CC3FB"
+				item: "thermal:tinker_bench"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "4CE16E8AA2161058"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1874CA346C180192"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0948E89857333EC7"
+				item: "thermal:machine_centrifuge"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "46B404CCE704C20D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B654E0EF24D4457"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7F51313603D2B542"
+				item: "thermal:machine_press"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "3DF0773D06709434"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BEE579C70B506AF"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5AB53A96618E3AEF"
+				item: "thermal:machine_crucible"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "1BCBE947F561CFF6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52178F243C2EDEEF"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "071330A8A0FB80EF"
+				item: "thermal:machine_chiller"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "1757DF80BF996F52"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "792D51EF15A14857"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4DB7B0D45293BA36"
+				item: "thermal:machine_refinery"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "6AD9CB7D1F5189E6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "18487FA243733C4E"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "26F592BEDDA1FFDC"
+				item: "thermal:machine_pyrolyzer"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "4AC8941E2D126CB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40363674DF724D6A"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4FF30475B076BB7E"
+				item: "thermal:machine_bottler"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "2EF02C4F20C2142D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "050F5B858E847E40"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60564714C73481B9"
+				item: "thermal:machine_brewer"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			id: "5F7FB0054F00EBA8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "701D03CE5AEB9519"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5D06DBB12E91EA1D"
+				item: "thermal:machine_crystallizer"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1A2000063B235B7A"]
+			description: ["上方用于记录配方，下方是材料栏。材料栏的材料够合成至少一个就会开始合成，可用于某些被动产线。"]
+			id: "50F52B0A63A04ABD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "21C82B1B9B2066C6"
+					item: "thermal:machine_crafter"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E074922DB588182"
+					table_id: 2987164761921948555L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4D3F8C968E0575D1"
+				item: "thermal:machine_crafter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			id: "694EE2CEA842BE5A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20D287C7EF013AC9"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "0BB7ADCDEE80B3F7"
+				item: "thermal:upgrade_augment_1"
+				type: "item"
+			}]
+			x: -5.6d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			id: "32A869B5F592FB30"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "706E53D4EA0F0280"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "41AD18C11BECEDCC"
+				item: "thermal:upgrade_augment_2"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			id: "2E825EEC04B36749"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65C58D9CD1A27DF7"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "77D8653585DD5AF2"
+				item: "thermal:upgrade_augment_3"
+				type: "item"
+			}]
+			x: -8.4d
+			y: -0.7d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "7761DE881C110CF9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7F858DD5E8767249"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "466B183E1C0F39F1"
+				item: "thermal:item_filter_augment"
+				type: "item"
+			}]
+			x: -7.7d
+			y: 2.220446049250313E-16d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "0EABE6A1B7A5FB43"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "222C25F60CBF83EF"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "39FB63AF76F267AA"
+				item: "thermal:rf_coil_augment"
+				type: "item"
+			}]
+			x: -8.4d
+			y: 0.7000000000000004d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "181B6A45DB11B50E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6EF493A40B6B2358"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "20B497665D5F1667"
+				item: "thermal:rf_coil_storage_augment"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.7000000000000004d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "40D4270EFE03973D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25D4E2AA965FA20E"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "39776DCEC8BAB52E"
+				item: "thermal:rf_coil_xfer_augment"
+				type: "item"
+			}]
+			x: -5.6000000000000005d
+			y: 0.7000000000000004d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "7ED8381A781B3C32"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "168925F8DF38990B"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "5769C76049617821"
+				item: "thermal:fluid_tank_augment"
+				type: "item"
+			}]
+			x: -7.7d
+			y: 1.4000000000000006d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "68768772C3334B19"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0AF870267A19529A"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "53A1AEF8FB6673C4"
+				item: "thermal:fluid_filter_augment"
+				type: "item"
+			}]
+			x: -6.3d
+			y: 2.220446049250313E-16d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "37C47C1D0A4C11BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "47366C26DD0CFAF8"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "330E6AC100C8ADC9"
+				item: "thermal:xp_storage_augment"
+				type: "item"
+			}]
+			x: -6.3d
+			y: 1.4000000000000006d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "24A40AEACAD914FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "50B98D28FD0DD4CC"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "052AA3260D622CBB"
+				item: "thermal:machine_speed_augment"
+				type: "item"
+			}]
+			x: -8.4d
+			y: 2.1000000000000005d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "4081220C80B6EA62"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EC981B578C8D619"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "6388D475A1DA7B62"
+				item: "thermal:machine_efficiency_augment"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.1000000000000005d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "1192CF19E0E7D542"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5424F6BDDD0A420F"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "526A0E2A1AC8F8C0"
+				item: "thermal:machine_output_augment"
+				type: "item"
+			}]
+			x: -5.6000000000000005d
+			y: 2.1000000000000005d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "43DF1B089ABC4076"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FD04A40112AA576"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "64DAFC22BFA9061D"
+				item: "thermal:machine_catalyst_augment"
+				type: "item"
+			}]
+			x: -7.7d
+			y: 2.8000000000000007d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "49CD58A2DF7FE0F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "33CE8DECC0741FCD"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "7ECA9DE55C795975"
+				item: "thermal:machine_cycle_augment"
+				type: "item"
+			}]
+			x: -6.3d
+			y: 2.8000000000000007d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "53C8627869F40116"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "351C0F91C75B3E8E"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "320100101ED84CAA"
+				item: "thermal:machine_null_augment"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 6.3d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "03B1104FA5E29B9D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "782A52B1C7AE339E"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "703ABFD97F2C4909"
+				item: "thermal:dynamo_output_augment"
+				type: "item"
+			}]
+			x: -8.4d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "4AE02829E246D8D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5E2779D5CF02D605"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "1BD3136FB7AD3518"
+				item: "thermal:dynamo_fuel_augment"
+				type: "item"
+			}]
+			x: -5.6000000000000005d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "421F0C6E3A409578"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65F78B105783809C"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "2077FD4D0B7A2A52"
+				item: "thermal:dynamo_throttle_augment"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 4.8999999999999995d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "12216FEDAE89E180"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56C645218CFBE43E"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "13E9C280098BC026"
+				item: "thermal:area_radius_augment"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "5E3DD38E34F9B662"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "269440DB5523349F"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "377CDD6F664C8356"
+				item: "thermal:potion_amplifier_augment"
+				type: "item"
+			}]
+			x: -7.7d
+			y: 4.2d
+		}
+		{
+			dependencies: ["5AF3A2C5C402E7FF"]
+			icon_scale: 0.8d
+			id: "2E7DE465ED12D153"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B20CEC8ADD36BBE"
+				table_id: 2987164761921948555L
+				type: "random"
+			}]
+			shape: "diamond"
+			size: 1.4d
+			tasks: [{
+				id: "72CFB116F5F223FE"
+				item: "thermal:potion_duration_augment"
+				type: "item"
+			}]
+			x: -6.3d
+			y: 4.199999999999999d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "5AF3A2C5C402E7FF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "216752E5E4C3ED7E"
+				title: "升级插件"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["1368D62C0860DB66"]
+			id: "21994416466F7682"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "7D21A898EBDB0555"
+				item: "thermal:energy_duct"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7E185392C61B5B1E"
+				item: "thermal:energy_duct"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["21994416466F7682"]
+			id: "4E82CFBCA17AD8F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "47E0BACAFC30D577"
+				item: "thermal:energy_limiter_attachment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5EB6D2763F60B8DD"
+				item: "thermal:energy_limiter_attachment"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1368D62C0860DB66"]
+			description: [
+				"要安装伺服器才能抽取，安装过滤器可以设置过滤。"
+				""
+				"扳手右键可以取出内部元件。"
+			]
+			id: "1932720C039B9CC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "1A036B65292E115C"
+					item: "thermal:fluid_duct"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "662D0F5FC99BA09B"
+					item: "thermal:fluid_duct_windowed"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "606414CD8B424194"
+				item: "thermal:fluid_duct"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1932720C039B9CC4"]
+			id: "724950F4FA08423F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "60BDFD1C812368FC"
+				item: "thermal:servo_attachment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2EF651678E0889D8"
+				item: "thermal:servo_attachment"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1932720C039B9CC4"]
+			id: "63E7C40823F983A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "05E4EF1E1FE7E6EF"
+				item: "thermal:filter_attachment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "217F5A8AE95CB810"
+				item: "thermal:filter_attachment"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1932720C039B9CC4"]
+			id: "32F565762CC5ABD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "5D4785649371906B"
+				item: "thermal:turbo_servo_attachment"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B0013F2D891EB3D"
+				item: "thermal:turbo_servo_attachment"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["60D24ADC68A7A325"]
+			id: "1368D62C0860DB66"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "48E14A90C98CE776"
+				title: "热力系列-物流"
+				type: "checkmark"
+			}]
+			title: "热力物流模块"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1368D62C0860DB66"]
+			description: ["自行配置每个面的输入输出以及输入输出效率上限。"]
+			id: "71FBFB604BF5E50C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "36B82384FD93C4F3"
+				item: {
+					Count: 1
+					id: "thermal:energy_cell"
+					tag: {
+						BlockEntityTag: {
+							Energy: 0
+							EnergyMax: 1000000
+							EnergyRecv: 1000
+							EnergySend: 1000
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1368D62C0860DB66"]
+			description: ["自行配置每个面的输入输出以及输入输出效率上限。"]
+			id: "48F8FE1CF9E08FF3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "27E131F96E36B807"
+				item: {
+					Count: 1
+					id: "thermal:fluid_cell"
+					tag: {
+						BlockEntityTag: {
+							TankInv: [{
+								Amount: 0
+								Capacity: 32000
+								FluidName: "minecraft:empty"
+								Tank: 0b
+							}]
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1368D62C0860DB66"]
+			id: "38C6C1F1F2B0A567"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "64E3BAA9EF5F928A"
+				item: "thermal:fluid_tank_augment"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+	]
+	title: "热力系列"
+}

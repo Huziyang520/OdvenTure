@@ -1,0 +1,415 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "longzhongshengwu"
+	group: "4AB9DAC75B91EA44"
+	icon: "cagedmobs:hopping_mob_cage"
+	id: "597F1B615A4C7487"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"强力的资源类模组，解放双手和大脑！"
+				""
+				"用法：DNA采集器攻击生物获取其DNA，然后对着装有DNA的采集器U键查看所需环境方块，先将环境方块放入生物笼中，再放入DNA即可自动生产。"
+			]
+			icon: "cagedmobs:mob_cage"
+			id: "7CEA5F046044FB8A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "4FF8E0D20793CF4A"
+				item: "cagedmobs:mob_cage"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "49B2B9DC2F8F4B69"
+				item: "cagedmobs:mob_cage"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CEA5F046044FB8A"]
+			id: "3C9B560870211795"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1791A778ABA2E0D5"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "46614389A2F4F0F9"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "59F14DF662309A9E"
+				item: "cagedmobs:dna_sampler"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7CEA5F046044FB8A"]
+			description: ["将产物漏到下方的容器中。"]
+			id: "2B98F3A96BADCD2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "040D9D98BE6375AE"
+					item: "cagedmobs:hopping_mob_cage"
+					type: "item"
+				}
+				{
+					id: "1AB88A7EF66068F4"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "343A486D15B318CA"
+				item: "cagedmobs:hopping_mob_cage"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3C9B560870211795"]
+			id: "7FDC7789F1E618B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "6D50848617E2355D"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CEEB41B87F4372B"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "305CCEB053FD36C9"
+				item: "cagedmobs:diamond_dna_sampler"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7FDC7789F1E618B7"]
+			id: "23FCB3F349E76DFB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7648C7B76600DDD4"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "30C0DA361C686715"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "110196FD3D088F67"
+				item: "cagedmobs:netherite_dna_sampler"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["23FCB3F349E76DFB"]
+			id: "5A624D05B4A228D9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "0F681332DF3E17BA"
+					item: "mysticalagradditions:nether_star_shard"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CE25B17D3B7B848"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6C1837F6CE8FBE60"
+				item: "mysticalagradditions:nether_star_shard"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"248367738E9F5AD6"
+				"5A624D05B4A228D9"
+				"67CC65EA5D1CFD4D"
+			]
+			id: "7D1277CD424DD265"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3AAAB334339D8DCF"
+					item: "cagedmobs:speed_i_upgrade"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6AAF95FA6AC69ADE"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "436B6F55A8A75964"
+				item: "cagedmobs:speed_ii_upgrade"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"7D1277CD424DD265"
+				"467CED2D604DE58E"
+				"67CC65EA5D1CFD4D"
+			]
+			id: "1D9BBC99C080110E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2277CB924609AA19"
+					item: "cagedmobs:speed_i_upgrade"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47B65B4B51274AF4"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5F37FDAB628CD490"
+				item: "cagedmobs:speed_iii_upgrade"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "248367738E9F5AD6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4D13BCA344ADC9B4"
+					item: "cagedmobs:speed_i_upgrade"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7896B8A23EB839C5"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "214CBDE0CC753ED3"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["23FCB3F349E76DFB"]
+			id: "21EFB5547526449E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "42F61CEDABBC465E"
+					item: "quark:dragon_scale"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5CCF9364F2B52F57"
+					item: "tconstruct:dragon_scale"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "7F1AD1480AC8BC25"
+					item: "irons_spellbooks:dragonskin"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F4E192E71E2300F"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 12L
+				id: "5F4C9E2461DA94BA"
+				item: "cagedmobs:dragon_scale"
+				type: "item"
+			}]
+			title: "？！鳞鳞？？"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "17CD8A22BF3807ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39699361A5A3FD2F"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6693E4FE0FCDDD5F"
+				item: "cagedmobs:looting_upgrade"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "49368C6F42572456"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "090594076914CFC0"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1ECB4DA2F322099C"
+				item: "cagedmobs:arrow_upgrade"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "062B55680323351C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "238B1721C2FD286F"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1CD7159E201A58AF"
+				item: "cagedmobs:cooking_upgrade"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "7AFA727A48DBB45F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29E0B1551C6BBFE9"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5016B3DEF88B7984"
+				item: "cagedmobs:lightning_upgrade"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["67CC65EA5D1CFD4D"]
+			id: "6D7470E680D56065"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D068DFAD7A1B68E"
+				item: "cagedmobs:speed_i_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4A531463C4D7F641"
+				item: "cagedmobs:experience_upgrade"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["23FCB3F349E76DFB"]
+			id: "467CED2D604DE58E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "22782144A25877B0"
+					item: "cagedmobs:warden_receptor"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A24A5AEFBD09781"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5343B7C8E45A5322"
+				item: "cagedmobs:warden_receptor"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7CEA5F046044FB8A"]
+			hide_dependency_lines: true
+			id: "67CC65EA5D1CFD4D"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.1d
+			tasks: [{
+				id: "6AC7D223E4E8493E"
+				title: "升级"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+	]
+	title: "笼中生物"
+}

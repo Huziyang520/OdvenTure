@@ -1,0 +1,1347 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "yijie"
+	group: "4B05D5601FDC9CC7"
+	icon: "twilightforest:twilight_portal_miniature_structure"
+	id: "7917D5ABE98C3BBF"
+	images: [
+		{
+			height: 2.9d
+			image: "supplementaries:textures/map_marker/twilight_portal.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.9d
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			height: 2.5d
+			image: "twilightforest:block/pedestal/hydra_glow"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.5d
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			height: 1.9d
+			image: "twilightforest:item/lich_shield_frame"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.9d
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			height: 1.5d
+			image: "ftbquests:textures/pictures/025.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 12.0d
+			x: 17.0d
+			y: -3.0d
+		}
+	]
+	order_index: 0
+	progression_mode: "flexible"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: [
+				"异界冒险之旅，最经典的旅程。"
+				""
+				"虽然整合包不限制探索流程，但是建议你先去暮色森林。。。"
+			]
+			id: "0FE76D8675619F02"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3B7D67F7288734EB"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "05D5B97247C68EB5"
+				title: "异界之旅"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0FE76D8675619F02"]
+			description: [
+				"挖一个2×2的一层水坑，围上一圈花，填满水，投入一颗钻石。"
+				""
+				"其实传送门的形状可以非常随意。。。"
+			]
+			icon: "minecraft:diamond"
+			id: "22FC813D29500D86"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "2FA10FEA2B738721"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					id: "07F194F3CF4D3476"
+					item: "minecraft:glowstone_dust"
+					type: "item"
+				}
+				{
+					id: "107AF30A37758136"
+					item: "thermal:sugar_cane_block"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				dimension: "twilightforest:twilight_forest"
+				id: "1E780314EB34E372"
+				type: "dimension"
+			}]
+			title: "暮色森林"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"22FC813D29500D86"
+				"503B044E190DE75D"
+			]
+			description: ["根据魔法地图寻找矿山或者BOSS结构。"]
+			id: "4B357566E72D1BD0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6072E779420A09FB"
+				item: "twilightforest:magic_map"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"用盾牌可以抵挡娜迦的冲撞，虽然这有可能引起她的愤怒，但值得一试！"
+				""
+				"击败暮色森林的BOSS后，会生成一个包含战利品的箱子。"
+			]
+			icon: "twilightforest:naga_trophy"
+			id: "503B044E190DE75D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "twilightforest:naga"
+				icon: "twilightforest:naga_trophy"
+				id: "308DAA6806C0847D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0A468961CD283C34"
+				"2734414B2AEEBB9C"
+				"29A4EC68FAB71F66"
+				"503B044E190DE75D"
+			]
+			description: [
+				"巫妖的护盾需要反弹其类似于末影珍珠的飞弹才能破坏。"
+				""
+				"你无法对巫妖的分身造成伤害。"
+				""
+				"小心巫妖的爆炸伤害！"
+				""
+				"击败巫妖后，你有三种路线可以任意选择：黑森林，冰原，沼泽。"
+			]
+			icon: "twilightforest:lich_trophy"
+			id: "6A88012472EC3196"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E5C5FEF1E2F0CF9"
+				item: {
+					Count: 1
+					id: "twilightforest:twilight_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "twilightforest:lich"
+				icon: "twilightforest:lich_trophy"
+				id: "5352EDBF9A9B849C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			description: [""]
+			icon: "twilightforest:alpha_yeti_trophy"
+			id: "2734414B2AEEBB9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "540A0119BDC58483"
+				item: "twilightforest:ice_bomb"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "twilightforest:alpha_yeti"
+				icon: "twilightforest:alpha_yeti_trophy"
+				id: "497D26EF2BB680C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["057E369E47847B0A"]
+			description: [
+				"“英雄忒修斯进入迷宫杀死牛头人时，阿里阿德涅公主给了他一个线团，让他将&4红绳&r系在入口，边走边放线，最后靠着这条线原路返回。”"
+				""
+				"好像有谁在迷宫中留下了什么东西。。。"
+			]
+			icon: "twilightforest:minoshroom_trophy"
+			id: "0A468961CD283C34"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "twilightforest:minoshroom"
+				icon: "twilightforest:minoshroom_trophy"
+				id: "779B19568E9BF6C4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"在黑暗森林中找到一片地牢，幻影骑士可能沉睡于其中的某一层。"
+				""
+				"当然也&4可能没有&r，你可能需要寻找多个地牢。"
+				""
+				"祝你好运。"
+			]
+			icon: "twilightforest:knight_phantom_trophy"
+			id: "29A4EC68FAB71F66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6E78951925FC0C29"
+				item: {
+					Count: 1
+					id: "twilightforest:block_and_chain"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "twilightforest:knight_phantom"
+				id: "6E9B2FE9C23982BE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2734414B2AEEBB9C"]
+			description: [
+				"冰雪女王的城堡很大，你需要一些技巧才能到达顶端。"
+				""
+				"那些会爆炸的怪物。。。或许可以利用一下。"
+				""
+				"PS：你可以直接搭到顶部，根据血条寻找BOSS，但那会让你错过很多战利品。"
+				""
+				"末影弓击败冰雪女王有概率开出，它很强，直接给你一把吧。"
+			]
+			icon: "twilightforest:snow_queen_trophy"
+			id: "7FA60510B25E2F45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2840AA24CE419FD7"
+				item: {
+					Count: 1
+					id: "twilightforest:ender_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "twilightforest:snow_queen"
+				icon: "twilightforest:snow_queen_trophy"
+				id: "74FB9043CB03C626"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A468961CD283C34"]
+			description: [
+				"赫拉克勒斯的第二项任务，是斩杀沼泽中&4九头蛇海德拉&r。这蛇有九个头，砍掉一个会立刻长出两个。赫拉克勒斯挥棒砸断蛇头，却见更多新头滋生，一只巨蟹也来夹他脚踝。他唤来侄子伊俄拉俄斯，用燃烧的树枝灼烧断颈，封住伤口阻止再生。最终，他砍下那颗不死的主头，深埋于巨石之下，并将蛇血涂上箭头——从此这毒血成了日后杀死多位英雄的致命诅咒。"
+				""
+				"然而暮色森林的九头蛇似乎有点不太一样。"
+				""
+				"火焰反而是它的武器！你可能需要&l抗火药水&r，或者某种神秘的肉。。。"
+			]
+			icon: "twilightforest:hydra_trophy"
+			id: "44CEC2067416E302"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "155A7D27F3CF284C"
+				item: "ringsofascension:ring_fire_resistance"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "twilightforest:hydra"
+				icon: "twilightforest:hydra_trophy"
+				id: "3AB6521570D68550"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"29A4EC68FAB71F66"
+				"0249B18F2D41B60E"
+			]
+			description: [
+				"城堡中似乎进行着某种神秘实验。"
+				""
+				"暮色恶魂会自动回血，需要智取！"
+				""
+				"PS：你需要寻找钥匙打开城堡中的机关门，当然你也可以直接挖开墙壁。"
+			]
+			icon: "twilightforest:ur_ghast_trophy"
+			id: "2231C81DA16747FD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "twilightforest:ur_ghast"
+				icon: "twilightforest:ur_ghast_trophy"
+				id: "677359D21BAC9F37"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0C2DD1AA6D83C9DB"]
+			description: ["这些巨人看起来有点奇怪，等等！"]
+			icon: {
+				Count: 1
+				id: "minecraft:player_head"
+				tag: {
+					SkullOwner: {
+						Id: [I;
+							1612032754
+							-446086362
+							-1640182810
+							132649248
+						]
+						Name: "Huziyang_"
+						Properties: {
+							textures: [{
+								Value: "ewogICJ0aW1lc3RhbXAiIDogMTc4MTQwNDU1MjAxNiwKICAicHJvZmlsZUlkIiA6ICI2MDE1YWFmMmU1Njk0MzI2OWUzY2NiZTYwN2U4MTEyMCIsCiAgInByb2ZpbGVOYW1lIiA6ICJIdXppeWFuZ18iLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjAyZDBmMzQ4ZjY5MmMyZjU2MjY3NGU5MjVkMTJjYzZkYzczZDA4ZWE5NzczYmU2ZDRkOGE0ZWJhYjVhN2U4NiIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzJjNTc5OTY4YzY0YzE3MTk3NDBmZDhjMmE0NTE0NjE4NzliMjM4MDAyNTc0ZmNlNDhmN2QxYTdjMzZhMWM3ZDQiCiAgICB9CiAgfQp9"
+							}]
+						}
+					}
+				}
+			}
+			id: "7586CD88E239729D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					entity: "twilightforest:armored_giant"
+					id: "4ADB868A453969DE"
+					type: "kill"
+					value: 2L
+				}
+				{
+					entity: "twilightforest:armored_giant"
+					id: "5534BC0CA0331F0C"
+					type: "kill"
+					value: 2L
+				}
+			]
+			title: "巨人"
+			x: 14.5d
+			y: 0.0d
+		}
+		{
+			description: [
+				"你需要两个迷宫地图核心，制作两张迷宫地图，因为牛头人的地牢有两层。BOSS在下面一层。"
+				""
+				"为保证游戏平衡，拆解台已被禁用。"
+			]
+			hide_dependency_lines: true
+			id: "057E369E47847B0A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2920C83FAEEA4031"
+				item: "twilightforest:maze_map_focus"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0A468961CD283C34"]
+			description: [
+				"逃出生天！"
+				""
+				"迷宫破坏者藏在下层迷宫的一块墙体中，在迷宫地图上可以看到。"
+				""
+				"小心墙体里的陷阱，它会让你得不偿失。"
+			]
+			hide_dependency_lines: true
+			id: "1DC3BF42CADBDC71"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "639D206B5EBEE118"
+				item: {
+					Count: 1
+					id: "twilightforest:mazebreaker_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"2231C81DA16747FD"
+				"44CEC2067416E302"
+				"7FA60510B25E2F45"
+			]
+			description: ["在巨人浮岛下方的洞穴中获得魔豆，种植在地表的土壤上，它会带着你登上浮岛。"]
+			id: "0C2DD1AA6D83C9DB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "00F3337C7026AFB9"
+				item: "twilightforest:magic_beans"
+				type: "item"
+			}]
+			x: 13.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7586CD88E239729D"]
+			description: ["&4哇，审稿！&r"]
+			id: "1474781DFC035F29"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30FCDB3E82BEBB4B"
+				item: {
+					Count: 1
+					id: "twilightforest:giant_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1474781DFC035F29"]
+			description: ["挖开浮岛下方洞穴中的巨型黑曜石，暮色森林的旅途即将迎来终章。"]
+			id: "0FF951CBE1D02FE0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "579042DD74EF2CCD"
+				item: "twilightforest:giant_obsidian"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2231C81DA16747FD"
+				"44CEC2067416E302"
+			]
+			dependency_requirement: "all_started"
+			description: [
+				"暮色森林终极装备的材料。"
+				""
+				"跟下界合金套差不多，但冒险即可获得。"
+			]
+			hide_dependency_lines: true
+			id: "00110B48A2203D83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "57B1DDF08E583B8C"
+					item: "twilightforest:fiery_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "1E880DE6B6CAB916"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "244F04657D238D49"
+				item: "twilightforest:fiery_ingot"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["503B044E190DE75D"]
+			hide_dependency_lines: true
+			id: "0CC61B0818ED78DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5BE9AB8E75EE9FCD"
+					item: {
+						Count: 1
+						id: "twilightforest:naga_chestplate"
+						tag: {
+							Damage: 0
+							Enchantments: [{
+								id: "minecraft:fire_protection"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2A4554703CCDDABB"
+					item: {
+						Count: 1
+						id: "twilightforest:naga_leggings"
+						tag: {
+							Damage: 0
+							Enchantments: [{
+								id: "minecraft:protection"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5983DBF276B1ED47"
+				item: "twilightforest:naga_scale"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "50A0B82083DA81B5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "750D3A517FC62041"
+				item: "twilightforest:ironwood_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0AC2BBE10D7EA8D2"
+				item: "twilightforest:ironwood_ingot"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -3.5d
+		}
+		{
+			hide_dependency_lines: true
+			id: "16C7350F6AA32197"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "32601E57FC69FFB5"
+				item: "twilightforest:steeleaf_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "195F31F75534E1D4"
+				item: "twilightforest:steeleaf_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6A88012472EC3196"]
+			hide_dependency_lines: true
+			id: "02B181896F7280FE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "11EE45A863AC382C"
+				item: "twilightforest:arctic_fur"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6328CC61C03972BD"
+				item: "twilightforest:arctic_fur"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2734414B2AEEBB9C"]
+			hide_dependency_lines: true
+			id: "151E81EF18D9C668"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6F5E0992E735860C"
+					item: {
+						Count: 1
+						id: "twilightforest:yeti_helmet"
+						tag: {
+							Damage: 0
+							Enchantments: [{
+								id: "minecraft:protection"
+								lvl: 2s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D8327F37F4A41E8"
+					item: {
+						Count: 1
+						id: "twilightforest:yeti_chestplate"
+						tag: {
+							Damage: 0
+							Enchantments: [{
+								id: "minecraft:protection"
+								lvl: 2s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5E192DF89CFB012E"
+					item: {
+						Count: 1
+						id: "twilightforest:yeti_leggings"
+						tag: {
+							Damage: 0
+							Enchantments: [{
+								id: "minecraft:protection"
+								lvl: 2s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2728D7CE85DA4CCC"
+					item: {
+						Count: 1
+						id: "twilightforest:yeti_boots"
+						tag: {
+							Damage: 0
+							Enchantments: [
+								{
+									id: "minecraft:protection"
+									lvl: 2s
+								}
+								{
+									id: "minecraft:feather_falling"
+									lvl: 4s
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4AA011D5CD8B754F"
+				item: "twilightforest:alpha_yeti_fur"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["29A4EC68FAB71F66"]
+			hide_dependency_lines: true
+			id: "3EF66C322320D10A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "48AF74130BE0C277"
+				item: "twilightforest:knightmetal_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2259A4A48E795C24"
+				item: "twilightforest:knightmetal_ingot"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"4AF53494C4ADD56F"
+				"503B044E190DE75D"
+				"2231C81DA16747FD"
+				"6A88012472EC3196"
+				"7A19DBF37B316221"
+				"0A468961CD283C34"
+				"44CEC2067416E302"
+				"7FA60510B25E2F45"
+				"2734414B2AEEBB9C"
+				"29A4EC68FAB71F66"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "twilightforest:twilight_portal_miniature_structure"
+						ContentLocked: 1b
+						ContentType: "BLOCK"
+						CustomName: "暮色奖杯"
+						DisplayScale: 1.5f
+						DisplayY: -0.1f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "38425D5F00980F6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6E85F8EB002E90FC"
+					item: {
+						Count: 1
+						id: "odventure_core:trophy_base"
+						tag: {
+							BlockEntityTag: {
+								ContentId: "twilightforest:twilight_portal_miniature_structure"
+								ContentLocked: 1b
+								ContentType: "BLOCK"
+								CustomName: "暮色奖杯"
+								DisplayScale: 1.5f
+								DisplayY: -0.1f
+								DisplayYaw: 0.0f
+								NameLocked: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7699C2958EE9E5F5"
+					item: {
+						Count: 1
+						id: "twilightforest:ender_bow"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [
+				{
+					id: "2418D89FA4C7B6DA"
+					title: "暮色终章"
+					type: "checkmark"
+				}
+				{
+					id: "45557CB1E226F12B"
+					item: "twilightforest:minoshroom_trophy"
+					type: "item"
+				}
+				{
+					id: "3D12BE5BD9D64368"
+					item: "twilightforest:knight_phantom_trophy"
+					type: "item"
+				}
+				{
+					id: "4549BBC5CAFEA3EE"
+					item: "twilightforest:alpha_yeti_trophy"
+					type: "item"
+				}
+				{
+					id: "68DB7FE3F3A7B305"
+					item: "twilightforest:hydra_trophy"
+					type: "item"
+				}
+				{
+					id: "7C59596724D5708B"
+					item: "twilightforest:ur_ghast_trophy"
+					type: "item"
+				}
+				{
+					id: "68152172A4020198"
+					item: "twilightforest:snow_queen_trophy"
+					type: "item"
+				}
+				{
+					id: "44FF9C97C2F51D59"
+					item: "twilightforest:naga_trophy"
+					type: "item"
+				}
+				{
+					id: "1811C55D13F6F58A"
+					item: "twilightforest:quest_ram_trophy"
+					type: "item"
+				}
+				{
+					id: "6927C89B29E3CB80"
+					item: "twilightforest:lich_trophy"
+					type: "item"
+				}
+			]
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6A88012472EC3196"]
+			description: ["快速破坏巫妖的盾牌。"]
+			hide_dependency_lines: true
+			id: "4201FCE9F95ED62F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "76610446B6A6A27C"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "11FE3677F2D5678C"
+				item: {
+					Count: 1
+					id: "twilightforest:twilight_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6A88012472EC3196"]
+			description: ["? ? ?"]
+			hide_dependency_lines: true
+			id: "2BD03F6F6CD11E47"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "495DC9C6FC1F291F"
+				item: "minecraft:fermented_spider_eye"
+				type: "item"
+			}]
+			tasks: [{
+				id: "02FFC6167522A330"
+				item: {
+					Count: 1
+					id: "twilightforest:lifedrain_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6A88012472EC3196"]
+			description: ["召唤僵尸仆从。"]
+			hide_dependency_lines: true
+			id: "3807828DACF36026"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3A2024D472DC36E8"
+				item: "minecraft:rotten_flesh"
+				type: "item"
+			}]
+			tasks: [{
+				id: "770FD5F6578FAE63"
+				item: {
+					Count: 1
+					id: "twilightforest:zombie_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6A88012472EC3196"]
+			description: ["很强的神器。"]
+			hide_dependency_lines: true
+			id: "5DE41D54DAF5BDBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "07522D5386E571E4"
+				item: "minecraft:gold_nugget"
+				random_bonus: 48
+				type: "item"
+			}]
+			tasks: [{
+				id: "380E539030754D4C"
+				item: {
+					Count: 1
+					id: "twilightforest:fortification_scepter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			description: [
+				"在陷阱附近击杀三只小恶魂即可对陷阱进行充能，然后用红石信号激活，陷阱会吸住暮色恶魂一段时间。"
+				""
+				"在高塔顶端可以找到。"
+			]
+			id: "0249B18F2D41B60E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "626ECD9CF3814022"
+				item: "minecraft:magma_cream"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5B9488984594BD09"
+				item: "twilightforest:ghast_trap"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2BD03F6F6CD11E47"
+				"4201FCE9F95ED62F"
+				"5DE41D54DAF5BDBC"
+				"3807828DACF36026"
+			]
+			hide_dependency_lines: true
+			id: "01D9BB6A190CFF2D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "131975F9A0274479"
+				item: {
+					Count: 1
+					id: "twilightforest:moonworm_queen"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6D63D9C6FC77D66E"
+				title: "巫妖武器库"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0FF951CBE1D02FE0"]
+			description: ["前往终焉城堡，路上充满了荆棘。"]
+			id: "7A19DBF37B316221"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "28982DB04201E824"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				id: "59A3AC3B5FD15F34"
+				item: {
+					Count: 1
+					id: "twilightforest:lamp_of_cinders"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 19.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0A468961CD283C34"]
+			description: ["伤害很高，值得一用。"]
+			hide_dependency_lines: true
+			id: "583AE9DBCE5CDFD5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0EE0C0A5887CF8B7"
+				item: {
+					Count: 1
+					id: "twilightforest:diamond_minotaur_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["23B2913F9F6885B3"]
+			description: ["烟花火箭的替代品。"]
+			hide_dependency_lines: true
+			id: "779A5AD6154D97C2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1ACFD3C8D7D76D34"
+				item: {
+					Count: 1
+					id: "twilightforest:peacock_feather_fan"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22FC813D29500D86"]
+			description: ["你或许可以找到一些奇妙道具。"]
+			hide_dependency_lines: true
+			id: "23B2913F9F6885B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6098DD2E46D67813"
+					item: {
+						Count: 1
+						id: "twilightforest:ore_magnet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "647D95D129F4D628"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 10
+					id: "6E78FFECECA971CC"
+					item: "minecraft:raw_iron_block"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "32CE37F7613F0479"
+					item: "minecraft:raw_copper_block"
+					type: "item"
+				}
+				{
+					count: 10
+					id: "04D2A7476AF5E0AB"
+					item: "minecraft:coal_block"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 64L
+					id: "27A647BF866742E2"
+					item: { Count: 64, id: "minecraft:coal" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "221A70607DA8488D"
+					item: { Count: 32, id: "minecraft:raw_iron" }
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "0AC6CC4E40218491"
+					item: { Count: 64, id: "minecraft:raw_copper" }
+					type: "item"
+				}
+			]
+			title: "探索矿山"
+			x: 13.0d
+			y: 1.5d
+		}
+		{
+			description: ["在彩虹色的森林中找到谜题羊，交给其16种颜色的羊毛。"]
+			id: "4AF53494C4ADD56F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "326F5CC0631972FA"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 8
+					id: "4519F8EDD0D4C9C6"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "6B7DAE2B5287DDBB"
+					item: {
+						Count: 1
+						id: "twilightforest:crumble_horn"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6D57677E1A38CBD7"
+					item: "twilightforest:quest_ram_trophy"
+					type: "item"
+				}
+			]
+			title: "谜题羊的挑战"
+			x: 17.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7FA60510B25E2F45"]
+			hide_dependency_lines: true
+			id: "178B8D2B5912938A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "081643569EB89A3B"
+				item: "minecraft:arrow"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2AB11B074A8CFF49"
+				item: {
+					Count: 1
+					id: "twilightforest:triple_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 17.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2734414B2AEEBB9C"]
+			hide_dependency_lines: true
+			id: "199FAABB90E2DBB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "74695AA2D0856782"
+				item: "iceandfire:frost_lily"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7122D23BA0CD1323"
+				item: {
+					Count: 1
+					id: "twilightforest:ice_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2734414B2AEEBB9C"]
+			hide_dependency_lines: true
+			id: "7127F28E79F74115"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0576CC0FA507061E"
+				item: "iceandfire:frost_lily"
+				type: "item"
+			}]
+			tasks: [{
+				id: "22118908E836593E"
+				item: {
+					Count: 1
+					id: "twilightforest:ice_bow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00110B48A2203D83"]
+			description: [
+				"自动烧炼。"
+				""
+				"注意，只要掉落物可以烧炼，都会直接转化，例如，挖下来的下界石英会直接变成硅。"
+			]
+			hide_dependency_lines: true
+			id: "13481A6EFB069958"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39F8DE035FF7767F"
+				item: {
+					Count: 1
+					id: "twilightforest:fiery_pickaxe"
+					tag: {
+						Damage: 0
+						Enchantments: [
+							{
+								id: "minecraft:fortune"
+								lvl: 3s
+							}
+							{
+								id: "minecraft:vanishing_curse"
+								lvl: 1s
+							}
+						]
+						RepairCost: 3
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FF9E8D9181D3509"
+				item: {
+					Count: 1
+					id: "twilightforest:fiery_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"0A468961CD283C34"
+				"057E369E47847B0A"
+			]
+			description: ["很抱歉，你无法使用该物品，因为它过于超模。"]
+			hide_dependency_lines: true
+			id: "51E963706088CD6B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "05A5C60B305CDE6D"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			tasks: [{
+				id: "6AB28BF971631975"
+				item: "twilightforest:uncrafting_table"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["22FC813D29500D86"]
+			hide_dependency_lines: true
+			id: "1B414AE637AA0936"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "639A970771782304"
+				table_id: 8273820289918470685L
+				type: "choice"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "63B9CAD1874A66DE"
+				title: "是否锁定进度"
+				type: "checkmark"
+			}]
+			title: "暮色进度锁定"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			description: ["可以放在地面上，放成一个完整的蛋糕后放上红石粉，可以获得一块吃不完的蛋糕。"]
+			id: "4302542DB01D957D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "456213A0E7DBFC3F"
+				item: "twilightforest:experiment_115"
+				type: "item"
+			}]
+			tasks: [{
+				id: "029212EFE2974D32"
+				item: "twilightforest:experiment_115"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 2.5d
+		}
+	]
+	title: "暮色森林"
+}

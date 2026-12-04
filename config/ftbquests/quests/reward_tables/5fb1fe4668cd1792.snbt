@@ -1,0 +1,10 @@
+{
+	id: "5FB1FE4668CD1792"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ count: 6, item: "minecraft:bread" }
+		{ count: 2, item: "minecraft:golden_carrot", weight: 0.2f }
+	]
+	title: "食物"
+}

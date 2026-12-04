@@ -1,0 +1,13 @@
+{
+	id: "3FE59F23AB223157"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{ count: 4, item: "minecraft:oak_planks", random_bonus: 2 }
+		{ count: 3, item: "minecraft:cobblestone", random_bonus: 1 }
+		{ item: "minecraft:oak_sapling", weight: 0.3f }
+		{ item: "minecraft:cherry_sapling", weight: 0.1f }
+		{ count: 2, item: "minecraft:string", random_bonus: 4, weight: 0.5f }
+	]
+	title: "原版原始资源"
+}

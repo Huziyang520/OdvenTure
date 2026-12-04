@@ -1,0 +1,125 @@
+{
+  "bookGuiScale": 3,
+  "clickedVisualize": true,
+  "bookData": {
+    "rftoolsbase:manual": {
+      "viewedEntries": [
+        "rftoolsbase:modularstorage/modularstorage",
+        "rftoolsbase:modularstorage/storagemodules",
+        "rftoolsbase:modularstorage/remote_module"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "goety:black_book": {
+      "viewedEntries": [
+        "goety:intro/soul_energy"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "enigmaticlegacy:the_acknowledgment": {
+      "viewedEntries": [],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "botania:lexicon": {
+      "viewedEntries": [
+        "botania:basics/lexicon",
+        "botania:basics/welcome",
+        "botania:misc/dispenser_tweaks",
+        "botania:basics/flower_bag",
+        "botania:basics/apothecary",
+        "botania:basics/pure_daisy",
+        "botania:basics/black_lotus",
+        "botania:basics/flowers",
+        "botania:basics/wand",
+        "botania:generating_flowers/intro",
+        "botania:basics/rune_altar",
+        "botania:mana/intro",
+        "botania:mana/pool",
+        "botania:mana/spreader",
+        "botania:mana/sparks",
+        "botania:mana/redstone_spreader",
+        "botania:mana/mana_void",
+        "botania:mana/manastar",
+        "botania:tools/grass_seeds",
+        "botania:devices/open_crate",
+        "botania:tools/mana_gear",
+        "botania:generating_flowers/endoflame",
+        "botania:mana/lens",
+        "botania:basics/terrasteel",
+        "botania:generating_flowers/gourmaryllis",
+        "botania:botanicalextramachinery/sparks",
+        "botania:functional_flowers/clayconia",
+        "botania:tools/manaweave",
+        "botania:functional_flowers/hopperhock",
+        "botania:devices/mana_alchemy",
+        "botania:tools/dirt_rod",
+        "botania:baubles/aura_ring",
+        "botania:tools/mana_blaster",
+        "botania:devices/brewery",
+        "botania:generating_flowers/hydroangeas",
+        "botania:generating_flowers/thermalily"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "l2hostility:hostility_guide": {
+      "viewedEntries": [
+        "l2hostility:mechanics/a1_difficulty_level",
+        "l2hostility:mechanics/a4_level_bonus"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "thermal:guidebook": {
+      "viewedEntries": [
+        "thermal:world/holding",
+        "thermal:technology/potion_fluid",
+        "thermal:technology/machines/brewer",
+        "thermal:equipment/armor/beekeeper"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "industrialforegoing:industrial_foregoing": {
+      "viewedEntries": [
+        "industrialforegoing:agr_hus/mob_crusher",
+        "industrialforegoing:agr_hus/plant_gatherer",
+        "industrialforegoing:agr_hus/animal_rancher",
+        "industrialforegoing:resource_production/fluid_collector",
+        "industrialforegoing:agr_hus/sewer",
+        "industrialforegoing:agr_hus/sewage_composter",
+        "industrialforegoing:resource_production/sludge_refiner",
+        "industrialforegoing:agr_hus/wither_builder",
+        "industrialforegoing:agr_hus/simulated_hydroponic_bed",
+        "industrialforegoing:agr_hus/mob_duplicator",
+        "industrialforegoing:agr_hus/essence",
+        "industrialforegoing:resource_production/block_breaker"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "ice_and_fire_delight:cookbook": {
+      "viewedEntries": [],
+      "bookmarks": [],
+      "completedManualQuests": []
+    },
+    "ars_nouveau:worn_notebook": {
+      "viewedEntries": [
+        "ars_nouveau:transmutation",
+        "ars_nouveau:getting_started/spell_casting",
+        "ars_nouveau:getting_started/spell_mana",
+        "ars_nouveau:getting_started/obtaining_gems",
+        "ars_nouveau:getting_started/new_glyphs",
+        "ars_nouveau:getting_started/source",
+        "ars_nouveau:getting_started/apparatus_crafting",
+        "ars_nouveau:source/relay",
+        "ars_nouveau:machines/imbuement_chamber"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    }
+  }
+}

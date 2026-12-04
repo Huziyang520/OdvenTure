@@ -1,0 +1,119 @@
+{
+	id: "059DC729EABFBAE7"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{ count: 2, item: "industrialforegoing:dryrubber", random_bonus: 6, weight: 4.0f }
+		{ count: 2, item: "industrialforegoing:plastic", random_bonus: 2, weight: 4.0f }
+		{ item: "industrialforegoing:machine_frame_pity", random_bonus: 3, weight: 3.0f }
+		{ item: "industrialforegoing:machine_frame_simple", random_bonus: 1, weight: 3.0f }
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:range_addon0"
+				tag: {
+					TitaniumAugment: {
+						Range: 0.0f
+					}
+				}
+			}
+			random_bonus: 1
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:range_addon1"
+				tag: {
+					TitaniumAugment: {
+						Range: 1.0f
+					}
+				}
+			}
+			weight: 0.5f
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:range_addon2"
+				tag: {
+					TitaniumAugment: {
+						Range: 2.0f
+					}
+				}
+			}
+			weight: 0.5f
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:speed_addon_1"
+				tag: {
+					TitaniumAugment: {
+						Speed: 2.0f
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:speed_addon_2"
+				tag: {
+					TitaniumAugment: {
+						Speed: 3.0f
+					}
+				}
+			}
+			weight: 0.5f
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:efficiency_addon_1"
+				tag: {
+					TitaniumAugment: {
+						Efficiency: 0.9f
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:efficiency_addon_2"
+				tag: {
+					TitaniumAugment: {
+						Efficiency: 0.8f
+					}
+				}
+			}
+			weight: 0.5f
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:processing_addon_1"
+				tag: {
+					TitaniumAugment: {
+						Processing: 2.0f
+					}
+				}
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "industrialforegoing:processing_addon_2"
+				tag: {
+					TitaniumAugment: {
+						Processing: 3.0f
+					}
+				}
+			}
+			weight: 0.5f
+		}
+		{ item: "alltheores:iron_gear", random_bonus: 2, weight: 3.5f }
+		{ item: "alltheores:gold_gear", random_bonus: 1 }
+	]
+	title: "IF奖励表"
+}

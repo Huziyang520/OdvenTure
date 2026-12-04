@@ -1,0 +1,18 @@
+
+[render]
+	#成品物品是否动态渲染展示内容(关闭则使用普通图标)。
+	#Whether finished items dynamically render their display content (off = plain icon).
+	renderFinishedItems = true
+	#准心指向奖杯/奖章时是否悬浮显示名字。
+	#Show a floating name when looking at a trophy/medal.
+	showFloatingName = false
+	#嵌入物品的渲染上下文。FIXED=平面图标(部分物品如沉浸式飞机)；GROUND=地面的 3D 模型；NONE=3D模型且不叠加位移变换。
+	#Render context for embedded items. FIXED = flat icon (some items like immersive planes); GROUND = ground 3D model; NONE = 3D model without display transform.
+	#Allowed Values: FIXED, GROUND, NONE
+	embeddedRenderMode = "GROUND"
+
+[entities]
+	#实体渲染黑名单(注册名)。名单内实体在世界与物品中都不渲染。
+	#Entity render blacklist (registry names). Not rendered anywhere, prevents crashes.
+	renderBlacklist = ["minecraft:area_effect_cloud", "minecraft:lightning_bolt", "minecraft:falling_block", "minecraft:item", "minecraft:player"]
+

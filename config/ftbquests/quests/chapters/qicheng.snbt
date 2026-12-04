@@ -1,0 +1,764 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qicheng"
+	group: ""
+	icon: {
+		Count: 1
+		id: "odventure_core:trophy_base"
+		tag: {
+			BlockEntityTag: {
+				ContentId: "minecraft:cow"
+				ContentLocked: 1b
+				ContentType: "ENTITY"
+				CustomName: "硕牛奖杯"
+				DisplayScale: 1.0f
+				DisplayY: 0.0f
+				DisplayYaw: 0.0f
+				NameLocked: 1b
+			}
+		}
+	}
+	id: "608BF3EBADEB2524"
+	order_index: 0
+	quest_enhance_chapter_background: "ftbquests:textures/pictures/049.png"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"欢迎游玩《Odventure-Odyssey Adventure》。（&4目前整合包正处于早期测试阶段，任务线不完全。&r交流Q群893160249）"
+				""
+				"本整合包属于科技+冒险的&e水槽包&r，并且对刚接触模组/整合包的玩家极度友好。&e如果您从未接触过《Minecraft》，本整合包的内容虽然不会对您带来特别大的困难，但还是希望您对原版的基本内容有一定的了解&r。任务书中包含大量模组的教程，包含了这些模组最主要的内容。"
+				""
+				"&e整合包不限制游戏流程，你可以选择一条你喜欢的路线发展。&r"
+				""
+				"在JEI搜索框中搜索&4@+模组名&r可筛选模组查看，其他搜索框中也有类似操作。"
+				""
+				"在jei配方中对着产物按住shift可以查看配方标签，&4带有“kjs”字样的是整合包添加的配方&r。"
+			]
+			id: "5CBBE6047040B303"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DAA7C330EF3E11A"
+				table_id: 6895572082840377234L
+				type: "random"
+			}]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "65D11BCDA79A04C6"
+				type: "checkmark"
+			}]
+			title: "启程"
+			x: 1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5CBBE6047040B303"]
+			description: [
+				"本整合包完全免费，&4请勿二次分发，严禁倒卖&r。"
+				""
+				"本包引入奖杯/奖章系统(定制模组作者：liluo23)，不同奖杯/奖章之间NBT不一样，本质上是一种物品，对着Odventure奖杯按R键显示所有奖杯配方。"
+				""
+				"奖杯/奖章的合成极其昂贵，实际上它们没有有特殊用途，只能用来兑换最终奖励，加入合成表只是为了防止你丢失了本该可以通过完成任务获取的奖杯。"
+				""
+				"本整合包默认安装汉化补丁资源包，覆盖了部分模组的原翻译，任务采用覆盖后的翻译编写。例如Mek的“输导元件”，原翻译叫“感应元件”。整合包为部分翻译缺失的模组添加了AI翻译，不保证准确，&4若依然存在部分未翻译模组，可能是由于模组采用硬编码，翻译数据包无法生效&r。"
+				""
+				"&4请勿擅自更新模组，那可能带来严重的兼容性问题！&r"
+			]
+			id: "4910A8C3B0BCE5C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "11C081527F3BC0A0"
+					table_id: 6895572082840377234L
+					type: "random"
+				}
+				{
+					id: "1B0C7DBDBF92BB23"
+					item: {
+						Count: 1
+						id: "odventure_core:trophy_base"
+						tag: {
+							BlockEntityTag: {
+								ContentId: "minecraft:cow"
+								ContentLocked: 1b
+								ContentType: "ENTITY"
+								CustomName: "硕牛奖杯"
+								DisplayScale: 1.0f
+								DisplayY: 0.0f
+								DisplayYaw: 0.0f
+								NameLocked: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "48ED8E5E2CFF6CB7"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									1892393195
+									1299400517
+									-2064133607
+									430781882
+								]
+								Name: "liluo23"
+								Properties: {
+									textures: [{
+										Signature: "tf/GMJ6zBKQIxcMvlmx2I/CjKO3AubXT0YXC48WYiBd5S4WdDU9hXES620H48FiqdYu/cCV4fUydG0EVUy1r35/DUbBCaqsNToxrW2nHkliOIGD5nfthRlt5nEgPtttqDD2+iEQs6RDMWnm++M9pkA0uyUwHSO+jD3XkQwQpFM1GrhfIsoL/J+sCRwxqIv+VCl2ogYmjtrLbWb2ZMymTSCXP1E8G/hIIwi8OJLht2JffsOABdComMMKhK9tKtmHN3eZ927aYNYtDh9GkRu1dXJGT9u8aynOqJP5I3WDyuFoCBzHPrdpoAE0HlKvXp8c+2+YOZzR+l0dlICtwCujyFHMZ97pHu9fyIoFpleXhZhnt3yanspeHS2jLAzdyv2pCOtXav93O7NGIFYjFcd/8b32gzv6ToboE85AGOyndCOKuHd08pKCYkDNFcrmbq38wx/eOnl/T5CzVMrkJOoHEl7s9JuPXP5kzIGj94nCyYD1lc1WtqQsfX4AAATZFCMBLA8pYvcV4WSwPgnsIOiRrdhMiJBfJ5Gdw4zggaXEdBQtdH8rdZmXio91lUdnqZ7cjl+4G6qb4YlubUzfrKeR10GAm/pKLvneOjBmo6HdcdVTCGRMXpCq1CORCClpiHYWiQymKzC4met0chFDw8b+N2xq1ZRR3g4+cPFZ7Vzfc5/s="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc4MTY4OTE4NjQzMSwKICAicHJvZmlsZUlkIiA6ICI3MGNiYTBlYjRkNzM0NzQ1ODRmN2QyMTkxOWFkMzViYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJsaWx1bzIzIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzljNWM2YzE0YTM3NWRiOGUxNGI2MDA1YjJlN2Q2NjRjY2Y4MTI3ODQ0YThmMmIwZjQ0NWViM2FhNTE2N2I5YyIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9LAogICAgIkNBUEUiIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlLzI4ZGU0YTgxNjg4YWQxOGI0OWU3MzVhMjczZTA4NmMxOGYxZTM5NjY5NTYxMjNjY2I1NzQwMzRjMDZmNWQzMzYiCiAgICB9CiAgfQp9"
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "01C368438D223E05"
+				title: "关于整合包"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5CBBE6047040B303"]
+			description: ["以下任务包含了你游玩本整合包会用到的便携工具/技巧。"]
+			id: "06FC94BB615090ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2AA6CB4C97667B14"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "3F6222E58CD254BD"
+				title: "实用知识"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["从村民那里你可以方便地获取部分基础材料。"]
+			icon: "easy_villagers:villager"
+			id: "4DCA8D731AE0CE55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "29D4AEA171B9DD00"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+				{
+					id: "4584717704353950"
+					item: "minecraft:potato"
+					type: "item"
+				}
+				{
+					id: "2679A09A52F77511"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2ACCC4B9EB3D6BB5"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			title: "村民"
+			x: -1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["通过探险者指南针/自然指南针你可以快速寻找结构/生物群系。"]
+			id: "0689EC1151929738"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "591581727590A111"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "55292C3349212B87"
+					item: "minecraft:compass"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7246D9B3080BC3F9"
+					item: {
+						Count: 1
+						id: "explorerscompass:explorerscompass"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "5A598968101D56EA"
+					item: {
+						Count: 1
+						id: "naturescompass:naturescompass"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: [
+				"快速建造。"
+				""
+				"G键打开界面，R键调整尺寸，U键撤销。"
+				""
+				"可以绑定存储控制器，存储连接器，等等。"
+			]
+			id: "5FBC535ECA90BA85"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5EC193001C5F0B02"
+					table_id: 4542763558491069150L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BDA71818BFA1DAE"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73FCB0AFB534FB41"
+				item: "buildinggadgets2:gadget_building"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"4ED2D438C7906B40"
+				"279EC44D054EA6D7"
+				"4DCA8D731AE0CE55"
+			]
+			description: [
+				"找石匠获得石英块。"
+				""
+				"我为什么要做这个？？？"
+			]
+			id: "03BA6DA75EDB99C9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "457F390440B510D7"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+				{
+					id: "3C5578CB713E2981"
+					item: {
+						Count: 1
+						id: "ae2:nether_quartz_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "152F7CFDFEDED102"
+					item: "minecraft:quartz_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "50F7214E241D1899"
+				item: "minecraft:quartz_block"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["跟其他手册合成在一起。右键选择书本，左键恢复为怪奇宝典。"]
+			id: "56DD5A77B010F827"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1BFA4FC92247D71E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					exclude_from_claim_all: true
+					id: "41D5D2CEF5C0B9BE"
+					table_id: 4542763558491069150L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E1484616FAD5BE4"
+				item: {
+					Count: 1
+					id: "eccentrictome:tome"
+					tag: {
+						"eccentrictome:items": [ ]
+						"eccentrictome:version": 2
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4DCA8D731AE0CE55"]
+			description: [
+				"放入两个村民，投入食物即可开始自动繁殖。"
+				""
+				"支持自动化。"
+			]
+			id: "6290C2762B2D1A06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "043FD12ED5BDF6A7"
+				item: "immersiveengineering:conveyor_extract"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FF3E95DFED7A74D"
+				item: "easy_villagers:breeder"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6290C2762B2D1A06"]
+			description: [
+				"培育村民。"
+				""
+				"支持自动化。"
+			]
+			id: "6CD41565C6B461C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "371E8BAAEEB5BE6C"
+				item: "immersiveengineering:conveyor_basic"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6974FB4A2EFE835F"
+				item: "easy_villagers:incubator"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4DCA8D731AE0CE55"]
+			id: "26E36A1DBD080AB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3F60354304989693"
+				item: "easy_villagers:trader"
+				type: "item"
+			}]
+			tasks: [{
+				id: "24AE489C003EF91B"
+				item: "easy_villagers:trader"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["26E36A1DBD080AB3"]
+			id: "48D68546E897863B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14E462546D7A2152"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					id: "40BAE060A08BEC3C"
+					item: "easy_villagers:auto_trader"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "787983E211D511A4"
+				item: "easy_villagers:auto_trader"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["5CBBE6047040B303"]
+			description: ["&e注意：所有命令形式的任务奖励需要在创建世界时开启命令！&r"]
+			id: "1ACD6DA8A46C5D54"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13C8B2D6C615E5A8"
+				table_id: 1253491796272614705L
+				type: "choice"
+			}]
+			shape: "gear"
+			tasks: [{
+				id: "7312F4547DBDB070"
+				title: "死亡不掉落"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["这些烦人的家伙！"]
+			id: "715DFC5D87AE89D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "78329A3F1D980906"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "6B43F4DC3F260C6C"
+				title: "悬赏"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["715DFC5D87AE89D3"]
+			id: "153135AB7C0E8E23"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "30874A73CD12A540"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "alexsmobs:mimicube"
+				id: "77C8E27C0B49D5A6"
+				type: "kill"
+				value: 10L
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["715DFC5D87AE89D3"]
+			id: "3F75E676F115EBD0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4410C63DF5D33545"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:sea_serpent"
+				id: "4BC44E29B9B846F4"
+				type: "kill"
+				value: 10L
+			}]
+			x: 0.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["715DFC5D87AE89D3"]
+			id: "371AB3189DBE5A6D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "36D8E6DF2FF84B14"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "aether:zephyr"
+				id: "0D6FBB0C29A42E10"
+				type: "kill"
+				value: 10L
+			}]
+			x: 2.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["715DFC5D87AE89D3"]
+			id: "0499F77C901E926D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "48EED61296A82014"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "alexsmobs:crimson_mosquito"
+				id: "699ACD866AA9AF07"
+				type: "kill"
+				value: 10L
+			}]
+			x: 4.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4DCA8D731AE0CE55"]
+			description: [
+				"简易刷铁机，放入一个村民即可开始工作，可以用漏斗或者模组的管道/传送带输出。"
+				""
+				"建议多做几个，可以放在平时看不见的地方，避免渲染压力过大。"
+			]
+			id: "4373B30D1835FBB5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7271FF784B995950"
+					item: "easy_villagers:iron_farm"
+					type: "item"
+				}
+				{
+					id: "63456FEB5EE00BA3"
+					item: "immersiveengineering:conveyor_extract"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "0A953AD7AABD6EA2"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "69C6D38CC99B818F"
+				item: "easy_villagers:iron_farm"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5CBBE6047040B303"]
+			description: [
+				"&m名称相同但配方完全不同的物品没有统一，以免跳过部分模组流程。&r"
+				"本整合包用&mAlmost Unified&rOEI模组进行材料统一，部分同名材料可能因为标签命差异大未被统一（一般来说来源和配方也大不相同），将来会根据玩家反馈进行统一。"
+				""
+				"农作物没有统一（当成是不同品种吧）。"
+				""
+				"匠魂与热力（流体通用）和余烬的流体&m由于来源完全不一样（用途差不多），暂不统一。&r统一为匠魂。"
+			]
+			id: "7D2B7821D3EAC837"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0A4A3C05D9954B14"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "47FCDCE1DDAE1CBB"
+					item: {
+						Count: 1
+						id: "iceandfire:silver_sword"
+						tag: {
+							Damage: 300
+							RepairCost: 0
+							display: {
+								Name: "{\"text\":\"干将\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3267C732B9E3CB4E"
+					item: {
+						Count: 1
+						id: "embers:silver_sword"
+						tag: {
+							Damage: 150
+							RepairCost: 0
+							display: {
+								Name: "{\"text\":\"莫邪\"}"
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "245342D53C7681B5"
+				title: "关于物品统一"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: [
+				"夸克模组添加了类似于基岩版的走搭。"
+				""
+				"夸克模组添加了许多小特性，你可以自行配置。"
+			]
+			id: "3FF6084030601910"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5B44C1BAE38FE6F5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 16
+					id: "1B8A4AC7D3BEC021"
+					item: "quark:dirt_bricks"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3B4524A7757A6567"
+				title: "搭路"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["26E36A1DBD080AB3"]
+			description: ["石匠可能卖一些你想要的物品或方块。"]
+			id: "559BDD4D13AA832B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2A414907991D2E28"
+				item: "minecraft:brick"
+				type: "item"
+			}]
+			tasks: [{
+				id: "33E244F27AB17285"
+				item: "minecraft:stonecutter"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["需要用木棍或者任意扳手调节。"]
+			id: "6F9F2D38494B21DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "51CC0DCDCCE37864"
+					item: "industrial_platform:industrial_platform"
+					type: "item"
+				}
+				{
+					id: "35D054AF853799CA"
+					item: "minecraft:black_concrete"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "552CC970487CB240"
+				item: "industrial_platform:industrial_platform"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: [
+				"Only TP模组可以让非OP玩家能够使用TP类指令（暂不支持跨纬度），也可以让OP玩家只能使用TP类指令。"
+				""
+				"可以通过配置文件或者暂停界面按钮配置（限OP玩家）配置文件可以配置功能2下的指令白名单。"
+				""
+				"若你是局域网游戏房主，&e可在配置好后隐藏暂停界面按钮&r（不影响配置文件）。"
+			]
+			id: "07BB1F32CC9D39A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3FB4F5142BE47691"
+				item: "alltheores:enderium_dust"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23EF6B1338E7D218"
+				title: "只能TP"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["06FC94BB615090ED"]
+			description: ["远距离传送。右键激活未绑定的传送石碑。右键已绑定传送石碑或者长按右键使用传送石进行传送。"]
+			id: "7F2984CBB22A9AAF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "76484A2F217004C4"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "638D062000016C0C"
+				item: {
+					Count: 1
+					id: "waystones:warp_stone"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.5d
+		}
+	]
+	title: "启程"
+}

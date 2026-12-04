@@ -1,0 +1,66 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "39B763A7D9C7173D"
+	group: "1FA69F45C281D6B9"
+	icon: "beyonddimensions:net_creater"
+	id: "39B763A7D9C7173D"
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4179B30272689623"]
+			id: "366ECE3132B32185"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3130E18AF49B6E7D"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				id: "33A013E327D74CD5"
+				item: "beyonddimensions:net_creater"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2F536C8079DAEFA0"
+				"5A5D3C9952CF2E47"
+			]
+			description: ["放入背包，等待其转化为稳态时空碎片。"]
+			id: "4179B30272689623"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "766635C2867C2C7B"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7EF4E64C25F469AD"
+				item: "beyonddimensions:unstable_space_time_fragment"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			id: "5A5D3C9952CF2E47"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3FB9D7FE41313343"
+				title: "终极存储-超越维度"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+	title: "终极存储-超越维度"
+}

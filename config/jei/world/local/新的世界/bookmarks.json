@@ -1,0 +1,7 @@
+[
+  {"version":1},
+  {"type":"recipe","value":"minecraft:crafting#advanced_ae:quantum_storage_component#item_stack\u0026advanced_ae:quantum_storage_component"},
+  {"type":"item_stack","value":"{Count:1b,id:\"bosses_of_mass_destruction:earthdive_spear\",tag:{Damage:0}}"},
+  {"type":"recipe","value":"minecraft:crafting#bosses_of_mass_destruction:charged_ender_pearl#item_stack\u0026bosses_of_mass_destruction:charged_ender_pearl"},
+  {"type":"item_stack","value":"{Count:1b,id:\"appflux:part_flux_accessor\"}"}
+]

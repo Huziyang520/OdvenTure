@@ -1,0 +1,188 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jianghun"
+	group: "51C27C0EEAAF1774"
+	icon: "tconstruct:smeltery_controller"
+	id: "498AC5FD7853FBAC"
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"经典的工具装备类模组！成为一名锻造大师吧！"
+				""
+				"将各种匠魂工作方块相连放置，可以在使用时进行切换。"
+			]
+			id: "4F47D44477D4316A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CD97CE6D445D2F5"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.6d
+			tasks: [{
+				id: "10971242531F43BF"
+				item: "tconstruct:materials_and_you"
+				type: "item"
+			}]
+			title: "匠魂"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "1BDF473831FC00A3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01CC9DA5A289362D"
+				item: "tconstruct:puny_smelting"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "38B8EE1F298007F5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "46D1CB4429F01E41"
+				item: "tconstruct:mighty_smelting"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "6A29585F8EFCF92C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2BE187FC28FCD768"
+				item: "tconstruct:fantastic_foundry"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "51ACB5E98A547600"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43C3CF9390A32212"
+				item: "tconstruct:tinkers_gadgetry"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "06EAC32B048F91C9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "541A5FE540DACA7F"
+				item: "tconstruct:crafting_station"
+				type: "item"
+			}]
+			title: "工作站"
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "19EF4375F04F43B1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7C6462BAA8ACC94C"
+				item: "tconstruct:tinker_station"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0E3FDBCAF821B184"]
+			description: ["存放大量部件。"]
+			id: "01420CCF19781A75"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71099A75EBA1FDC8"
+				item: "tconstruct:part_chest"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			description: ["存放大量模板。"]
+			id: "18FD991D80D58775"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "08D5BA68CF5ACA07"
+				item: "tconstruct:cast_chest"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4F47D44477D4316A"]
+			id: "0E3FDBCAF821B184"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63FD4EB423EAD0AD"
+				item: "tconstruct:part_builder"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			description: ["只能使用一次。"]
+			id: "7E016E238A8B03E8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3A6FC3DADC2ACF43"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tconstruct:casts/single_use"
+					}
+				}
+				title: "Any #tconstruct:casts/single_use"
+				type: "item"
+			}]
+			title: "沙子铸模"
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			id: "72B23EBBB696EF9D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2CCD239B688F45DC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "tconstruct:casts/gold"
+					}
+				}
+				title: "Any #tconstruct:casts/gold"
+				type: "item"
+			}]
+			title: "金质铸模"
+			x: 3.0d
+			y: -1.5d
+		}
+	]
+	title: "匠魂"
+}

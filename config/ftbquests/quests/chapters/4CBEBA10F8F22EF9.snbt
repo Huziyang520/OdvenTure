@@ -1,0 +1,567 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "4CBEBA10F8F22EF9"
+	group: "4B05D5601FDC9CC7"
+	icon: {
+		Count: 1
+		id: "alexscaves:resistor_shield"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "4CBEBA10F8F22EF9"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "71B1AAF8BFF30942"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "719A5FAB4F8D353F"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			size: 1.6d
+			tasks: [{
+				id: "157F443C21E06F29"
+				title: "洞穴之旅"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["71B1AAF8BFF30942"]
+			description: [
+				"洞穴勘探台需要在地底小屋中找到。"
+				""
+				"探险家指南针搜索“&eUnderground Cabin&r”，探索时别忘了带上箱子或木桶里的洞穴石板。"
+				""
+				"放入洞穴石板和一张纸，找到对应的单词并点击，重复三次即可获得一张洞穴手稿，右键即可学习相关词条，在洞穴概论中查看。"
+				""
+				"洞穴手稿也可以用来做洞穴地图。注意，洞穴可能会很远，建议做好长途跋涉的准备。"
+			]
+			id: "481C1A084DB4650E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "55BD3F9D0964EA8F"
+				table_id: 4629729635548567311L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01BECCEE94C5F402"
+				item: "alexscaves:spelunkery_table"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["71B1AAF8BFF30942"]
+			id: "35870139143F515E"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "79DFF2B8953A24FF"
+				table_id: 4629729635548567311L
+				type: "choice"
+			}]
+			tasks: [{
+				consume_items: true
+				id: "017D0D1CD98FC4BF"
+				item: "minecraft:emerald_block"
+				type: "item"
+			}]
+			title: "购买石板"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["71B1AAF8BFF30942"]
+			id: "30E421A7BE6422B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6FA56BA7659FB76D"
+				table_id: 4629729635548567311L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6EDB2F25F1864192"
+				item: "alexscaves:cave_book"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"3FE7CE3DFB837EB6"
+				"72A773AC181489DF"
+				"5C8DC6E93D3A62F5"
+			]
+			hide_dependency_lines: true
+			icon_scale: 1.5d
+			id: "03AB725923CC4E67"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "560ED873AC9F955D"
+					item: "alexscaves:amber_curiosity"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "79B7B11E757D8240"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				id: "7AB227DD36551B75"
+				item: "alexscaves:tremorzilla_egg"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"109056901211BD13"
+				"0CCA9158CEFC6192"
+			]
+			description: [""]
+			id: "3FE7CE3DFB837EB6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2FAB9A0C5D9F85E4"
+					table_id: 4542763558491069150L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "224E787259E0EABD"
+					table_id: 4629729635548567311L
+					type: "random"
+				}
+				{
+					id: "5D4B9BAE21BFCFED"
+					item: "alexscaves:serene_salad"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4F87D242218DA218"
+				item: "alexscaves:tremorsaurus_egg"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5DA7C2FA9AF2FECA"]
+			description: [
+				"永恒胚胎击杀碎船兽获得。"
+				""
+				"技巧：先飞到高处，等待一段时间后下水，会刷新较多碎船者。"
+			]
+			icon: "alexscaves:immortal_embryo"
+			id: "5C8DC6E93D3A62F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CB9BEB532D5DB7B"
+				item: "alexscaves:immortal_embryo"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "alexscaves:hullbreaker"
+				id: "515303B8626FB171"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3A39563B2D4B7AB7"]
+			description: ["用来驯服恐龙。"]
+			id: "0CCA9158CEFC6192"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3E8B2075025F864E"
+				item: "alexscaves:serene_salad"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6005EAE4FC7113F1"
+				item: "alexscaves:serene_salad"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3A39563B2D4B7AB7"]
+			description: ["敲击撼地龙使其晕厥，趁机喂食幽静沙拉。"]
+			id: "109056901211BD13"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "627E7BCA1EE19F11"
+					item: "alexscaves:serene_salad"
+					type: "item"
+				}
+				{
+					id: "4C904ADA27309D8A"
+					item: "alexscaves:serene_salad"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7987004F2DEBE656"
+				item: {
+					Count: 1
+					id: "alexscaves:primitive_club"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["651B299481037784"]
+			id: "492E074D5E50C025"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "65E38A26B42F3134"
+					item: "alexscaves:uranium_rod"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "00D1E93CB172D345"
+					item: "alexscaves:metal_barrel"
+					type: "item"
+				}
+				{
+					id: "01656118FC26A954"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "44E92FBBABFCD169"
+				item: "alexscaves:nuclear_furnace_component"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1ED936445442C15F"]
+			id: "2536D1318AFF39AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "56A06EC2E64E02CD"
+				item: "alexscaves:radgill"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C7E9ED1E8923B76"
+				item: "alexscaves:raygun"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6A684A26AB7AF6B1"]
+			description: ["核能苦力怕自爆的前摇很长，你有充足的时间击杀它。"]
+			id: "1ED936445442C15F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 6
+					id: "4DA72CDD9A5F9FC5"
+					item: "alexscaves:fissile_core"
+					type: "item"
+				}
+				{
+					id: "7196164CA7D9D68F"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "43E910813BA5E2BF"
+				item: "alexscaves:fissile_core"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6A684A26AB7AF6B1"]
+			id: "651B299481037784"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 6
+					id: "081D6F0175267B68"
+					item: "alexscaves:charred_remnant"
+					type: "item"
+				}
+				{
+					id: "2870F36B5FD2690B"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3B505589C91689D5"
+				item: "alexscaves:charred_remnant"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["71B1AAF8BFF30942"]
+			id: "3A39563B2D4B7AB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E00A7D35C65251A"
+				item: "alexscaves:fiddlehead"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26F0605515D689A4"
+				title: "原始洞穴"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["3A39563B2D4B7AB7"]
+			id: "2F2FD70900E2BB94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 6
+					id: "6CFE03B4FF33973D"
+					item: "alexscaves:trilocaris_tail"
+					type: "item"
+				}
+				{
+					id: "429DC25346FAA9D1"
+					item: "alexscaves:serene_salad"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2DE950F9EA33D761"
+				item: "alexscaves:trilocaris_bucket"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1ED936445442C15F"]
+			description: ["轻而易举啊！！！"]
+			id: "70D49749C0E91FAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1E362D45B8BBE1C2"
+					item: "alexscaves:nuclear_bomb"
+					type: "item"
+				}
+				{
+					id: "79F4EBD1547E94DC"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5F31BFBFAB88D359"
+				item: "alexscaves:nuclear_bomb"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6A684A26AB7AF6B1"]
+			description: ["不要放在背包里，而要放在“背包”里。"]
+			id: "2F500D043020CE19"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "4E187968809BD6C4"
+					item: "alexscaves:waste_drum"
+					type: "item"
+				}
+				{
+					id: "761D7264899E0792"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "76832AA5C12C8E82"
+				item: "alexscaves:waste_drum"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["71B1AAF8BFF30942"]
+			id: "6A684A26AB7AF6B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0E79C52D13C878F3"
+				item: "alexscaves:radgill"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A3714CEBB0CE7CE"
+				title: "毒化洞穴"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["71B1AAF8BFF30942"]
+			id: "5DA7C2FA9AF2FECA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7376B271058EC240"
+				item: "alexscaves:pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7383574605E12A65"
+				title: "渊海陷窟"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6A684A26AB7AF6B1"]
+			description: ["收集一些奇怪的气体。。。"]
+			id: "02AC51880D6642D9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "01F053C1840D295E"
+					item: "alexscaves:radon_bottle"
+					type: "item"
+				}
+				{
+					id: "6C943F8BD6641D9E"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0549DAD9C7663DC2"
+				item: "alexscaves:radon_bottle"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"1ED936445442C15F"
+				"02AC51880D6642D9"
+			]
+			description: ["只有核能警报器有用。。。"]
+			id: "4B55F664D4F23CBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "53B3249ED7C5A88D"
+					item: "alexscaves:charred_remnant"
+					type: "item"
+				}
+				{
+					id: "34F16D416E237F1D"
+					item: "alexscaves:radgill"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "39678C1AB013F615"
+					item: "alexscaves:siren_light"
+					type: "item"
+				}
+				{
+					id: "3872D47D40DADB8E"
+					item: "alexscaves:nuclear_siren"
+					type: "item"
+				}
+			]
+			title: "核能预警"
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["3A39563B2D4B7AB7"]
+			icon: "alexscaves:tectonic_shard"
+			id: "72A773AC181489DF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "746596D7CD1CF334"
+					item: "alexscaves:tectonic_shard"
+					type: "item"
+				}
+				{
+					id: "13ADDB886768D41D"
+					item: "alexscaves:serene_salad"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				entity: "alexscaves:luxtructosaurus"
+				id: "1E968DEDEF8C5EA4"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.0d
+			y: -3.5d
+		}
+	]
+	title: "Alex的洞穴"
+}

@@ -1,0 +1,1406 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jingzhicunchu"
+	group: "1FA69F45C281D6B9"
+	icon: "refinedstorage:creative_controller"
+	id: "4BE1F885BB5AFB7B"
+	images: [{
+		height: 5.0d
+		image: "refinedstorage:block/controller/cutouts/cyan"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 5.0d
+		x: 0.0d
+		y: 0.0d
+	}]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["712CDE9D635E811A"]
+			description: [
+				"物品存储与磁盘中，将磁盘与存储元件合成为存储磁盘，放进磁盘驱动器中，用终端访问网络中的物品。"
+				""
+				"潜行右键可以从空的磁盘和存储方块中取出存储组件。"
+			]
+			id: "2696379E5E1F11EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 9
+				id: "567CA47B4CC29E97"
+				item: "refinedstorage:storage_housing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D46800BFF7CD32D"
+				item: "refinedstorage:storage_housing"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["712CDE9D635E811A"]
+			description: [
+				"存储方块和存储磁盘才能存入物品。"
+				""
+				"只建议使用存储磁盘。"
+			]
+			id: "728FDF0D22E520A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "43DDE79AF0CB4A40"
+				item: "refinedstorage:1k_storage_part"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4FC5D4BD1C977C57"
+				item: "refinedstorage:1k_storage_part"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"728FDF0D22E520A5"
+				"2696379E5E1F11EE"
+			]
+			id: "29DE07E5458F28C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 9
+				id: "0A870A7D32BC4BB2"
+				item: "refinedstorage:1k_storage_disk"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A8CD153DAE743B3"
+				title: "前期便携存储"
+				type: "checkmark"
+			}]
+			x: -5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"728FDF0D22E520A5"
+				"2696379E5E1F11EE"
+			]
+			id: "6D0F564B6AC2DBB7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "290E7092C2710C58"
+				item: "mekanism:basic_fluid_tank"
+				type: "item"
+			}]
+			tasks: [{
+				id: "76B283F4780B99F0"
+				item: "refinedstorage:64k_fluid_storage_part"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["29DE07E5458F28C6"]
+			description: [
+				"物品传输接口功能如下："
+				""
+				"1.接受各种方式的物品输入，比如漏斗，物流管道，传送带，物品可以通过这种形式进入RS网络。"
+				""
+				"2.设置物品缓存，接口会从网络中请求物品，尽量保持接口上下格子物品数量相同。"
+				""
+				"3.作为一种容器接收物品。"
+			]
+			id: "0D83C711D40092C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "4016E96212E219A0"
+				item: "immersiveengineering:conveyor_basic"
+				type: "item"
+			}]
+			tasks: [{
+				id: "320088558E73209A"
+				item: "refinedstorage:interface"
+				type: "item"
+			}]
+			x: -7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0D83C711D40092C1"
+				"6D0F564B6AC2DBB7"
+			]
+			description: [
+				"流体专用的传输接口，与物品传输接口类似。"
+				""
+				"实际上，两种接口合二为一更好用。。。很可惜这个版本并没有。"
+			]
+			id: "2B5AE6B3B589E069"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "153720D563625237"
+				item: "immersiveengineering:fluid_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6E18982F9944A691"
+				item: "refinedstorage:fluid_interface"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["712CDE9D635E811A"]
+			description: [
+				"无线发送器信号范围内，无线终端可以远程访问。"
+				""
+				"这要方便得多。"
+				""
+				"可以用范围升级增加范围，也可以多放几个无线发送器。"
+			]
+			hide_dependency_lines: true
+			id: "7D4EF817129AA729"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3E61DF9B5B42EBEA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:wireless_transmitter"
+					}
+				}
+				title: "Any #refinedstorage:wireless_transmitter"
+				type: "item"
+			}]
+			title: "无线访问"
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["712CDE9D635E811A"]
+			description: [
+				"终端用于管理网络内的物品，类似于显示器。"
+				""
+				"建议直接用合成终端。"
+			]
+			hide_dependency_lines: true
+			id: "303AB1E5BD52F585"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2976BB6EDA148851"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:grid"
+					}
+				}
+				title: "Any #refinedstorage:grid"
+				type: "item"
+			}]
+			title: "终端"
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"303AB1E5BD52F585"
+				"7D4EF817129AA729"
+			]
+			description: ["绑定的是终端，无线发送器只提供可访问的范围，所以一个网络内可以存在多个无线发送器。"]
+			id: "2E63FF541EB2B8C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3CDBE0554347623F"
+				item: "refinedstorage:advanced_processor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "450BF46B42AA05F2"
+				item: "refinedstorageaddons:wireless_crafting_grid"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"2E63FF541EB2B8C7"
+				"0D9C26353043CE69"
+				"7D4EF817129AA729"
+			]
+			description: ["超远距离访问。"]
+			hide_dependency_lines: true
+			id: "29A956FF9A942F9A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [
+				{
+					id: "79BB2C2105C26D69"
+					item: "rsinfinitybooster:infinity_card"
+					type: "item"
+				}
+				{
+					id: "48E3A564CCC01D1A"
+					item: "rsinfinitybooster:dimension_card"
+					type: "item"
+				}
+			]
+			x: -5.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["712CDE9D635E811A"]
+			description: ["自动化是RS的一个重要部分，实际上，它很简单。"]
+			hide_dependency_lines: true
+			id: "67085D0DAEC01F22"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4059AFDDA9B81828"
+				title: "自动化"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["5921B0B6C0083C29"]
+			description: [
+				"用样板终端编写样板。分为合成样板和处理样板。合成样板用于自动合成，处理样板则用于各种设备的自动化，例如熔炉。"
+				""
+				"打开便携终端，放入样板，编写原料和产物（可自行设置数量），或者在JEI/EMI中找到配方，点击+转移配方，按⬇完成编写，然后放入合成仓中。"
+				""
+				"对于有副产物的处理配方，可以直接删去副产物。"
+				""
+				"&e补充：写样板时，若配方中有流体，可以在物品原料和产物均写入后再开启流体模式模式，再写入流体。发配时，可先发配到能够同时接收流体和物品的 “容器”，再进行下一步分配（子网）。能做到的有：AE 的 ME 接口（接入 AE 网络），储物抽屉抽屉控制器（连接物品抽屉和流体抽屉）。RS 的传输接口分了物品和流体，且合成仓对着另一个网络的传输接口会导致网络崩溃。（这些问题在 1.21.1 的 RS 中被解决）&r"
+			]
+			id: "6BB65C0E9C31AA34"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "60B22DD5957871ED"
+				item: {
+					Count: 1
+					id: "refinedstorage:pattern"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "6F932BAA3B5E6100"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:pattern_grid"
+					}
+				}
+				title: "Any #refinedstorage:pattern_grid"
+				type: "item"
+			}]
+			title: "样板终端"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["67085D0DAEC01F22"]
+			description: ["存储自动合成信息（原料、产物）"]
+			id: "5921B0B6C0083C29"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "7C3B8E33432C4639"
+				item: {
+					Count: 1
+					id: "refinedstorage:pattern"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0DEE821EE77D2333"
+				item: {
+					Count: 1
+					id: "refinedstorage:pattern"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["67085D0DAEC01F22"]
+			description: [
+				"自动合成：合成样板放入合成仓中即可，在终端里面下单，材料充足即可开始自动合成。"
+				""
+				"自动处理：下单后材料将会发配到合成仓正对的容器中，检测到产物返回完成合成任务。而材料将如何进一步发配与处理与RS无关。"
+				""
+				"由此可以配合各个模组进行自动化生产。"
+				""
+				"合成仓可以进行流体发配。"
+				""
+				"&e注意：在1.20.1版本的RS中，合成仓正对方向并不会像预期的那样不传递RS网络。如需使用子网进行自动化，建议配合其他模组的容器。&r"
+			]
+			id: "78AEAC91B985D0C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0D2C2D6A353DF1D6"
+				item: "refinedstorage:crafter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "18A53D5710943007"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:crafter"
+					}
+				}
+				title: "Any #refinedstorage:crafter"
+				type: "item"
+			}]
+			title: "合成仓"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6F3E590DDF2CBB1D"
+				"712CDE9D635E811A"
+				"43F350F772A79FF6"
+				"303AB1E5BD52F585"
+				"78AEAC91B985D0C6"
+				"6BB65C0E9C31AA34"
+			]
+			description: [
+				"RS可以说是青春版AE，简化了AE的很多部分。"
+				""
+				"如果你对自动化部分有更高的需求，可以转到AE2章节。"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "refinedstorage:portable_grid"
+						ContentLocked: 1b
+						ContentType: "BLOCK"
+						CustomName: "RS奖杯"
+						DisplayScale: 1.2f
+						DisplayY: 0.0f
+						DisplayYaw: 4.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "0819F8CA9118E751"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "23A2CFDF64E42813"
+					item: {
+						Count: 1
+						id: "odventure_core:trophy_base"
+						tag: {
+							BlockEntityTag: {
+								ContentId: "refinedstorage:portable_grid"
+								ContentLocked: 1b
+								ContentType: "BLOCK"
+								CustomName: "RS奖杯"
+								DisplayScale: 1.2f
+								DisplayY: 0.0f
+								DisplayYaw: 4.0f
+								NameLocked: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1204A965F4DA59B3"
+					item: "refinedstorage:creative_controller"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 1.3d
+			tasks: [{
+				id: "1BCCACBDBB0DECE0"
+				title: "RS"
+				type: "checkmark"
+			}]
+			title: "RS-终章"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			description: [
+				"输入物品，可以设置过滤。"
+				""
+				"支持流体。"
+			]
+			hide_dependency_lines: true
+			id: "37CB52220368377F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "469B442648D715C8"
+				item: "refinedstorage:importer"
+				type: "item"
+			}]
+			tasks: [{
+				id: "698C7EB41FC4F7F2"
+				item: "refinedstorage:importer"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			description: [
+				"输出物品，可设置过滤。"
+				""
+				"支持流体。"
+			]
+			hide_dependency_lines: true
+			id: "5A53E1A09FED89F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7F03D00D10AB1017"
+				item: "refinedstorage:exporter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "027BB0FDC42EC744"
+				item: "refinedstorage:exporter"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			description: [
+				"将外部存储容器作为RS存储网络的一部分。"
+				""
+				"注意：末影箱不是容器；支持各类流体储罐,以及水槽。"
+			]
+			hide_dependency_lines: true
+			id: "3325AB5EFF91B10D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6E5EB2EF20B3C578"
+				item: "refinedstorage:external_storage"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			description: ["试试各种升级。"]
+			hide_dependency_lines: true
+			id: "3C255817B6619EBE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4D6F491A87FF40E6"
+				item: "refinedstorage:upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3488F1A6CFE5AAF7"
+				item: "refinedstorage:upgrade"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			description: [
+				"检测器可以检测网络中特定物品数量，并根据设定发出/不发出红石信号。"
+				""
+				"而RS的元件很多都可以调节红石控制类型。"
+				""
+				"根据这个你可以做一些进阶的自动化，例如当某个物品数量达到某个特定值时停止制作。"
+			]
+			hide_dependency_lines: true
+			id: "3755BEC9D9AE43FD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0E7CAB92D9EC3784"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:detector"
+					}
+				}
+				title: "Any #refinedstorage:detector"
+				type: "item"
+			}]
+			title: "检测器"
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["303AB1E5BD52F585"]
+			id: "1B9A154F59E2257A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3E7F5271F1183F13"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:fluid_grid"
+					}
+				}
+				title: "Any #refinedstorage:fluid_grid"
+				type: "item"
+			}]
+			title: "流体存储终端"
+			x: -4.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1B9A154F59E2257A"]
+			id: "47CE83102A844DE2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4C32606F72D5D8A0"
+				item: "refinedstorage:wireless_fluid_grid"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			description: ["约等于线缆，但可受红石信号控制。"]
+			hide_dependency_lines: true
+			id: "4288083852FDC3F4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "644BB9387BE81258"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:relay"
+					}
+				}
+				title: "Any #refinedstorage:relay"
+				type: "item"
+			}]
+			title: "继电器"
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"6D0F564B6AC2DBB7"
+				"728FDF0D22E520A5"
+				"2696379E5E1F11EE"
+			]
+			description: [
+				"快速转移物品，将外部磁盘中的物品转移到网络中，反之也可以。"
+				""
+				"例如，你可以将前期使用的1k磁盘中的物品全部输入到网络中，然后回收1k存储组件。"
+			]
+			hide_dependency_lines: true
+			id: "3EF065E90BC44078"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04F2449905FE3548"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:disk_manipulator"
+					}
+				}
+				title: "Any #refinedstorage:disk_manipulator"
+				type: "item"
+			}]
+			title: "磁盘操纵"
+			x: -7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"303AB1E5BD52F585"
+				"1B9A154F59E2257A"
+			]
+			description: [
+				"类似于背包，但需要充能。"
+				""
+				"性价比并不高。。。"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "refinedstorage:portable_grid"
+				tag: { }
+			}
+			id: "2242B18AE73D6B56"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6ABB1720C20496E9"
+				item: "refinedstorage:1k_storage_disk"
+				type: "item"
+			}]
+			tasks: [{
+				id: "451397C1D73456F4"
+				item: {
+					Count: 1
+					id: "refinedstorage:portable_grid"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"6D0F564B6AC2DBB7"
+				"728FDF0D22E520A5"
+				"2696379E5E1F11EE"
+			]
+			description: ["直观显示某一物品/流体数量。"]
+			hide_dependency_lines: true
+			id: "0BCE80C94B595659"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C4AABB571D3738B"
+				item: "refinedstorage:storage_monitor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3801447FA7171E30"
+				item: "refinedstorage:storage_monitor"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["78AEAC91B985D0C6"]
+			description: ["查看和管理自动合成。"]
+			id: "6F3E590DDF2CBB1D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "69448B1DEE69350A"
+				item: "refinedstorage:crafter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F90B91BAB543EB6"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:crafter_manager"
+					}
+				}
+				title: "Any #refinedstorage:crafter_manager"
+				type: "item"
+			}]
+			title: "合成管理器"
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["3C255817B6619EBE"]
+			hide_dependency_lines: true
+			id: "7F2E73CB9B86C9B1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "00E52FDA15856970"
+				item: "refinedstorage:speed_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "79EC6CC96DB77FEC"
+				item: "refinedstorage:speed_upgrade"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7F2E73CB9B86C9B1"
+				"3C255817B6619EBE"
+			]
+			hide_dependency_lines: true
+			id: "029CF1B5BE20C0C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5AEA265CD3F90A50"
+				item: "refinedstorage:speed_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "37EDC5678E318758"
+				item: "refinedstorage:stack_upgrade"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"78AEAC91B985D0C6"
+				"3C255817B6619EBE"
+			]
+			hide_dependency_lines: true
+			id: "7F8F1AF31B342FBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6C82F4BA17A026BF"
+				item: "refinedstorage:crafter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "58077BA58BEDED39"
+				item: "refinedstorage:crafting_upgrade"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"7D4EF817129AA729"
+				"3C255817B6619EBE"
+			]
+			hide_dependency_lines: true
+			id: "0D9C26353043CE69"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "1B82946804D45B6C"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "75EF4BEBDADD0683"
+				item: "refinedstorage:range_upgrade"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3C255817B6619EBE"]
+			dependency_requirement: "all_started"
+			hide_dependency_lines: true
+			id: "537D0128CF4751A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "09E69DE18022D87C"
+				item: "refinedstorage:regulator_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "420C4E2AD0552738"
+				item: "refinedstorage:regulator_upgrade"
+				type: "item"
+			}]
+			title: "调节升级"
+			x: -1.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"0CBD3A0B8DC46FAB"
+				"3C255817B6619EBE"
+			]
+			hide_dependency_lines: true
+			id: "316012548797510B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3EEF844CA7CD1FFC"
+				item: "refinedstorage:destruction_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "26964217D6ECE300"
+				item: "refinedstorage:silk_touch_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"0CBD3A0B8DC46FAB"
+				"3C255817B6619EBE"
+			]
+			hide_dependency_lines: true
+			id: "717B95864CB98613"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2233FE6573F12968"
+				item: "refinedstorage:fortune_3_upgrade"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			hide_dependency_lines: true
+			id: "0CBD3A0B8DC46FAB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "6087DC576C29C846"
+				item: "refinedstorage:destruction_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B421EED6CEA0C0D"
+				item: "refinedstorage:destructor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["18DFE9C59EF7FE8C"]
+			hide_dependency_lines: true
+			id: "4B796F9BEA16BA80"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "43AA3D22F09F2CDC"
+				item: "refinedstorage:construction_core"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2683E9D7D0E428F9"
+				item: "refinedstorage:constructor"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["712CDE9D635E811A"]
+			id: "43F350F772A79FF6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0143AC32B870979E"
+				item: "refinedstorage:disk_drive"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			id: "75BE28847BA6CFC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "2B5B1B521E37805D"
+				item: "refinedstorage:quartz_enriched_iron"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C131957BED59C74"
+				item: "refinedstorage:quartz_enriched_iron"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			description: [
+				"RS网络必须有一个控制器才能运行，控制器可以存储少量能量，能量需输入给控制器才能为网络供能。"
+				""
+				"在当前RS版本中，&e一个网络只能存在一个控制器&r。"
+				""
+				"注意，请先&e制作未染色的控制器&r，虽然任意一种控制器都可以提交任务。"
+			]
+			id: "712CDE9D635E811A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3ED2D614C36F2120"
+					item: "thermal:dynamo_stirling"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "479EC9B78B6EB234"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "5D39C4310B9EC277"
+					item: "thermal:energy_duct"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0C7B22672ED46DCA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "refinedstorage:controller"
+					}
+				}
+				title: "Any #refinedstorage:controller"
+				type: "item"
+			}]
+			title: "控制器"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			description: [
+				"RS需要许多粘液球。"
+				""
+				"使用机械动力可以量产。"
+				""
+				"或许还有快速获得的方法？"
+			]
+			id: "40B697EB341B2037"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "651A38CEB2E84B04"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C3DA08E4512F2DD"
+				item: "minecraft:slime_ball"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			description: ["RS添加了下界石英烧炼得到硅的配方。"]
+			id: "33FF91579E467389"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "5C8415AFD2516961"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "4493243844F58DE6"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "11146346A3D37743"
+					item: "ae2:silicon"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "33180D26EE4C87CA"
+				item: "ae2:silicon"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			description: [
+				"精致存储简称为RS，是一款经典的存储/物流/自动化类模组。"
+				""
+				"将RS的设备紧贴摆放（需&e包含控制器&r，控制器可以放在网络的任意位置），形成RS存储网络。"
+				""
+				"设备之间也可以用线缆连接。"
+				""
+				"Tip：RS很多元件需要自行转换物品/流体模式，流体模式下，需用装流体的桶点击格子进行标记，物品则可以在JEI/EMI中拖拽到格子处进行标记。在1.21.1的RS2中，这些问题被极大优化。"
+			]
+			id: "0CC9301A13FAC189"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "263DAA1417AB1AC5"
+				title: "RS起步"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CC9301A13FAC189"]
+			description: ["不同颜色的染色线缆之间不会互相连接，原色线缆可以和任意线缆连接。"]
+			id: "18DFE9C59EF7FE8C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "605482D1F26D05D7"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "20FE76099A1E6499"
+					item: "refinedstorage:cable"
+					type: "item"
+				}
+			]
+			tasks: [{
+				consume_items: true
+				id: "12C4796C4145ECCE"
+				item: "refinedstorage:cable"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			id: "1B8FBEF2950CA1EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "10F293ABBF8E2234"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14B8E542F7B1E4D1"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "472C6A95CBDD5F5A"
+				item: "extrastorage:iron_crafter"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["1B8FBEF2950CA1EC"]
+			id: "0BC61F091DF59DBA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "16CC7DB42D3A957A"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "351C4151210B272D"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "134B92B625361919"
+				item: "extrastorage:gold_crafter"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0BC61F091DF59DBA"]
+			id: "715697640281912D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "48100A5A9D3592CC"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "734B66A22678D7F0"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "480CCB08CD382901"
+				item: "extrastorage:diamond_crafter"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["715697640281912D"]
+			id: "6A06229BE5DB5018"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "38F7B616F6C98E5C"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05B7A6A644FDA088"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "47775CCA4C02C47B"
+				item: "extrastorage:netherite_crafter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			id: "03C9A4C170C6B1B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "688EDE95A0229186"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "668A1960CC66BFC1"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3FE344E666850F46"
+				item: "extrastorage:storagepart_256k"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["03C9A4C170C6B1B6"]
+			id: "2BE53CD1CF623EFB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51AA9A2B35F79915"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "348962F8F36313D9"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "141C75D0A3F09C05"
+				item: "extrastorage:storagepart_1024k"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["2BE53CD1CF623EFB"]
+			id: "1024D228D5E0647B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "31100EB30F12A8E7"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "00D22265CB6FE6A9"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3B3CDC5AEECC7885"
+				item: "extrastorage:storagepart_4096k"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1024D228D5E0647B"]
+			id: "75654243663DEEBF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2DD4225DB36AB789"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "686F6EFA4C29E49B"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4DC09820B2845427"
+				item: "extrastorage:storagepart_16384k"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 9.0d
+		}
+		{
+			id: "3B20A5F4C6AAAADD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0EC37BFDCCEB83E8"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3AE96B62FBD2B44B"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E6AFCC3F4D122A6"
+				item: "extrastorage:storagepart_16384k_fluid"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["3B20A5F4C6AAAADD"]
+			id: "12478E3386BBF70F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "79EA86032F7BCBC0"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2BE96CAA349015F5"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "395D56C53DE85D29"
+				item: "extrastorage:storagepart_65536k_fluid"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["12478E3386BBF70F"]
+			id: "48D81976B3292214"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "640255C975E022FD"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "751DA024795A1C55"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "02C593BBD4FA2FFD"
+				item: "extrastorage:storagepart_262144k_fluid"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: ["48D81976B3292214"]
+			id: "070351496A32BCC0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "472C07D758BE5586"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "07D9647D3C89241C"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5226FB9130D58BAE"
+				item: "extrastorage:storagepart_1048576k_fluid"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 10.5d
+		}
+	]
+	title: "精致存储"
+}

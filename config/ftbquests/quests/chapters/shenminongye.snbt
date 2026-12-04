@@ -1,0 +1,841 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "shenminongye"
+	group: "4AB9DAC75B91EA44"
+	icon: "mysticalagriculture:infusion_altar"
+	id: "35CD398A037A60F9"
+	images: [
+		{
+			height: 1.0d
+			image: "mysticalagriculture:item/diamond_scythe"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			height: 2.0d
+			image: "mysticalagriculture:block/awakened_supremium_furnace_front_on"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 4.0d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"利用神秘农业，你可以实现许多资源的量产，当然，这可能会很费时间。"
+				""
+				"下级精华击杀生物即可获得，也可以通过挖矿获取。"
+				""
+				"下矿石还会遇到一些活化水晶矿石，不要错过。"
+			]
+			icon: {
+				Count: 1
+				id: "patchouli:guide_book"
+				tag: {
+					"patchouli:book": "mysticalagriculture:guide"
+				}
+			}
+			id: "2A8FA1934468D276"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "16FB2BE5FA5B51DE"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "6267E476D9E50944"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+				{
+					id: "6812F10645F776F7"
+					item: "botanypots:terracotta_botany_pot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.6d
+			tasks: [
+				{
+					id: "6B103D4DD82414A4"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "mysticalagriculture:guide"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "70DF84C0E8D597DB"
+					item: "mysticalagriculture:inferium_essence"
+					type: "item"
+				}
+				{
+					id: "32498AE44DFEB6D5"
+					item: "mysticalagriculture:prosperity_shard"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"2A8FA1934468D276"
+				"0AEB23DCB6388BAC"
+				"1DC05A36009F73DD"
+				"1A9346AA0286E588"
+				"1B62B96E6BEAB6FC"
+			]
+			description: [
+				"在地面上摆上注魔祭坛，会有提示告诉你注魔基座该怎么摆。"
+				""
+				"注魔祭坛和注魔基座可以从上方输入，注魔祭坛可从下方输出。"
+				""
+				"在注魔基座上摆上材料，中间的祭坛上摆上活化种子基地，然后给注魔祭坛一个&c红石信号&r即可。（也可以提供持续的红石信号）"
+				""
+				"自动化示例：例如利用AE2做自动化，写样板时，活化种子基底写在最后，原料发配到ME接口用，用子网（供电不作说明）发配，ME接口贴输入总线作为输入端，&e存储总线&r贴在每个祭坛/基座上（频道数达到了10，需要&e加控制器&r），作为输出端，祭坛上的存储总线优先级调到最低（或者标记活化种子基底），保证活化种子基底输入到注魔祭坛上，再想办法将产物送回AE网络。仅提供一种思路，也可以使用其他方法，例如持续输出活化种子基底到注魔祭坛。"
+			]
+			id: "69D9879C099592EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "3DC47439F41791B7"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C3A0561D506E56D"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "4F8E85AE28BF9080"
+					item: "mysticalagriculture:infusion_altar"
+					type: "item"
+				}
+				{
+					id: "68609004128BC8AE"
+					item: "mysticalagriculture:infusion_pedestal"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			description: ["仅用于制作更高等级的精华，有500次的使用次数，但这远远不够。"]
+			id: "3DC1BBFEA1412B3B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "70F815CCFB2457F1"
+					item: {
+						Count: 1
+						id: "mysticalagriculture:infusion_crystal"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5298868791AAD7FC"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "037D9F40CEA701BF"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:infusion_crystal"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["37BAA92175CE6C03"]
+			description: [
+				"无限使用次数。"
+				""
+				"提示：自动合成合成精华速度较慢，建议先做一定量的终极精华，需要其他精华时向下分解。"
+			]
+			id: "6D03681868B55F81"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "78B7A2FD5AD10984"
+				table_id: 2298685346899495538L
+				type: "random"
+			}]
+			tasks: [{
+				id: "51BCEDE09FF71B8D"
+				item: "mysticalagriculture:master_infusion_crystal"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2BF3865D47354FCA"]
+			description: ["尝试制作更高等级的精华。"]
+			id: "21E588D214ABCFAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "40AE4C844F94B7B3"
+				table_id: 2298685346899495538L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59EBA244FC54F9FD"
+				item: "mysticalagriculture:imperium_essence"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			description: [
+				"下级耕地可以通过合成获得，也可以用下级精华右键普通耕地获取。"
+				""
+				"下级耕地上，下级精华种子会长得更快，你可以用更高一级的精华右键耕地，例如用初级精华右键下级耕地，获得初级耕地。"
+			]
+			id: "66366683E7C047BE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "371452131A95FE68"
+				item: "mysticalagriculture:inferium_farmland"
+				type: "item"
+			}]
+			tasks: [{
+				id: "254F7A16DFAE3D41"
+				item: "mysticalagriculture:inferium_farmland"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			description: ["用于在注魔祭坛制作各种种子。"]
+			id: "731225816025DC94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "444766EE437659C2"
+				item: "mysticalagriculture:prosperity_seed_base"
+				type: "item"
+			}]
+			tasks: [{
+				id: "278CFC808FB9294A"
+				item: "mysticalagriculture:prosperity_seed_base"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3DC1BBFEA1412B3B"]
+			id: "2FC06792F0F3FFD9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2DDCA744E1AC4F6D"
+				item: "mysticalagriculture:prudentium_essence"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2FC06792F0F3FFD9"]
+			id: "2BF3865D47354FCA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0769970D647A42CE"
+				item: "mysticalagriculture:tertium_essence"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["21E588D214ABCFAE"]
+			id: "37BAA92175CE6C03"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3415B344CC841CE4"
+				table_id: 2298685346899495538L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A07D997BA613581"
+				item: "mysticalagriculture:supremium_essence"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["587036E6F63840B7"]
+			id: "4E01F28289DEC799"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "134D24DAF6B19A47"
+					item: "mysticalagriculture:awakened_supremium_essence"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0FC296539C3EDC0B"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B7E2329B38D4E30"
+				item: "mysticalagriculture:awakened_supremium_block"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2FF4AD54BB7AC8EB"]
+			description: ["套娃初见端倪。。。"]
+			id: "31F3E19371A33566"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "326C85C930C8773F"
+				item: "mysticalagriculture:soul_dust"
+				type: "item"
+			}]
+			tasks: [{
+				id: "76819777B8B9C158"
+				item: "mysticalagriculture:soul_dust"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			id: "03CCEE6D335DD036"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "056FCB9111BA74B6"
+				item: "mysticalagriculture:soulium_dust"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5EFB3B6D088480F0"]
+			id: "402ACD15EBAE631B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "42FBE76348020BAA"
+				item: "mysticalagriculture:soulium_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0479E50DD0E284D0"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:soulium_dagger"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["31F3E19371A33566"]
+			id: "6BB5A7E6F7A697D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "2A667F1A2E45D138"
+					item: "mysticalagriculture:soul_jar"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B2416505CC779E4"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "710360AD5820F026"
+				item: "mysticalagriculture:soul_jar"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["402ACD15EBAE631B"]
+			id: "692D3577C42687E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0AFEEF0B5579EDBA"
+					item: "mysticalagriculture:soul_extractor"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "240DF7BBE7D05CEA"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6DE5AB72D4E621AB"
+				item: "mysticalagriculture:soul_extractor"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5EFB3B6D088480F0"]
+			id: "4DFBC68686A7180E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0ADB93F32B178D3B"
+					item: "mysticalagriculture:seed_reprocessor"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7448E4DEEFD39868"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "04430FD3F6AF3D8F"
+				item: "mysticalagriculture:seed_reprocessor"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["03CCEE6D335DD036"]
+			id: "472D0FC4D31367E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "005F6D6782CA8C52"
+				item: "mysticalagriculture:soulium_seed_base"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38D3D357A2D5A934"
+				item: "mysticalagriculture:soulium_seed_base"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5EFB3B6D088480F0"]
+			description: ["作用于前方3×3范围。"]
+			id: "00833395573CE5C6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "064439150C6200E3"
+					item: "mysticalagriculture:harvester"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7472F68915CDCFAC"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7A94DEFC997558B2"
+				item: "mysticalagriculture:harvester"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["03CCEE6D335DD036"]
+			id: "5EFB3B6D088480F0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "665272EA82C3943A"
+				item: "mysticalagriculture:soulium_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5EECC30E3160534A"
+				item: "mysticalagriculture:soulium_ingot"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2FF4AD54BB7AC8EB"]
+			id: "587036E6F63840B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "2947960A77AA5971"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "54BE6409BDE15956"
+					item: "mysticalagriculture:essence_vessel"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78D2B98598C79434"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "24616047B50BB437"
+					item: "mysticalagriculture:awakening_altar"
+					type: "item"
+				}
+				{
+					id: "3683EDD161E69875"
+					item: "mysticalagriculture:awakening_pedestal"
+					type: "item"
+				}
+				{
+					id: "369C7AB0070D1187"
+					item: "mysticalagriculture:essence_vessel"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			id: "2FF4AD54BB7AC8EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "16B0CA53ADBB48C1"
+				item: "mysticalagriculture:soulstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3C873C2A181214DB"
+				item: "mysticalagriculture:soulstone"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			id: "3044CF88003A88A4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0D784AA3A3FCC976"
+				item: {
+					Count: 1
+					id: "mysticalagriculture:watering_can"
+					tag: {
+						Water: 0b
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EFB3B6D088480F0"]
+			id: "0C1ED369F3C3265B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "26F98230B7C84681"
+					item: "mysticalagriculture:soulium_spawner"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A00BA9EAFF0A37D"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "20657BAB5D45B800"
+				item: "mysticalagriculture:soulium_spawner"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5EFB3B6D088480F0"]
+			id: "5FEFF0181A21409D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "0689F06D52CAEA1C"
+					item: "mysticalagriculture:experience_essence"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2ECD3B881B8D3222"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "019A2EEFB32390F1"
+				item: "mysticalagriculture:enchanter"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			description: ["可以继续升级。"]
+			id: "02F572D0F7A1638E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "008C977507B662B2"
+					item: "mysticalagriculture:imperium_furnace"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "331B2F2F6F13EE1B"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "46177F735FCF1A4D"
+				item: "mysticalagriculture:inferium_furnace"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FEFF0181A21409D"]
+			id: "235FA312C8A6B64D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67C41876997B6501"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "mysticalagriculture:mystical_enlightenment"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "212C91C710713F61"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "mysticalagriculture:mystical_enlightenment"
+							lvl: 5s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			id: "2D7DD7B7FE4019A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "0590E54512FFE30D"
+					item: "mysticalagriculture:upgrade_base"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "100A65AE0FFE6A2A"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2585EA3F92E99001"
+				item: "mysticalagriculture:upgrade_base"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2A8FA1934468D276"]
+			id: "606B1FEDED4BEE9B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "37A0C11C43C39C98"
+					item: "mysticalagriculture:unattuned_augment"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5FC56A75EAA7D40C"
+					table_id: 2298685346899495538L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "07EA080266CC71C2"
+				item: "mysticalagriculture:unattuned_augment"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			id: "1B62B96E6BEAB6FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "6B4A3E67867F2C84"
+				item: "mysticalagriculture:fire_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B63FB5D33EE836B"
+				item: "mysticalagriculture:fire_essence"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.0d
+		}
+		{
+			id: "1A9346AA0286E588"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 33
+				id: "7AC4C6670B0BBE83"
+				item: "mysticalagriculture:water_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "3F1753D53D25DDFC"
+				item: "mysticalagriculture:water_essence"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			id: "0AEB23DCB6388BAC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "77DB1649B5E020A8"
+				item: "mysticalagriculture:air_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "019832C3327CBD69"
+				item: "mysticalagriculture:air_essence"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			id: "1DC05A36009F73DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "506039049B6E3113"
+				item: "mysticalagriculture:earth_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7AA83EDBA475CC2D"
+				item: "mysticalagriculture:earth_essence"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -4.0d
+		}
+	]
+	title: "神秘农业"
+}

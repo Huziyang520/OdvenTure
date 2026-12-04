@@ -1,0 +1,314 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bosses_of_mass_destruction"
+	group: "76B95BB4AD390DF2"
+	icon: "bosses_of_mass_destruction:levitation_block"
+	id: "2A51EE15B0880EB0"
+	images: [
+		{
+			height: 7.0d
+			image: "ftbquests:textures/pictures/053.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			height: 7.0d
+			image: "ftbquests:textures/pictures/052.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			height: 8.0d
+			image: "ftbquests:textures/pictures/051.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: -4.0d
+			y: -9.0d
+		}
+		{
+			height: 7.0d
+			image: "ftbquests:textures/pictures/050.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: 4.5d
+			y: -9.0d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5C5B402EB38D351C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "233264055E8E1386"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "6313135FE482735A"
+				title: "祸乱鬼魅"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5C5B402EB38D351C"]
+			description: [
+				"在&eGauntlet Arena&r出现。"
+				" "
+				"很难缠的BOSS，建议按F3+B开启判定箱，攻击眼部。"
+				""
+				"击败后不要忘了带走远古残骸。"
+			]
+			id: "4FD4BABE28FBBCF9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F1C6A9CCA7F7506"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "bosses_of_mass_destruction:gauntlet"
+				id: "233E732E03844679"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["5C5B402EB38D351C"]
+			description: ["需要在&eObsidilith arena&r，用末影之眼召唤。"]
+			icon: "bosses_of_mass_destruction:obsidian_heart"
+			id: "2A3DBED053D2196D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "670143E736C79633"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					count: 16
+					id: "21C59C016BAF4B81"
+					item: "minecraft:crying_obsidian"
+					type: "item"
+				}
+				{
+					id: "63F14B1E118F9289"
+					item: "bosses_of_mass_destruction:obsidian_heart"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "goety:obsidian_monolith"
+				id: "3B6CBCF855EF42DD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5C5B402EB38D351C"]
+			id: "5B14AF5353050FF9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3A2A0616DA04DD68"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "69B38045380BBD43"
+					item: "bosses_of_mass_destruction:void_thorn"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "0D68795EF4797205"
+					item: "bosses_of_mass_destruction:crystal_fruit"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "bosses_of_mass_destruction:void_blossom"
+				id: "2FD9DEA60B706E5B"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			description: ["用于重置祸乱鬼魅的BOSS结构。"]
+			id: "4DE525F633A66856"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2B471A1C86ABDD43"
+				item: "bosses_of_mass_destruction:brimstone_nectar"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"55B114AE2CA58B3F"
+				"4FD4BABE28FBBCF9"
+			]
+			id: "28D6E3187AB326ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "3BD68279895CD886"
+					item: "minecraft:feather"
+					type: "item"
+				}
+				{
+					id: "0BDA6B0EE7F8EA0A"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "minecraft:long_slow_falling"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "2F0FB4ED54CF378F"
+				item: "bosses_of_mass_destruction:levitation_block"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5C5B402EB38D351C"]
+			id: "55B114AE2CA58B3F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "bosses_of_mass_destruction:lich"
+				id: "0B97098C798AD5A1"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"2A3DBED053D2196D"
+				"55B114AE2CA58B3F"
+			]
+			id: "0C16BB7E7FF0604C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "54A413987824F6CA"
+				item: "bosses_of_mass_destruction:mob_ward"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2A3DBED053D2196D"
+				"4FD4BABE28FBBCF9"
+			]
+			id: "7D0C5479C35C5C2D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3C58CCDBC7DF9705"
+				item: "bosses_of_mass_destruction:monolith_block"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2A3DBED053D2196D"
+				"5B14AF5353050FF9"
+			]
+			description: ["右键长按，若有可以穿过的墙体会显示橙色粒子，松手即可穿墙。"]
+			id: "51A12F6C79136249"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2FABBDFFE77D9A7D"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "246057C5439C8F85"
+				item: {
+					Count: 1
+					id: "bosses_of_mass_destruction:earthdive_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"55B114AE2CA58B3F"
+				"5B14AF5353050FF9"
+			]
+			description: ["可重复使用的末影珍珠。"]
+			id: "40A99CE3446689EE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "01E28E247215449F"
+				item: "bosses_of_mass_destruction:charged_ender_pearl"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			id: "7433F78FB88C0689"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2EEE07EAF8509FFE"
+				item: "bosses_of_mass_destruction:void_lily"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "6CEA6B49825B3F4B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E1D595F7745B5BF"
+				item: "bosses_of_mass_destruction:soul_star"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.0d
+		}
+	]
+	title: "Bosses of Mass Destruction"
+}

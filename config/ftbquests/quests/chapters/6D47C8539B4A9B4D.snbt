@@ -1,0 +1,615 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "6D47C8539B4A9B4D"
+	group: "66EAA9D54FB968A2"
+	icon: "rftoolsstorage:modular_storage"
+	id: "6D47C8539B4A9B4D"
+	images: [
+		{
+			height: 6.0d
+			image: "quest_enhance:textures/ftb/clipboard_1787846224665.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.7d
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			height: 4.269005847953216d
+			image: "quest_enhance:textures/ftb/clipboard_1787846275306.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 8.0d
+			x: -8.5d
+			y: -4.5d
+		}
+		{
+			height: 7.681818181818183d
+			image: "quest_enhance:textures/ftb/clipboard_1787846409634.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 8.0d
+			x: 9.0d
+			y: 8.5d
+		}
+		{
+			height: 7.999999999999999d
+			image: "quest_enhance:textures/ftb/clipboard_1787846438577.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.827338129496402d
+			x: 2.0d
+			y: 8.5d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["22F9C89129EC9DA7"]
+			description: [
+				"需要能量，可手动设定检测范围。"
+				""
+				"可手动选择路由的容器，界面中左键容器中物品取出。"
+				""
+				"点击将左下角的星形，可以将背包中物品存入选择的容器中。"
+			]
+			id: "260CCD525943DA50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1AE844D4930573CA"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "798A2E8B42306778"
+				item: "rftoolsstorage:storage_scanner"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.0d
+		}
+		{
+			id: "22F9C89129EC9DA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "69180FC2A1377690"
+					item: "rftoolsbase:machine_frame"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "77814F773602D660"
+					table_id: 6667992606421964038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6AADB3308D0EE571"
+				item: "rftoolsbase:machine_frame"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["22F9C89129EC9DA7"]
+			description: ["装入存储模块。"]
+			id: "7EDB73E083656EAC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0DDA5874AAD0784B"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3635E3C4410548B5"
+				item: "rftoolsstorage:modular_storage"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			id: "0E056DAB0157B287"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06CC3D59B00721DD"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "306A39EEEEF25750"
+				item: "rftoolsstorage:storage_module0"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0E056DAB0157B287"]
+			id: "392CAA69FE1FAE7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06714432FD48B3CB"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "541A8FD704EE9DDB"
+				item: "rftoolsstorage:storage_module1"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["392CAA69FE1FAE7F"]
+			id: "28AF67E4A0477D15"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "29063E988858E237"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "67E6B14BFF45FD6D"
+				item: "rftoolsstorage:storage_module2"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"28AF67E4A0477D15"
+				"3DF3C3B7127A3905"
+			]
+			id: "1332EB57B2265882"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B1D08C892FE3DD4"
+				table_id: 6667992606421964038L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24B913BBE1A8B4A5"
+				item: "rftoolsstorage:storage_module3"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["36DBEE7CC9215EA2"]
+			hide_dependency_lines: true
+			id: "1B0FBE9FAB75660D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67991018136E1779"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3330BF4D66DC6412"
+				item: "integrateddynamics:cable"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["36DBEE7CC9215EA2"]
+			hide_dependency_lines: true
+			id: "16D7B086A8E104A0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E744FD11E5994C7"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "04B8CCBA7A90B7D6"
+				item: "integratedtunnels:part_interface_item"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"73B00E54B3378B49"
+				"0E14D2AB13E7D9F5"
+				"231A9F5B28248D3B"
+			]
+			id: "2C3B4D483E84E9B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6B598F8C0EC0D8E8"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "74526B201DC781CE"
+				item: "integratedterminals:part_terminal_storage"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 10.5d
+		}
+		{
+			description: ["收到红石信号后可从压到底的状态归位。并弹起上方的实体。当上方恰好是三个盔甲架时，落下好刚好可以完成一次挤压。"]
+			id: "44433E68D3591975"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3329CDE4351C16D8"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+				{
+					id: "34CC6808CEAE95F7"
+					item: "minecraft:repeater"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1BD53627B721BACB"
+				item: "integrateddynamics:squeezer"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"44433E68D3591975"
+				"0C8EABE24552B1C7"
+			]
+			id: "4F6490A349CD5021"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0FF2EE360454FA41"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1F8CC20F68C71BF0"
+				item: "integrateddynamics:mechanical_squeezer"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 6.0d
+		}
+		{
+			description: [
+				"在世界中闲逛时，你可能会遇到一些门瑞欧树。"
+				""
+				"也可能遇到一些门瑞欧森林。"
+				""
+				"门瑞欧树苗的生长需要十字形的空地。"
+			]
+			id: "6EA07B1818B4698F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5C97C48D92CD6093"
+					item: "integrateddynamics:menril_sapling"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "476BAB9728B76785"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "00ACDC4BCA36DE8D"
+				item: "integrateddynamics:menril_log"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"6EA07B1818B4698F"
+				"44433E68D3591975"
+				"08BADB13BDE508FF"
+				"36DBEE7CC9215EA2"
+			]
+			id: "07BEF8089A7ACF42"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5BE123FAA2D9AA0B"
+					item: "integrateddynamics:crystalized_menril_block"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CABE38C08FCD56F"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "312D7B18BBCD4F48"
+				item: "integrateddynamics:crystalized_menril_block"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["1175B1327681F1E8"]
+			id: "3DF3C3B7127A3905"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "16CD40E2774C485B"
+				item: "rftoolsbase:infused_diamond"
+				type: "item"
+			}]
+			tasks: [{
+				id: "530C7AC537A07081"
+				item: "rftoolsbase:infused_diamond"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			id: "1175B1327681F1E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "38068C4C883A2286"
+				item: "rftoolsbase:dimensionalshard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38AE137D2CAFF48C"
+				item: "rftoolsbase:dimensionalshard"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 0.0d
+		}
+		{
+			id: "08BADB13BDE508FF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25EAE8950C5D67F5"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "59E9A5E045D169F3"
+				item: "integrateddynamics:drying_basin"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"08BADB13BDE508FF"
+				"0C8EABE24552B1C7"
+			]
+			id: "41D17AFE3C64E0DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "65CAC88AE34CAE2B"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "179C0B94F88BB40D"
+				item: "integrateddynamics:mechanical_drying_basin"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 11.0d
+		}
+		{
+			description: ["可通过合成合并的电池。输出需要红石信号。"]
+			id: "0C8EABE24552B1C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "58154A08D79D8A3B"
+					item: {
+						Count: 1
+						id: "integrateddynamics:energy_battery"
+						tag: {
+							energy: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7B9ED8D5DBF8C1E9"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3A314C47557EC59E"
+				item: {
+					Count: 1
+					id: "integrateddynamics:energy_battery"
+					tag: {
+						energy: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -5.0d
+			y: 8.5d
+		}
+		{
+			description: ["富脂门瑞欧原木可掉落。"]
+			id: "36DBEE7CC9215EA2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 6
+					id: "552C2B2BC555A616"
+					item: "integrateddynamics:crystalized_menril_chunk"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78AD8F6F6239DBF1"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "71917FE7B6D5160C"
+				item: "integrateddynamics:crystalized_menril_chunk"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["08BADB13BDE508FF"]
+			id: "73B00E54B3378B49"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7A0152E2BD3D2664"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "40B0890C5AEE0902"
+				item: "integratedterminals:menril_glass"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["36DBEE7CC9215EA2"]
+			hide_dependency_lines: true
+			id: "4FCBB93C06823A22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 48
+					id: "2DE37C557A38D1FA"
+					item: "integrateddynamics:variable"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "63641FDD640730A1"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0C5D8EB3AFEC03E6"
+				item: "integrateddynamics:variable"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["4FCBB93C06823A22"]
+			id: "231A9F5B28248D3B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 24
+					id: "0B226EBEB269B67A"
+					item: "integrateddynamics:variable_transformer_input"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7F55A489CF3F4906"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3DDCB621F626694D"
+				item: "integrateddynamics:variable_transformer_input"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["4FCBB93C06823A22"]
+			id: "0E14D2AB13E7D9F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 24
+					id: "43654423033E4B81"
+					item: "integrateddynamics:variable_transformer_output"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "642ACF1FFDC41609"
+					table_id: 646067153857006814L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "65543F1A8135F81D"
+				item: "integrateddynamics:variable_transformer_output"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["36DBEE7CC9215EA2"]
+			id: "6B41E5BBA89B3FE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EA76697DE37C7DD"
+				table_id: 646067153857006814L
+				type: "random"
+			}]
+			tasks: [{
+				id: "44790087358B585F"
+				item: "integrateddynamics:on_the_dynamics_of_integration"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 8.5d
+		}
+	]
+	title: "前期存储"
+}

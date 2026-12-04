@@ -1,0 +1,134 @@
+{
+  "alexsmobs:seagull": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "vanilla_spawn": {
+      "chance": 0.2,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  },
+  "iceandfire:sea_serpent": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "vanilla_spawn": {
+      "chance": 0.1,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  },
+  "alexscaves:tremorsaurus": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true
+  },
+  "alexsmobs:crimson_mosquito": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "vanilla_spawn": {
+      "chance": 0.1,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  },
+  "aether:aechor_plant": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true
+  },
+  "alexsmobs:centipede_head": {
+    "NATURAL": true,
+    "CHUNK_GENERATION": true,
+    "SPAWNER": true,
+    "STRUCTURE": true,
+    "BREEDING": true,
+    "MOB_SUMMONED": true,
+    "JOCKEY": true,
+    "EVENT": true,
+    "CONVERSION": true,
+    "REINFORCEMENT": true,
+    "TRIGGERED": true,
+    "BUCKET": true,
+    "SPAWN_EGG": true,
+    "COMMAND": true,
+    "DISPENSER": true,
+    "PATROL": true,
+    "vanilla_spawn": {
+      "chance": 0.2,
+      "spawn_types": [
+        "natural"
+      ]
+    }
+  }
+}

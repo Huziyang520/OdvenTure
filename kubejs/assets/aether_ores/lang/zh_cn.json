@@ -1,0 +1,10 @@
+{
+    "block.aether_ores.holystone_oppper_ore":"圣石铜矿石",   
+    "block.aether_ores.holystone_coal_ore": "圣石煤矿石",
+    "block.aether_ores.holystone_diamond_ore": "圣石钻石矿石",
+    "block.aether_ores.holystone_emerald_ore": "圣石绿宝石矿石",
+    "block.aether_ores.holystone_gold_ore": "圣石金矿石",
+    "block.aether_ores.holystone_iron_ore": "圣石铁矿石",
+    "block.aether_ores.holystone_lapis_ore": "圣石青金石矿石",
+    "block.aether_ores.holystone_redstone_ore": "圣石红石矿石"
+}

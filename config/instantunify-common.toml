@@ -1,0 +1,23 @@
+#Tag names that shouldn't be unified (supports regex)
+blacklist = ["minecraft:.+", "forge:glass.+"]
+#Tag names that should be unified (supports regex)
+whitelist = ["forge:ores\\/.+", "forge:ingots\\/.+", "forge:nuggets\\/.+", "forge:raw_materials\\/.+", "forge:storage_blocks\\/.+", "forge:gems\\/.+", "forge:dusts\\/.+", "forge:plates\\/.+", "forge:rods\\/.+", "forge:gears\\/.+", "forge:wires\\/.+"]
+#Allowed Values: USE_WHITELIST, USE_BLACKLIST, USE_BOTH_LISTS, USE_NO_LIST
+listMode = "USE_BOTH_LISTS"
+#Preferred Mods
+preferredMods = ["minecraft", "ftbmaterials", "alltheores", "allthemodium", "kubejs", "tconstruct", "thermal", "mekanism", "create", "immersiveengineering", "occultism", "ae2", "chemlib", "biggerreactors", "silentgear", "botania", "thermal_extra", "industrialforegoing", "pneumaticcraft", "embers"]
+#Blacklisted Mods
+blacklistMods = ["chisel", "astralsorcery", "thermal_foundation", "ae2""farmersdelight"]
+#Tag names that should be unified even if they are different
+alternatives = [["aluminum", "aluminium", "bauxite"]]
+
+["Unify event"]
+	#Unify when items drop
+	drop = true
+	#Unify drops when entities die
+	death = true
+	#Unify every second items in player's inventory
+	second = false
+	#Unify items in player's inventory when they change
+	change = true
+

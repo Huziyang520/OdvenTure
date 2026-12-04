@@ -1,0 +1,3877 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chenjingongcheng"
+	group: "13C1AACD3766AB8A"
+	icon: "immersiveengineering:workbench"
+	id: "516D84861154E782"
+	images: [
+		{
+			height: 5.0d
+			image: "ftbquests:textures/pictures/007.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			height: 10.0d
+			image: "ftbquests:textures/pictures/013.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 10.0d
+			x: 7.75d
+			y: 6.75d
+		}
+		{
+			height: 2.6d
+			image: "ftbquests:textures/pictures/008.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.6d
+			x: 9.5d
+			y: -8.5d
+		}
+		{
+			height: 2.5d
+			image: "ftbquests:textures/pictures/009.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.5d
+			x: 7.5d
+			y: -8.5d
+		}
+	]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			description: [
+				"用合金窑制造合金。工程师锤右键任意面右上角的窑砖即可成型。"
+				""
+				"窑砖可以用红砖块右键砂岩获得。"
+			]
+			icon: "immersiveengineering:alloy_smelter"
+			id: "4241BA944F22BD42"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "59DA80B9A9438277"
+					item: "immersiveengineering:alloybrick"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "56511442DAAD7502"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03B4860310166ECD"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7784AE109BE4FBD1"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 8L
+					id: "1B03883E55552741"
+					item: { Count: 8, id: "immersiveengineering:alloybrick" }
+					type: "item"
+				}
+				{
+					id: "6DB87ABEA067BBA6"
+					type: "checkmark"
+				}
+			]
+			title: "合金窑"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "5A6E3E88B3275D8E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E69B3BC1252F211"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "00779FE76A82A850"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 23
+						}
+					}
+					id: "immersiveengineering:toolbox"
+				}
+				type: "item"
+			}]
+			x: -12.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["拉电线？"]
+			id: "29DDE444AAA40AC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5C4CB6E027E3C0C7"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6055E2927DFF1A4C"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 2
+						}
+					}
+					id: "immersiveengineering:skyhook"
+				}
+				type: "item"
+			}]
+			x: -12.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "7D2CE709C940D8BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "61AFC6A878785AB1"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "131E05640FA33072"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 5
+						}
+					}
+					id: "immersiveengineering:drill"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "064170CBB806EE4C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1CBC67B61A0C60FB"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5ED4AA24CF3AAB62"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 5
+						}
+					}
+					id: "immersiveengineering:buzzsaw"
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "258FF1B546F4BFF1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E39FCDE66FE4D33"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "138F083FD9902D44"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 21
+						}
+					}
+					id: "immersiveengineering:revolver"
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["也可以用灌装机装填燃燃料。"]
+			id: "6AFEA615F19308C8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5EBC827BA7201216"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0DE90C8B545A1CCB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 4
+						}
+					}
+					id: "immersiveengineering:chemthrower"
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "4A96E89374DA56F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7CBD37DA0858BA11"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "56ACD9DC9D767B78"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 3
+						}
+					}
+					id: "immersiveengineering:railgun"
+				}
+				type: "item"
+			}]
+			x: -10.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "0880F503152BBC4E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "25D75FE91C5D726B"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4F14D1C9535E2AA9"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 4
+						}
+					}
+					id: "immersivepetroleum:speedboat"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			id: "0351701E8D698301"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C03C249F3AF2853"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "742884B5D0DC29C0"
+				item: "immersivepetroleum:gas_generator"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["可以和胸甲在合成槽中合体，也可以取下。"]
+			id: "0ED953E9B8C33D40"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67496DA186C0D2E6"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6DCB3390C78C17AB"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 4
+						}
+					}
+					id: "immersiveengineering:powerpack"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["便捷地配置各种装备地配件。"]
+			id: "2566967CF21ED7EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C91DF8CD70BB023"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "01DBEDCE445502B9"
+				item: {
+					Count: 1
+					id: "immersiveengineering:maintenance_kit"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: [
+				"工程师的新奇小玩意。"
+				""
+				"查看工程师手册中的“工具”章节，有详尽的介绍。"
+			]
+			id: "39E88ABFFD93A054"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
+			tasks: [{
+				id: "784324C7601EFCFE"
+				title: "工程师装备"
+				type: "checkmark"
+			}]
+			title: "工程师装备"
+			x: -8.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["可查看可储能IE元件的能量存储。shift右键两个电线连接点可查看能量损耗。"]
+			id: "61A4457E58B9EB89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "775ACA0C66130BEA"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A59855FEB700190"
+				item: "immersiveengineering:voltmeter"
+				type: "item"
+			}]
+			x: -12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "45E645C78E0CB662"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A1E56497E9949DB"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52498D052722CBD1"
+				item: {
+					Count: 1
+					id: "immersiveengineering:glider"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "4CAC627B9636CE96"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "67D8940281CA1849"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19DC0D99C87FA885"
+				item: "immersiveengineering:jerrycan"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			id: "101DAFD2B520DA0B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0037E725881EE3D5"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6497A20E2A7A2A90"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 2
+						}
+					}
+					id: "immersiveengineering:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: ["穿上一套法拉第套装，你可以在电线之间穿梭。"]
+			id: "2B66E1B547188D44"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6DF3770925752DE0"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "58DFAE13F171A13F"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_faraday_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2B56E2816E84012A"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_faraday_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "23BCC330154E8375"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_faraday_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68D4C9A1ACF975AE"
+					item: {
+						Count: 1
+						id: "immersiveengineering:armor_faraday_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "法拉第套装"
+			x: -8.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: [
+				"大幅减少周围的噪音。"
+				""
+				"在工程师装配台中可以调节噪音过滤范围。"
+			]
+			id: "1DCC8F5B56DD4CAA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6A9546694F572E17"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "54CDE5DE52B19547"
+				item: "immersiveengineering:earmuffs"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["56BE8F6635DC3FD9"]
+			description: ["用模具＋机器制作材料可以提高产率，节省材料，但速度偏慢。可以做成被动产线并用发信器控制数量。"]
+			id: "16D21560631B66A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "52829064D786C784"
+					item: {
+						Count: 1
+						id: "immersiveengineering:wirecutter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F742799D936ECBF"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "219C98D307E14920"
+				item: "immersiveengineering:workbench"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: [
+				"老牌高质量科技模组。"
+				""
+				"本章节包含沉浸工程部分除起步篇的其他主要内容。"
+				""
+				"沉浸工程整体较为简单，十分适合新手。建议选择其作为科技的第一条路线。（&m其实作者非常喜欢这个模组&r）。部分道具对流程来说意义不大，可自行探索，不过多介绍。"
+				""
+				"沉浸工程的物流系统&e效率偏低&r。请前往基础存储与物流章节查看其他传输物品、流体、能量等的方式。"
+				""
+				"许多机器可以通过红石信号控制开关，&e将拉杆放在红点处控制（一般对应红石工程块的位置）&r。非对称机器可以镜像放置。"
+				""
+				"沉浸工程存在一些bug，在某些界面使用shift快速转移物品可能导致游戏崩溃（不至于坏档），如果遇到，请前往MC百科提供的链接进行反馈。"
+			]
+			id: "5C6FA1BB357FB0C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7EC6E1550956CBFE"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "1261CA4D6A574146"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "0C7EA95F463E6A3E"
+					item: "immersiveengineering:conveyor_extract"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "530D42D02283CA39"
+				item: "immersiveengineering:manual"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["56BE8F6635DC3FD9"]
+			description: [
+				"需要通电，用于制作逻辑电路板。配方如下图所示，有多种类型可以选择。（配方在JEI中不显示）"
+				""
+				"SET（置位）：将输出强制设为1的操作"
+				"NOT（非门）：单输入取反（0变1，1变0）"
+				"OR（或门）：有1出1，全0出0"
+				"AND（与门）：全1出1，有0出0"
+				"XOR（异或门）：不同出1，相同出0"
+				"NOR（或非门）：OR后取反（有1出0，全0出1）"
+				"NAND（与非门）：AND后取反（全1出0，有0出1）"
+				"XNOR（同或门 / 异或非门）：XOR后取反（相同出1，不同出0）"
+				"IMPLY（蕴含门）：A真B假时出0，其余出1"
+				"NIMPLY（非蕴含门 / 禁止门）：A真B假时出1，其余出0"
+			]
+			hide_dependency_lines: true
+			id: "51E696A3673FA07F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "7FFAEC93D2DD41E9"
+					item: "createaddition:copper_wire"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "26A2A6E161A53F78"
+					item: "immersiveengineering:circuit_board"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F998DC4BB760928"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7045D756E0312EBC"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 1.6d
+			subtitle: "沉浸工程的红石部分让红石逻辑门变得简单。如果你有需求，可以研究一下这一部分。"
+			tasks: [{
+				id: "59432F624E4290B4"
+				item: "immersiveengineering:circuit_table"
+				type: "item"
+			}]
+			x: 7.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			description: [""]
+			icon: "immersiveengineering:auto_workbench"
+			id: "6C757A84CF515C21"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51AA6F0B11614F59"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "65D3F57251C97DDB"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C22C8E27E92510F"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 5L
+					id: "77CE2A26A22FEDAA"
+					item: { Count: 5, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "26423C872231BFCF"
+					item: { Count: 4, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0235BADFE2377251"
+					item: { Count: 2, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "088095AB581E23FF"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "52FF8CB4797B303B"
+					item: { Count: 4, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5AA2E564C7E0B9E1"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:treated_wood_slab"
+						}
+					}
+					title: "Any #forge:treated_wood_slab"
+					type: "item"
+				}
+				{
+					id: "1226EA876E740E5E"
+					type: "checkmark"
+				}
+			]
+			title: "自动化工程师装配台"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			description: [
+				"提示：&e沉浸工程的传送带可以作为容器接收材料输入&r。传送带的起点可以作为自动化是原料的输入点。原料可能既有物品，又有流体，可以用样板供应器发到ME接口再分别传输。"
+				"{image:ftbquests:textures/pictures/042.png width:170 height:170 align:center}"
+			]
+			icon: "immersiveengineering:bottling_machine"
+			id: "45EA73C3D70F90CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "41669649265B1A1B"
+					item: "immersiveengineering:ersatz_leather"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E116A52349633DA"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DF83E504B15531A"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "701228C517117F42"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "7DB0D7BF151A8175"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "378598AE1B6D7C60"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "05E31FF39EBA4E47"
+					item: { Count: 3, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1AC8027D2582E2D3"
+					item: { Count: 3, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "08BD75FF56C8C981"
+					item: { Count: 2, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "43CDEB605413AA44"
+					item: "immersiveengineering:fluid_pump"
+					type: "item"
+				}
+				{
+					id: "3804FAD6EA811FE2"
+					item: "minecraft:glass"
+					type: "item"
+				}
+				{
+					id: "70846386FF716785"
+					type: "checkmark"
+				}
+			]
+			title: "灌装机"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"51E696A3673FA07F"
+				"07BF39D453443D36"
+			]
+			description: [
+				"在侧面放置红石接口连接器。使用示例如图。"
+				"{image:ftbquests:textures/pictures/038.png width:100 height:100 align:center}"
+				"{image:ftbquests:textures/pictures/039.png width:100 height:100 align:center}"
+				"{image:ftbquests:textures/pictures/040.png width:100 height:100 align:center}"
+			]
+			hide_dependency_lines: true
+			id: "4DDF160B16B99EAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3F9DE808B02983A1"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0123C86338280300"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 1.6d
+			tasks: [{
+				id: "2EDD947AE95712EA"
+				item: "immersiveengineering:logic_unit"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["51E696A3673FA07F"]
+			hide_dependency_lines: true
+			id: "3FB82926E271B39D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4EF0EBA8B1B4C51F"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3B2D5CA4CE76A802"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 1.6d
+			tasks: [{
+				id: "1A582688885B34C7"
+				item: "immersiveengineering:logic_circuit"
+				type: "item"
+			}]
+			x: 8.75d
+			y: 4.25d
+		}
+		{
+			dependencies: ["3D14A42EA7EC8C1E"]
+			description: ["信号中转站。"]
+			hide_dependency_lines: true
+			id: "25028DDF8BAE7A0F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5DC4131A0FD84E6F"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7E9C289DA02E294C"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "45A26FA6387A8B67"
+				item: "immersiveengineering:connector_bundled"
+				type: "item"
+			}]
+			x: 6.75d
+			y: 7.25d
+		}
+		{
+			description: ["工程师螺丝刀调整频道/输入与输出模式。"]
+			hide_dependency_lines: true
+			id: "3D14A42EA7EC8C1E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "04B75793B1FEA96F"
+					item: "immersiveengineering:wirecoil_redstone"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "521E365425AA7376"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F37725910370340"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "40AEBD572FEA4329"
+				item: "immersiveengineering:connector_redstone"
+				type: "item"
+			}]
+			x: 6.75d
+			y: 5.75d
+		}
+		{
+			description: ["信号不再衰减。"]
+			id: "4DD7CE5AAD5CCA8C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "2B4906F5D98007E4"
+					item: "immersiveengineering:wirecoil_redstone"
+					random_bonus: 32
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6046891438CE12E0"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0860F58D94F4A03A"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 1.6d
+			tasks: [{
+				id: "4AAA3E150BB5DBA4"
+				item: "immersiveengineering:wirecoil_redstone"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 4.25d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "7A3D26A184EBA5F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "166179EC9762EB2A"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A16CC8CA6E436AC"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "239596A381BD589F"
+				item: "immersiveengineering:wirecoil_copper"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "3BDE9174C48757AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7378420CBB5FE601"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "438D7B051EA25566"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0A54243C2113738A"
+				item: "immersiveengineering:wirecoil_electrum"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "73D818C4E8E6748A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74AAED71C1EC8108"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54666943ECFF4B1A"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "740D4D87AAD4B4D6"
+				item: "immersiveengineering:wirecoil_steel"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "47B74CF076499879"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1031430B22CF5692"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36608FD4B321D0BA"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "74E0ADDFBB6DA3C0"
+				item: "immersiveengineering:connector_lv"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "606DDDBA3F8FF7DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0C5502220843BCBF"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2A83EE38FFF8C883"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "29FCC297C0C084AA"
+				item: "immersiveengineering:connector_mv"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "79C060B9EEDC6985"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "14E0BFD0A8BEFE15"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5BE06115DCF95558"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7E45C9FD685AABE3"
+				item: "immersiveengineering:connector_hv"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "7F5F6F7BB0A864EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6BFE8F34B0FB6B5A"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "505786FDC742C7BF"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "08DF102EDDDA32DE"
+				item: "immersiveengineering:connector_lv_relay"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "6CB865DC581483F2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3EDE4A769CD0FC05"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D2A6E2871DEF6A3"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E2C0F59759A474E"
+				item: "immersiveengineering:connector_mv_relay"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "62E331971218DCD3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2092BCDF05F9D12C"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1EA48CFD9E6CC5E0"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "128293A37976D113"
+				item: "immersiveengineering:connector_hv_relay"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "291AF8E26E2D8781"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "602119693BC7A212"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5B721BFB18989A32"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CABA59A3F4A5495"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "432EEDFD67C4AD0A"
+				item: "immersiveengineering:transformer"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "05A90FADB03B6918"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4C756D8D6E55CADC"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "44C8EB0518109A22"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4237EBF98DC7061F"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "06A0BD81F63008F2"
+				item: "immersiveengineering:transformer_hv"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: [
+				"沉浸工程带来了一种别致的能量传输系统，它需要你考虑电压、电流、甚至是电阻（对应电流损耗设定），防止电线烧坏，并考虑电线的布局。"
+				""
+				"接线器用于抽出/输入FE能量，继电器则相当于中转站（电线有长度限制），不直接连接在电源/用电器上。"
+				"为了美观，你可以将继电器放在杆子上或者挂在气球上。"
+				""
+				"电路中电流越大，造成的伤害越高。你可以使用绝缘线缆或者穿法拉第防护服（电磁屏蔽！&4请勿在现实中模仿！这可不一定起作用！&r）。"
+				""
+				"由于&e其他科技模组有更多效率更高且更安全的输电方式，这部分内容不作过多介绍&r（沉浸工程的设备完全可以正常接收其他模组电线的输入！），也不与推荐大范围使用，详情可查阅工程师手册。"
+			]
+			id: "278D649B926F44B0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "500D826A38646EE2"
+				title: "拉电线？"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			description: ["可以凭空放置。潜行右键调整放置高度。"]
+			id: "6C73EBF4D3760853"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "4FD415B98A5458B6"
+					item: {
+						Count: 1
+						id: "immersiveengineering:balloon"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "05B73002925AA3D1"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27FE584644407C7B"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "559DF7B865601F03"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "292A02FF70E71CC5"
+				item: {
+					Count: 1
+					id: "immersiveengineering:balloon"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			description: [
+				"更加美观。也可以安防灯笼。"
+				""
+				"工程师锤右键顶部设置枝干形状。"
+				"{image:ftbquests:textures/pictures/041.png width:150 height:150 align:center}"
+			]
+			id: "5159F39B7A6908B2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "6894765DC58584DB"
+					item: "immersiveengineering:treated_post"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40AF74AFAFC8DE49"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36EE7FE5E229FAF9"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "611AFD7DE17EFB31"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "3F025DB6947ACA9E"
+					item: "immersiveengineering:treated_post"
+					type: "item"
+				}
+				{
+					id: "6A17B09BD2E72B27"
+					item: "immersiveengineering:steel_post"
+					type: "item"
+				}
+			]
+			title: "长杆"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "6D15661FFCEBFF4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7623C33BC373CCD4"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3B600EBECA6EE1EB"
+				item: "immersiveengineering:breaker_switch"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			description: ["可连接高压线缆。"]
+			id: "28A5ABC0814FFEF3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "479F814B88D7206E"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29391CB16094A8F1"
+				item: "immersiveengineering:redstone_breaker"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["对小范围内生物造成伤害，被眩晕的目标无法传送。"]
+			id: "7491A3C331900C79"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "79592BC7BDA2D0C4"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "29DEAAB25FB1B7C1"
+				item: "immersiveengineering:tesla_coil"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: [
+				"通低压电后伤害更高！"
+				""
+				"&4必须用剪线钳拆除！&r"
+			]
+			id: "46D5BD06A4562361"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66E8BE6A6C5839CF"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52336DB4E24FFEE4"
+				item: "immersiveengineering:razor_wire"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: [
+				"在特斯拉线圈（IE）附近会频闪。"
+				""
+				"可以在工程师装配台内调整颜色。"
+			]
+			id: "03193EFD361458AB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6731113C757F3ACA"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "547A7C3D9114A3E1"
+				item: "immersiveengineering:fluorescent_tube"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["可以用工程师锤调整方向，更大范围的照明！"]
+			id: "5FD17B2E9EE2CED2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "41E04A9B0AB19DE5"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1CD03723C396C5C9"
+				item: "immersiveengineering:floodlight"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["可以防止刷怪！"]
+			id: "2D53D3C8BC22ED5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "11369D7EC70025AA"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "196CFE64417A877A"
+				item: "immersiveengineering:electric_lantern"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["给予红石信号即可自动攻击。可以自动化输入弹药等。"]
+			id: "7A873983F6295A9E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6FF82ECC4F5CCF91"
+				item: "immersiveengineering:turret_gun"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: [
+				"追踪式喷火塔！？"
+				""
+				"需要通入杂酚油等易燃气体，红石信号激活。"
+			]
+			id: "72C4075562FAFA50"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1705729D4A712D1D"
+				item: "immersiveengineering:turret_chem"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["278D649B926F44B0"]
+			id: "4A48832F458F6800"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "6856A063615F27D1"
+					item: "immersiveengineering:treated_wallmount"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7A31D897CA417631"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "48E2BB69715FFEDB"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45F814B779E9A7C8"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "15129226E16EA74A"
+					item: "immersiveengineering:steel_wallmount"
+					type: "item"
+				}
+				{
+					id: "54589264F4ABB128"
+					item: "immersiveengineering:treated_wallmount"
+					type: "item"
+				}
+			]
+			title: "支架"
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: [""]
+			id: "62F9280A460977F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59AD3D93F6081D8D"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2536A3901EE7FC9E"
+				item: "immersiveengineering:current_transformer"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3D14A42EA7EC8C1E"]
+			hide_dependency_lines: true
+			id: "07BF39D453443D36"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "077BD458EC4E0B3A"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C84F8273F15CFAA"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "12F5ED79D7AD4A7A"
+				item: "immersiveengineering:connector_probe"
+				type: "item"
+			}]
+			x: 8.25d
+			y: 6.75d
+		}
+		{
+			dependencies: ["3D14A42EA7EC8C1E"]
+			hide_dependency_lines: true
+			id: "642A1A8B4C8EFA41"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5BE026548F116AC8"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "180B664FFBBF01E5"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "08A13DDE383007E4"
+				item: "immersiveengineering:connector_probe"
+				type: "item"
+			}]
+			x: 8.25d
+			y: 8.25d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			id: "770B68739C2B9A25"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5D00BAB80DF5E637"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "217EEC58D62541A9"
+				item: "immersiveengineering:charging_station"
+				type: "item"
+			}]
+			x: -10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			hide_dependency_lines: true
+			icon: "immersiveengineering:squeezer"
+			id: "15E4613FB37B332A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1CAB709359666ED9"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "immersiveengineering:plantoil"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0C76ADCCBB3D74A7"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7BD9D6E5E092FE0D"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1FBE0B1C6AABCEC0"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "191DF51F822D24E9"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7B66AB05A03D4A49"
+					item: { Count: 4, id: "immersiveengineering:wooden_barrel" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "75BD0D20EB9472BF"
+					item: { Count: 3, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "43FC1AA74ED30041"
+					item: { Count: 2, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "67243D5068B20CB3"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "6C04905586176EBE"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "4F33686376C56A2D"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					id: "7D3BE89B634EEE81"
+					item: "immersiveengineering:plantoil_bucket"
+					type: "item"
+				}
+				{
+					id: "708BD7E67B858650"
+					type: "checkmark"
+				}
+			]
+			title: "挤压机"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			hide_dependency_lines: true
+			icon: "immersiveengineering:fermenter"
+			id: "671DA97F950CFD53"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0C4F1F25438E6C16"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "immersiveengineering:ethanol"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D83D618B706C21D"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0BCD885EE8E68166"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C2D5E868D1FC5C6"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 6L
+					id: "58E67532F6A16A96"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2F5DBB5C9401740B"
+					item: { Count: 4, id: "minecraft:cauldron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1B77B389203E2E22"
+					item: { Count: 4, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2228DF1E23D3BECB"
+					item: { Count: 2, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "294CAF738C748A30"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					id: "7307C4E9752A72B9"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "54204FC8F92BF764"
+					item: "immersiveengineering:ethanol_bucket"
+					type: "item"
+				}
+				{
+					id: "6965A71815A9C2E1"
+					type: "checkmark"
+				}
+			]
+			title: "发酵机"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["04C2F9B99C8B64E9"]
+			description: ["&e柴油发电机在本整合包增强了50%！&r"]
+			icon: "immersiveengineering:diesel_generator"
+			id: "719CE28D78238AA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "79BABFFF6A796FE0"
+					item: "immersiveengineering:capacitor_hv"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6443F4B1DB96B494"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14A8841AAF6821F4"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3F3CCCE38CD02E09"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			subtitle: "轻松堆量"
+			tasks: [
+				{
+					count: 6L
+					id: "0BBB33CDF83AEFD8"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "004C2C68C0F207D2"
+					item: { Count: 5, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "7AFC0C583CCDC1EF"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 13L
+					id: "49A2EBAB1617624A"
+					item: { Count: 13, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "0D093FC904E9A7F2"
+					item: { Count: 9, id: "immersiveengineering:radiator" }
+					type: "item"
+				}
+				{
+					id: "50C9DE14EC2CE7C6"
+					item: "immersiveengineering:generator"
+					type: "item"
+				}
+				{
+					id: "19DE4819FE578D0D"
+					type: "checkmark"
+				}
+			]
+			title: "柴油发电机"
+			x: 2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["118B4D11C55DF876"]
+			description: [
+				"需要同时插入三根石墨电极才能工作（且只能手动替换），电量消耗高达4096FE/t。"
+				""
+				"最大的作用可能是&d回收材料&r，倍矿产率并不高。"
+				""
+				"设计电弧炉的合金配方自动化时，你可能需要用到物品分配器来进行简单的物品分流。"
+				""
+				"[ \"噪音很大（还原现实）！建议戴上\", { \"text\": \"隔音耳罩\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1DCC8F5B56DD4CAA\" } }, \"。\" ]"
+			]
+			icon: "immersiveengineering:arc_furnace"
+			id: "7953624776C0684E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "08416FC887B3124C"
+					item: "immersiveengineering:sorter"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5AE2A2D042B4E59B"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+				{
+					id: "34A0E9EDE97833BA"
+					item: "immersiveengineering:conveyor_extract"
+					type: "item"
+				}
+				{
+					id: "47672E64A4B0E634"
+					item: {
+						Count: 1
+						id: "immersiveengineering:graphite_electrode"
+						tag: {
+							graphDmg: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7AE2BD3CE7E49480"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "12CA76771FBC7B1C"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "352EA291852D61AE"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "76AF379AF914F87F"
+					item: { Count: 27, id: "immersiveengineering:blastbrick_reinforced" }
+					type: "item"
+				}
+				{
+					count: 14L
+					id: "01C17E2EABE67455"
+					item: { Count: 14, id: "immersiveengineering:slab_sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "3571B04C935B6D78"
+					item: { Count: 10, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "12FE92B2CE17664B"
+					item: { Count: 10, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "225F789D60F6AEA0"
+					item: { Count: 6, id: "immersiveengineering:storage_steel" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "42B4DC44158F61DC"
+					item: { Count: 5, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "556C72A8A16DC082"
+					item: { Count: 5, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "4F16E099A1CCD0D5"
+					item: "minecraft:cauldron"
+					type: "item"
+				}
+				{
+					id: "4C4D01FB27D2AA3A"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "1A69A95C0E240E7A"
+					type: "checkmark"
+				}
+			]
+			title: "电弧炉"
+			x: -2.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3F1A721253043423"]
+			description: [
+				"最好的方案是用自动化工程师装配台自动化。"
+				""
+				"可以附魔耐久。"
+			]
+			id: "118B4D11C55DF876"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "61C4DA6BB42C0FFC"
+				item: {
+					Count: 1
+					id: "immersiveengineering:graphite_electrode"
+					tag: {
+						graphDmg: 50000
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B6C42D0A738C045"
+				item: {
+					Count: 1
+					id: "immersiveengineering:graphite_electrode"
+					tag: {
+						graphDmg: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"15E4613FB37B332A"
+				"7E773E1C12D96D9D"
+			]
+			id: "3F1A721253043423"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "0DC13F8229372ED5"
+				item: "immersiveengineering:dust_hop_graphite"
+				random_bonus: 4
+				type: "item"
+			}]
+			tasks: [{
+				id: "7D5F667257DD2EBF"
+				item: "immersiveengineering:dust_hop_graphite"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			description: ["上方可接受样板供应器/合成仓的输入。"]
+			hide_dependency_lines: true
+			icon: "immersiveengineering:crusher"
+			id: "3A7492A533B70D52"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "392BF9E0C3717838"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "23DCDBD268EA9D33"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25FDA980E5DF01A1"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 10L
+					id: "3678BF45931D71C0"
+					item: { Count: 10, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					id: "6C903B741EAC1A3E"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "58E220D216185E3B"
+					item: "immersiveengineering:light_engineering"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5D0974448E9EBF77"
+					item: { Count: 8, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "20FD1DEDED46FBAB"
+					item: { Count: 9, id: "minecraft:hopper" }
+					type: "item"
+				}
+				{
+					id: "698CA80190B4A198"
+					type: "checkmark"
+				}
+			]
+			title: "粉碎机"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3A7492A533B70D52"
+				"688A711385A2DE85"
+			]
+			id: "7E773E1C12D96D9D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 12
+				id: "0ECF24201A5F3EC5"
+				item: "immersiveengineering:dust_coke"
+				random_bonus: 4
+				type: "item"
+			}]
+			tasks: [{
+				id: "7B6A2797B2CC5C92"
+				item: "immersiveengineering:dust_coke"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			description: ["通电并上好鹿弹并，右键即可开采样本。采集的样本可以放置。"]
+			id: "438275AE2DBE477E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "7CFB675FC3EDAD2C"
+					item: "immersiveengineering:sample_drill"
+					type: "item"
+				}
+				{
+					id: "75D464799CCA6B96"
+					item: "immersiveengineering:buckshot"
+					type: "item"
+				}
+			]
+			title: "岩芯钻井寻找矿石"
+			x: -2.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"15E4613FB37B332A"
+				"671DA97F950CFD53"
+			]
+			icon: "immersiveengineering:refinery"
+			id: "04C2F9B99C8B64E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "009CF6443D3686A6"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "immersiveengineering:biodiesel"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54407774ED18E0B3"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E651D108BE3DA69"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "317C4FBD138A6038"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 16L
+					id: "5CFDB658CFD186FC"
+					item: { Count: 16, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "79D0254DAAA3CD02"
+					item: { Count: 8, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "2507B8CBE75BE4C7"
+					item: { Count: 5, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "05BDE91344CB5192"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "073A7209C6B1D96C"
+					item: { Count: 2, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "03CD986B52E8BEFB"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "5E4D39E323A8C510"
+					item: "immersiveengineering:biodiesel_bucket"
+					type: "item"
+				}
+				{
+					id: "4599AD7172679330"
+					type: "checkmark"
+				}
+			]
+			title: "炼油厂"
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			description: ["对着地面长按即可寻找矿脉。"]
+			id: "7765B7259FAB3F80"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "65B430E1CB8C8E87"
+				item: {
+					Count: 1
+					id: "immersiveengineering:survey_tools"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			icon: "immersiveengineering:bucket_wheel"
+			id: "0A06D00685FA52CF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1FE96F7EEE049C35"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "646A644161127CC5"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3E58FCBEBA43372A"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 9L
+					id: "570426AD6F5B364B"
+					item: { Count: 9, id: "immersiveengineering:storage_steel" }
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "3BE3715B9058FE9B"
+					item: { Count: 20, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					id: "6FDA294FDE21C0B1"
+					type: "checkmark"
+				}
+			]
+			title: "斗轮"
+			x: 2.0d
+			y: 10.0d
+		}
+		{
+			description: [
+				"注意：需要保证斗轮的下方存在方块，挖掘机才能工作。"
+				""
+				"斗轮式挖掘机是凭空采矿，这与Mek的采矿机不同。一个矿脉能采集的方块数有限，采完后会自动停止工作。"
+				""
+				"采集的矿物量也与挖掘机放置位置的矿脉饱和度有关。"
+			]
+			icon: "immersiveengineering:excavator"
+			id: "647BEB48F5D5AEEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "71248F774E4106AE"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3AB063E23D69701B"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27C892474B9E44E2"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			subtitle: "你可能需要不止一台！"
+			tasks: [
+				{
+					count: 9L
+					id: "645B7B83E143C655"
+					item: { Count: 9, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "09E820C473C1D9B9"
+					item: { Count: 5, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "5148F8715D99C4CB"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "0BD0A523D312FD3D"
+					item: { Count: 6, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "7C16EFC80EBAF645"
+					item: { Count: 15, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "50C193B03300C789"
+					item: { Count: 3, id: "immersiveengineering:radiator" }
+					type: "item"
+				}
+				{
+					id: "0CCCF1646BE20DE8"
+					type: "checkmark"
+				}
+			]
+			title: "挖掘机"
+			x: 2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["顶面和侧面可以输入电，正面下方、底面和背面可以输入水（必需）和肥料，玻璃罩正面出口可以输出产物。"]
+			id: "12B753E324A64E16"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "142B8011DA343730"
+					item: "immersiveengineering:cloche"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CED60C8DD9811C8"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "24DEC4E006773FF6"
+				item: "immersiveengineering:cloche"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: [
+				"工程师的新奇设备。"
+				""
+				""
+			]
+			id: "6535C85CBEB959DA"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
+			tasks: [{
+				id: "33453D215E3E0260"
+				title: "工程师装备"
+				type: "checkmark"
+			}]
+			title: "工程师设备"
+			x: -8.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			id: "56BE8F6635DC3FD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5894317884DFC5AB"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4A153189D8A9B8D6"
+				item: "immersiveengineering:craftingtable"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "17FBC702D9780FB4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "09B34ECF9D8495EB"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "369530F4F82EA350"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "446308E64087D795"
+				item: "immersiveengineering:mold_plate"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			description: [""]
+			hide_dependency_lines: true
+			id: "4ABA1DD6BD7635A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "15B8C5D776654040"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03A2BE6630C2037D"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "58CFE46F43B4387E"
+				item: "immersiveengineering:mold_gear"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "0A43B9857BD70139"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "5D6D7483892D833C"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6EFECEA046C62DB8"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "770F8462ECEDD981"
+				item: "immersiveengineering:mold_rod"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "7B12209BFA5CB5EA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "6BBEC9F5CB6FFD67"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42248006B5E5638F"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0208D49137884E4A"
+				item: "immersiveengineering:mold_bullet_casing"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "58584A8D2E08DFB5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "628AE5F19F263218"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "28C1C0705DF95350"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7940634D71671A92"
+				item: "immersiveengineering:mold_wire"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			description: ["需要将模具放在顶部。一个模具至少一台机器。"]
+			icon: "immersiveengineering:metal_press"
+			id: "6EB0EB4C8E0FA171"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "74E8578380C4A9A8"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "10C7AFE6D0E206B8"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "120823E9DDB9E4B1"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			subtitle: "这机器得堆不少台，先生。"
+			tasks: [
+				{
+					id: "4006DE3311DCFA5E"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "2D011A2F2A8C8F66"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					id: "3206F5C321E7E73F"
+					item: "minecraft:piston"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "093DEEDF45D0E4A9"
+					item: { Count: 2, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "55FC5D19356BBDB2"
+					item: { Count: 2, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					id: "005CBBDF38E3A9FA"
+					type: "checkmark"
+				}
+			]
+			title: "金属冲压机"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "673EC879762388E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "58E6DE2059E42111"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "274A84DDE5280946"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1CEC68432C224703"
+				item: "immersiveengineering:mold_packing_4"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			description: ["目前来看，没有任何用处。。。"]
+			hide_dependency_lines: true
+			id: "6503FF618D5428F4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "7091E10A5FE1F987"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7CE5715977773CEE"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "543679A44EA70845"
+				item: "immersiveengineering:mold_packing_9"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["16D21560631B66A5"]
+			hide_dependency_lines: true
+			id: "2BC6A1FE5A8C361D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "2329E1695A3B4E04"
+					item: "alltheores:steel_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3BF7FB95DC5F6C5D"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "06F8FDFA12CEB644"
+				item: "immersiveengineering:mold_unpacking"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0A06D00685FA52CF"
+				"719CE28D78238AA5"
+				"7953624776C0684E"
+				"647BEB48F5D5AEEA"
+				"464BE56F64876A1F"
+			]
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "immersiveengineering:metal_press"
+						ContentLocked: 1b
+						ContentType: "BLOCK"
+						CustomName: "沉浸工程奖杯"
+						DisplayScale: 0.5f
+						DisplayY: 0.3f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			icon_scale: 1.43d
+			id: "788E1A434478C1E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "162FC07EC4640884"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "immersiveengineering:metal_press"
+							ContentLocked: 1b
+							ContentType: "BLOCK"
+							CustomName: "沉浸工程奖杯"
+							DisplayScale: 0.5f
+							DisplayY: 0.3f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "4DCE16A42225CFA4"
+				title: "沉浸工程-终章"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			icon: "immersiveengineering:sawmill"
+			id: "14D130B184C3F13C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "27D38AE068E9DC81"
+					item: {
+						Count: 1
+						id: "immersiveengineering:sawblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "45956B72E665A368"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0261495E7E2836B3"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3D1B7C2A91E785FB"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 2L
+					id: "39611B1F82A503D9"
+					item: "immersiveengineering:heavy_engineering"
+					type: "item"
+				}
+				{
+					id: "4276760F75174D36"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "4F500C818929E4EB"
+					item: { Count: 6, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1DAB5CF09F3A9CE7"
+					item: { Count: 8, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3DFBEF355DCF71D3"
+					item: { Count: 4, id: "immersiveengineering:conveyor_basic" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "11B06F4CA31D7A62"
+					item: { Count: 4, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					id: "355A95FC3181BC1E"
+					item: {
+						Count: 1
+						id: "immersiveengineering:sawblade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2F7276F43582BA2C"
+					type: "checkmark"
+				}
+			]
+			title: "锯木机"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			description: ["存储雷击的电能，中心网上放置钢栅栏来提高被雷击中的概率（越长越好）。"]
+			icon: "immersiveengineering:lightning_rod"
+			id: "464BE56F64876A1F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "2C9C9AC994F8292F"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "258C260C972E4855"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3DED15AED347F278"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			subtitle: "引雷针"
+			tasks: [
+				{
+					count: 8L
+					id: "4D3568A584ED5838"
+					item: { Count: 4, id: "immersiveengineering:coil_lv" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "72A2CBCFB84DA602"
+					item: { Count: 4, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "29DE0AB757EA2BD7"
+					item: { Count: 4, id: "immersiveengineering:capacitor_hv" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "0EE4D197AFBAD1AF"
+					item: { Count: 4, id: "immersiveengineering:treated_fence" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "2742BAEC143A069C"
+					item: { Count: 4, id: "immersiveengineering:coil_hv" }
+					type: "item"
+				}
+				{
+					id: "72BB3BCB35B22077"
+					item: "immersiveengineering:steel_fence"
+					type: "item"
+				}
+				{
+					id: "3CC6F4956FBCA14F"
+					type: "checkmark"
+				}
+			]
+			title: "避雷针"
+			x: 0.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			description: ["现代化酿药（无需燃料，而是消耗电）。"]
+			icon: "immersiveengineering:mixer"
+			id: "68518020864286A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0BBFCFC1D5630B6C"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01AB34BC4DC0799B"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "409DD1D479E93B58"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 3L
+					id: "3EEDAE79C9A5EF80"
+					item: { Count: 3, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4207420071888114"
+					item: { Count: 4, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "734EA2D5F18482D0"
+					item: { Count: 4, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "6AACA37796BDE6E4"
+					item: "immersiveengineering:steel_fence"
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "6F2CF7F6F8A014FC"
+					item: { Count: 5, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					id: "6070D51BCF061728"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "091DFCFAF9A14379"
+					type: "checkmark"
+				}
+			]
+			title: "搅拌机"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["燃烧由底部输入的特定流体，对上方的玩家或生物造成火焰伤害，默认需要红石信号才能工作。"]
+			id: "011B68F87B1A4AB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64DB6E32E2266AA6"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "28ED1CAE5415E655"
+				item: "immersivepetroleum:flarestack"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["39E88ABFFD93A054"]
+			description: [
+				"可润滑斗轮式挖掘机，粉碎机和采油机，使机器全速运行，但耗电会变快。"
+				""
+				"也可以润滑铁傀儡。"
+			]
+			id: "3CAAB9ED5A800C73"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1FFDC1661ECA3821"
+					item: "immersivepetroleum:lubricant_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0AA2998441793518"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1718CBB70D8F9801"
+				item: "immersivepetroleum:oil_can"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6535C85CBEB959DA"]
+			description: ["需要放置在对应机器附近的正确位置（手持即可预览）。"]
+			id: "4EB0413897757A45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "153EE8A35F8137EB"
+				table_id: 72211635105581987L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36D91AEB52A84FC3"
+				item: "immersivepetroleum:auto_lubricator"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["72D619A0C8DCC03F"]
+			id: "510F795AA1DA6A02"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3E581F749D357F1F"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "06AC39B03FEC2590"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "66699ABE432E49CB"
+				item: "immersiveengineering:fluid_sorter"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			description: [
+				"右键进行配置，配置每一个面的允许输出的物品，不配置的面可以输出所有物品。"
+				""
+				"物品从任意面输入，从任意一个可输出面进行输出（输出到容器，包括传送带或者管道）。"
+			]
+			id: "72D619A0C8DCC03F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7FF27983F9D59448"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "711BBD950895B176"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "42B2783A36B0A98A"
+				item: "immersiveengineering:sorter"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			id: "324A7C5FCA1E9D6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "64E608D81BB27A61"
+					item: "immersiveengineering:conveyor_vertical"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "1F0193702574607F"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_vertical"
+						tag: {
+							defaultCover: "immersiveengineering:steel_scaffolding_standard"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "791ED3E26425C87C"
+				item: "immersiveengineering:conveyor_vertical"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			description: ["从容器里抽取物品。"]
+			id: "546A7CFF0F1B3B63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "7938296148FDC6C2"
+					item: "immersiveengineering:conveyor_extract"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "102D360649B488CF"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_extract"
+						tag: {
+							defaultCover: "immersiveengineering:steel_scaffolding_standard"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6BE477D1F2C05073"
+				item: "immersiveengineering:conveyor_extract"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			description: ["可以通过红石信号上锁。"]
+			hide_dependency_lines: true
+			id: "630405DA2DF99193"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "514BFD703544954C"
+					item: "immersiveengineering:conveyor_redstone"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "5E0679B383708AFD"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_redstone"
+						tag: {
+							BlockEntityTag: {
+								ForgeCaps: { }
+								conveyorBeltSubtypeNBT: {
+									cover: "immersiveengineering:steel_scaffolding_standard"
+									direction: 0
+									panelRight: 1b
+								}
+								id: "immersiveengineering:redstone"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "0E20CFDB62342DB3"
+				item: "immersiveengineering:conveyor_redstone"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["019F328D86620EC5"]
+			description: ["金属滑道可以配合传送带使用，侧面可以通过传送带输入。"]
+			hide_dependency_lines: true
+			id: "2DE5BAC6CB949535"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6C8EEF0779132AEE"
+				item: "immersiveengineering:chute_iron"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			description: ["它会把经过自己的东西像漏斗一样漏到自己下面去，如果下面是空的东西就会被扔到地上，如果是方块就不会，而是和普通传送带一样向前运输。"]
+			id: "7DB7BFD1A184EC2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "743FCD7E9EB44B30"
+					item: "immersiveengineering:conveyor_dropper"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "618982C8F7C33FB2"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_dropper"
+						tag: {
+							defaultCover: "immersiveengineering:steel_scaffolding_standard"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "11D66683144B3D6B"
+				item: "immersiveengineering:conveyor_dropper"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["40122739D6177A3E"]
+			description: ["随机分配。"]
+			id: "47B8069B98EF9AC3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "7F517F01920D5E5D"
+					item: "immersiveengineering:conveyor_splitter"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "6C9A27E4824B6E90"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_splitter"
+						tag: {
+							defaultCover: "immersiveengineering:steel_scaffolding_standard"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "68E7EC643E1187ED"
+				item: "immersiveengineering:conveyor_splitter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"19A8716158DA66A8"
+				"019F328D86620EC5"
+			]
+			description: [
+				"传送带造价十分便宜，但速度很慢。"
+				""
+				"你可以用钢脚手架为其套上保护壳，防止物品被意外拾取。"
+				""
+				"注意：物品仍会在5分钟后消失！"
+				""
+				"工程师锤调整方向，潜行右键调整为向上/下传输。"
+			]
+			id: "40122739D6177A3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "1E3B5DCA46AF4143"
+					item: "immersiveengineering:conveyor_basic"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "680D6291F47B6D26"
+					item: {
+						Count: 1
+						id: "immersiveengineering:conveyor_basic"
+						tag: {
+							defaultCover: "immersiveengineering:steel_scaffolding_standard"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7F8135AF93FD28E4"
+				item: "immersiveengineering:conveyor_basic"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"19A8716158DA66A8"
+				"019F328D86620EC5"
+			]
+			id: "59722CA2D47E08FD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "45CA027E416E07E3"
+				item: "immersiveengineering:fluid_pipe"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["59722CA2D47E08FD"]
+			description: [
+				"注意：流体泵默认红石模式为有红石信号时工作，建议使用拉杆控制。"
+				""
+				"该物品可以用于产线手动控制流体输入或输出，它也可以极大加快沉浸工程流体管道传输速率。"
+				""
+				"用工程师锤调节每个面的输入输出（潜行时调整的是正对面的输入输出，例如潜行时对着顶面调节，将调整底面的输入输出模式）。"
+				""
+				"下方的水源需要3×3大小以上才能无限抽取。否则由远及近抽取。默认情况下可以将抽取的流体替换成圆石，减少性能开销，工程师锤潜行右键底部即可取消此模式。"
+			]
+			id: "7948400C86C00476"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6E6AF28F2291D597"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E16F8714C6B3161"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DC96DE3E24AC736"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			subtitle: "随开随停真的很方便！"
+			tasks: [{
+				id: "5597913AA3DD7F15"
+				item: "immersiveengineering:fluid_pump"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["59722CA2D47E08FD"]
+			description: ["在世界中放置被输入的流体，用工程师锤调整侧面。"]
+			hide_dependency_lines: true
+			id: "785CE56E8FDD1EDB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2316907C7FA4D464"
+					item: "immersiveengineering:fluid_placer"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6C4A718ACFB36F01"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FC9EF6F1FB094CF"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "56D0CA4684EA6453"
+				item: "immersiveengineering:fluid_placer"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2DE5BAC6CB949535"]
+			description: ["默认需要红石信号才能进行输出，且只能在下端输出。"]
+			icon: "immersiveengineering:silo"
+			id: "51570175601846E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "27FDFF4AC479A60A"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "2990D2DBA0EF93BD"
+					item: "alltheores:iron_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "578C75AD0C72F518"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "08220D7784173063"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 50L
+					id: "1D25B7151E81E032"
+					item: { Count: 50, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5288D446B4AA77F7"
+					item: { Count: 4, id: "immersiveengineering:treated_fence" }
+					type: "item"
+				}
+			]
+			title: "筒仓"
+			x: 7.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["2DE5BAC6CB949535"]
+			description: ["默认需要红石信号才能进行输出，且只能在下端输出。"]
+			icon: "immersiveengineering:tank"
+			id: "642C447F73D841E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "4754CF4FABE9FD43"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "508542279B6AFF50"
+					item: "alltheores:iron_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2609BD8D06E6530C"
+					table_id: 72211635105581987L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "42F73D581822C7BD"
+					table_id: 8288891764234490038L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					count: 34L
+					id: "4D39B4FB3ECC0CEF"
+					item: { Count: 34, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "08AC3A05EA0EE197"
+					item: { Count: 4, id: "immersiveengineering:treated_fence" }
+					type: "item"
+				}
+			]
+			title: "流体储罐"
+			x: 9.5d
+			y: -7.5d
+		}
+		{
+			description: ["可以装一些高温流体了。"]
+			hide_dependency_lines: true
+			id: "19D57CFB79EA0B75"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "59E308DE5F380039"
+				item: {
+					Count: 1
+					id: "immersiveengineering:metal_barrel"
+					tag: {
+						BlockEntityTag: {
+							ForgeCaps: { }
+							id: "immersiveengineering:metalbarrel"
+							sideConfig: [I;
+								2
+								1
+							]
+							tank: {
+								Amount: 12000
+								FluidName: "minecraft:lava"
+							}
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "2D9F411A6658C145"
+				item: "immersiveengineering:metal_barrel"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -6.5d
+		}
+		{
+			description: ["注意：部分沉浸工程的机器需要用沉浸工程的传送带输出。"]
+			id: "019F328D86620EC5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7D24E1BA082C6748"
+				title: "传送带物流"
+				type: "checkmark"
+			}]
+			title: "沉浸物流"
+			x: 7.5d
+			y: -4.0d
+		}
+	]
+	title: "沉浸工程"
+}

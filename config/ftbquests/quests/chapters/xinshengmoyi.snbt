@@ -1,0 +1,740 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "xinshengmoyi"
+	group: "20D7E60231D2D40F"
+	icon: "ars_nouveau:novice_spell_book"
+	id: "7A8D1814D4277D49"
+	images: [
+		{
+			height: 4.0d
+			image: "quest_enhance:textures/ftb/clipboard_1786620858638.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			height: 5.0d
+			image: "ftbquests:block/barrier_open"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.0d
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			click: "quest_enhance:text_v3:1.8:17:minecraft:defaultRS子网自动化附魔装置示例"
+			height: 0.3055555555555556d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.8055555555555554d
+			x: 16.0d
+			y: 5.5d
+		}
+		{
+			height: 3.46415640839971d
+			image: "quest_enhance:textures/ftb/clipboard_1787324817036.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 8.0d
+			x: 16.0d
+			y: 4.5d
+		}
+	]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [{
+		dependency: "q:38e571f9292b4f72"
+		reveal_on_hover: 1b
+		source: "q:704d421ca1530f13"
+	}]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"38E571F9292B4F72"
+				"50CBFE730720056F"
+				"1BAA7DD87C73B54A"
+			]
+			id: "704D421CA1530F13"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "740C13CB2A6BDE90"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5C806A58897BB361"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "635B3B14D34C6670"
+				item: "ars_nouveau:enchanting_apparatus"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			id: "553E8D8F1DAE1EE0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44E5B4D513F30AD0"
+				item: "ars_nouveau:novice_spell_book"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["29D5A7C2C7ED98B7"]
+			id: "35D8122CC2A60687"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5006925BAC09389D"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11AA74676E5BC20B"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+				{
+					id: "73DEEEDECF252993"
+					item: "ars_nouveau:imbuement_chamber"
+					random_bonus: 3
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "5B858EB27EF8AE13"
+				item: "ars_nouveau:imbuement_chamber"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["35D8122CC2A60687"]
+			id: "34BEE22670593FBE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5131DD1E32F4A19B"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "165BBE17F73662FF"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "50CA5ED169D19EBB"
+					item: "ars_nouveau:source_gem"
+					random_bonus: 3
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "11981FEC61A76373"
+				item: "ars_nouveau:source_gem"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "38E571F9292B4F72"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1F06B8ADCCACCDE4"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5E3A53E1EAE1EE30"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "13301ACB4DFDCB62"
+				item: "ars_nouveau:sourcestone"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["29D5A7C2C7ED98B7"]
+			id: "397730878AFE207F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3CFA4D9000B0A4FF"
+				item: "ars_nouveau:source_jar"
+				random_bonus: 3
+				type: "item"
+			}]
+			tasks: [{
+				id: "2688FB230328DE0B"
+				item: "ars_nouveau:source_jar"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			icon: "ars_nouveau:worn_notebook"
+			id: "29D5A7C2C7ED98B7"
+			quest_enhance_disable_scroll_paging: false
+			quest_enhance_quest_background: "ars_nouveau:block/fire_0"
+			rewards: [
+				{
+					id: "0AA25A6EA0421E0D"
+					item: "ars_nouveau:blue_archwood_sapling"
+					type: "item"
+				}
+				{
+					id: "05F0BE26DD7233F0"
+					item: "ars_nouveau:red_archwood_sapling"
+					type: "item"
+				}
+				{
+					id: "49783C8FEFC5074E"
+					item: "ars_nouveau:purple_archwood_sapling"
+					type: "item"
+				}
+				{
+					id: "220802A743994D51"
+					item: "ars_nouveau:green_archwood_sapling"
+					type: "item"
+				}
+			]
+			size: 1.6d
+			tasks: [
+				{
+					id: "67CA53B98C53D712"
+					item: "ars_nouveau:archwood_planks"
+					type: "item"
+				}
+				{
+					id: "45B40481C08C8E53"
+					item: "ars_nouveau:worn_notebook"
+					type: "item"
+				}
+			]
+			title: "新生魔艺"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["553E8D8F1DAE1EE0"]
+			id: "14E66D05B8A4AB28"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15238B5FAD1C5178"
+				item: "ars_nouveau:apprentice_spell_book"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["14E66D05B8A4AB28"]
+			id: "01340952ECC7ACB4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "324FFAD79B60BABD"
+				item: "ars_nouveau:archmage_spell_book"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			description: ["作物有效生长产生魔源（骨粉催熟不算，骨粉催熟至高木树苗可以）。"]
+			id: "6473BEA84AD7679E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "68C40CEEAF6E4921"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4F7020C20DF8F166"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4DDC7098DAD81022"
+				item: "ars_nouveau:agronomic_sourcelink"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "259DD4CDB05E9376"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2BEB72984A00D5A0"
+					item: "ars_nouveau:red_archwood_sapling"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "642F816513BD8821"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5275367965D5A170"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			subtitle: "？！火红莲？！"
+			tasks: [{
+				id: "7A91364DFCC4F50D"
+				item: "ars_nouveau:volcanic_sourcelink"
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "487968170FB3B724"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "442E8829502DC84B"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03FA40090D2948D1"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0B29649AECB3F9EA"
+				item: "ars_nouveau:alchemical_sourcelink"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "5FE1A60FB37DBAD1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4E5B31A283AA05F0"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14A14F55AB6FA947"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "27FB66EEF0F52F22"
+				item: "ars_nouveau:vitalic_sourcelink"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "65E0FE8C0D2EA75B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4A4B7CE2D36E8D94"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "49E35FC252636490"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "44A9FC36895C3150"
+				item: "ars_nouveau:mycelial_sourcelink"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"38E571F9292B4F72"
+				"34BEE22670593FBE"
+			]
+			id: "1BAA7DD87C73B54A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 7
+					id: "0C347F2A7B2B28B3"
+					item: "ars_nouveau:arcane_pedestal"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "49CF649D8517493E"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "739E20897064EFF7"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1309CB00F49D3A72"
+				item: "ars_nouveau:arcane_pedestal"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"38E571F9292B4F72"
+				"34BEE22670593FBE"
+			]
+			id: "50CBFE730720056F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "51C097C7E49A687E"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "792065A3FA9B22D8"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7B9AD5B0255B4587"
+				item: "ars_nouveau:arcane_core"
+				type: "item"
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1BAA7DD87C73B54A"]
+			id: "4691472B08FDAEE7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2BDB987238411582"
+					item: "ars_nouveau:arcane_platform"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0A3B5E584B6D929E"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B679133E81F7A27"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "36502C2808633FC1"
+				item: "ars_nouveau:arcane_platform"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -2.5d
+		}
+		{
+			id: "17041481FC806D24"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "416188E045037F22"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F1F35C6BFF33598"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5109A9DEC946B37C"
+				item: {
+					Count: 1
+					id: "ars_nouveau:dominion_wand"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.0d
+		}
+		{
+			id: "27775936665D2624"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "068046769B7DC148"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "67BD890B033C2950"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2EF1A792A57F4D4C"
+				item: "ars_nouveau:magebloom_crop"
+				type: "item"
+			}]
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["35D8122CC2A60687"]
+			id: "683355142F484910"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "24208E92E5D95FB2"
+				item: "ars_nouveau:manipulation_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FFE730AA16320E5"
+				item: "ars_nouveau:manipulation_essence"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6FEBD6932690F072"]
+			id: "27D3FAC848BD1A27"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0F471614C8790EC8"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3A017228A9E22C89"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "02CBCB7DC81D30FA"
+				item: "ars_nouveau:relay"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["34BEE22670593FBE"]
+			id: "6FEBD6932690F072"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "26A68F810BF63FF7"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D9C9ECB6B5F3F15"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+				{
+					id: "4B7DCF89EE7DFB43"
+					item: "ars_nouveau:source_gem_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4F5B0B9D35C364E6"
+				item: "ars_nouveau:source_gem_block"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["27D3FAC848BD1A27"]
+			id: "20B8014125A9A006"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "78DABE4E933C6F23"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51E933366C337263"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "71271FA72725F3E9"
+				item: "ars_nouveau:relay_splitter"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["27D3FAC848BD1A27"]
+			id: "6851A6F5A9167F4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6C66897BF7B075FB"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DD2658FA15E32EF"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4B4915B6C794E319"
+				item: "ars_nouveau:relay_deposit"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["27D3FAC848BD1A27"]
+			id: "59B0BA0E2EDE1B5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4684A94F1C987A40"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5F4ABF8A5091C2DC"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3D43F42A239481B3"
+				item: "ars_nouveau:relay_warp"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["27D3FAC848BD1A27"]
+			id: "0B24E072499DE41C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3BB29A4785507761"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D431030F24C8472"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4CF7F830327D2BD8"
+				item: "ars_nouveau:relay_collector"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+	]
+	title: "新生魔艺"
+}

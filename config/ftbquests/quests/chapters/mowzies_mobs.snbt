@@ -1,0 +1,74 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "mowzies_mobs"
+	group: "76B95BB4AD390DF2"
+	icon: "mowzies_cataclysm:wrought_eye"
+	id: "5FCD480DFA710DB3"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1D6B0DE29783A1F3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A0BCFAF1DC90DCD"
+				title: "Mowzie的生物"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D6B0DE29783A1F3"]
+			id: "67719BD430405FE8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "363E49D23323B6C9"
+				item: "mowzies_cataclysm:wrought_eye"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1D6B0DE29783A1F3"]
+			id: "09FA5B74742C0260"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5E0AA47DF6FF7D24"
+				item: "mowzies_cataclysm:sun_eye"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1D6B0DE29783A1F3"]
+			id: "116632028977522C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5ADEB6C40F76BCCD"
+				item: "mowzies_cataclysm:tongbi_eye"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["1D6B0DE29783A1F3"]
+			id: "29F5899F28C03DDF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7448DAD08C91AFC2"
+				item: "mowzies_cataclysm:frostmaw_eye"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+	]
+	title: "Mowzie's Mobs"
+}

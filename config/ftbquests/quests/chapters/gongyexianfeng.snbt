@@ -1,0 +1,1319 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "gongyexianfeng"
+	group: "13C1AACD3766AB8A"
+	icon: "industrialforegoing:dissolution_chamber"
+	id: "60A761F7DE1341A6"
+	order_index: 6
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"部分工业先锋的机器有处理范围的设定，可以预览。"
+				""
+				"每个面的输入/输出可以进行自由配置。"
+				""
+				"机器可通过机械动力的扳手或者Mek的配置器拆卸，&e注意，其中的流体会被直接销毁&r。"
+			]
+			id: "4A3540E870C2812F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "62ACA0E35FB6FB44"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1E7612DA7574F7E9"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			size: 1.6d
+			tasks: [{
+				id: "6C36EC8D1446CB65"
+				item: {
+					Count: 1
+					id: "patchouli:guide_book"
+					tag: {
+						"patchouli:book": "industrialforegoing:industrial_foregoing"
+					}
+				}
+				type: "item"
+			}]
+			title: "工业先锋"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5FEFCD4FC53C24BD"]
+			description: [
+				"从（去皮）原木中提取胶乳，金合欢原木产率最高。"
+				""
+				"普通原木更快，如果对效率由需求，可以用AE2或者RS，在原木变成去皮原木后进行替换。"
+			]
+			id: "7B64766745B2A879"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "542CC9BDC793E37C"
+				item: {
+					Count: 1
+					id: "immersiveengineering:wooden_barrel"
+					tag: {
+						BlockEntityTag: {
+							ForgeCaps: { }
+							id: "immersiveengineering:woodenbarrel"
+							sideConfig: [I;
+								2
+								1
+							]
+							tank: {
+								Amount: 12000
+								FluidName: "thermal:latex"
+							}
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "7693243B0932D389"
+				item: "industrialforegoing:fluid_extractor"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			id: "5FEFCD4FC53C24BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "5E564A05BBA71460"
+				item: "industrialforegoing:machine_frame_pity"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FB69F44D4BF03DC"
+				item: "industrialforegoing:machine_frame_pity"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7930B193F401BCC4"]
+			id: "7A6C429D2D0970AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "07EBF0279C6000C0"
+				item: "industrialforegoing:machine_frame_simple"
+				type: "item"
+			}]
+			tasks: [{
+				id: "17C1EED862ED502A"
+				item: "industrialforegoing:machine_frame_simple"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["7A6C429D2D0970AA"]
+			description: ["你需要养殖一点动物。"]
+			id: "07E4EE788313B97E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "54683172CE607897"
+					item: "industrialforegoing:machine_frame_advanced"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6302DD01960B88A2"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "026B86697CF193A1"
+				item: "industrialforegoing:machine_frame_advanced"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			description: ["先完成以太气体的自动采集。"]
+			id: "56C8199BC1045F4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "482EE1DCD98D31F5"
+					item: "industrialforegoing:machine_frame_supreme"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "276CC5167CEC7790"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6DED767EC97A73F0"
+				item: "industrialforegoing:machine_frame_supreme"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["7B64766745B2A879"]
+			description: [
+				"无序配方合成，不用担心样板的问题。"
+				""
+				"可以持续输出流体，在写样板时删除流体，也可以直接写样板。"
+			]
+			id: "7930B193F401BCC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "46023BBFAC84D2FF"
+				item: "ae2:pattern_provider"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D241AC4EEE6693F"
+				item: "industrialforegoing:dissolution_chamber"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["7B64766745B2A879"]
+			id: "2A3806B62FDDD118"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6A825E2021CF3BA7"
+					item: "thermal:latex_bucket"
+					type: "item"
+				}
+				{
+					count: 12
+					id: "4A6E6B1C759DAE6A"
+					item: "industrialforegoing:dryrubber"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "419414E58C99071E"
+				item: "industrialforegoing:latex_processing_unit"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["2A3806B62FDDD118"]
+			id: "35B292D492D847A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4C4175A8EB15BD4A"
+				item: "industrialforegoing:plastic"
+				type: "item"
+			}]
+			tasks: [{
+				id: "11A2D98775B7F3DF"
+				item: "industrialforegoing:plastic"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			description: [
+				"获取肉汤/粉红粘液。"
+				""
+				"怪物肉汤更多，动物粉红粘液更多。"
+			]
+			id: "32A1A48D7D21A1F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D018F4A4600DA61"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "740D0CA8FC97D2B8"
+				item: "industrialforegoing:mob_slaughter_factory"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["334702EFBFB5AAA2"]
+			description: ["{image:ftbquests:textures/pictures/033.png width:200 height:200 align:center}"]
+			id: "776E9278FEC572DA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "14F0A9AB75B958CF"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4BA4A3E06F76B7ED"
+				item: "industrialforegoing:fluid_laser_base"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7EC863E366D59FFE"]
+			id: "5AD89025890141A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2197B6D5EA1C9682"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A523D0FC15A02C3"
+				item: {
+					Count: 1
+					id: "industrialforegoing:range_addon0"
+					tag: {
+						TitaniumAugment: {
+							Range: 0.0f
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7EC863E366D59FFE"]
+			id: "520ECB437A06B3BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "37B481AB56301AE1"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CE06C1BC6B6393F"
+				item: {
+					Count: 1
+					id: "industrialforegoing:speed_addon_1"
+					tag: {
+						TitaniumAugment: {
+							Speed: 2.0f
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7EC863E366D59FFE"]
+			id: "5B48FF669B803D5A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6BCC6FD92902CC6C"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "4D801D10A480D392"
+				item: {
+					Count: 1
+					id: "industrialforegoing:efficiency_addon_1"
+					tag: {
+						TitaniumAugment: {
+							Efficiency: 0.9f
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7EC863E366D59FFE"]
+			id: "48138ED1A92F2CF8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "26B320F9F29855A3"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "49EE0A919B7CC3FC"
+				item: {
+					Count: 1
+					id: "industrialforegoing:processing_addon_1"
+					tag: {
+						TitaniumAugment: {
+							Processing: 2.0f
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6D28DB1D57F00FF5"]
+			id: "5CA6CE6B3B7E481D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2F8A71E17DF16E05"
+					item: {
+						Count: 1
+						id: "create:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Boiler: {
+									ActiveHeat: 0
+									Engines: 0
+									PassiveHeat: 0b
+									Supply: 0.0f
+									Update: 0b
+									Whistles: 0
+								}
+								ForgeCaps: { }
+								Height: 1
+								LastKnownPos: {
+									X: 45
+									Y: -60
+									Z: -184
+								}
+								Luminosity: 0
+								Owner: [I;
+									1612032754
+									-446086362
+									-1640182810
+									132649248
+								]
+								Size: 1
+								TankContent: {
+									Amount: 8000
+									FluidName: "industrialforegoing:essence"
+								}
+								Window: 1b
+								id: "create:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2956B0130AA80B3D"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3F15EF0D6B272F2C"
+				item: "industrialforegoing:essence_bucket"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["32A1A48D7D21A1F6"]
+			id: "2689E2139542775C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "77409D4E0A2DE83B"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "industrialforegoing:pink_slime"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4F159D065AC8719B"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "industrialforegoing:meat"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "36DE08807B72DF42"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "02B9AF2C193D07FA"
+					item: "industrialforegoing:pink_slime_bucket"
+					type: "item"
+				}
+				{
+					id: "2824A820555FA85D"
+					item: "industrialforegoing:meat_bucket"
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6800E928D901BC1C"]
+			id: "1627FB06C82C76D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6E730FF5DB36EEAC"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "639FC144C65BEFBF"
+				item: "industrialforegoing:plant_gatherer"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			id: "4E1033F25F8038BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "21E359217C6CDFE6"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3171FC2F2AEF1E5D"
+				item: "industrialforegoing:sewer"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4E1033F25F8038BB"]
+			id: "374BD04DB374EC4A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4B0BD87D91ADA8EB"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BF3EC13DC7187D3"
+				item: "industrialforegoing:sewage_composter"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["6800E928D901BC1C"]
+			id: "74A7F4466EEBCEEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3F07FEE2E7414D33"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68C300B4DF160987"
+				item: "industrialforegoing:plant_fertilizer"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["16B73E4C64F68707"]
+			id: "6800E928D901BC1C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "2FF8B6C2441E186F"
+					item: "minecraft:acacia_sapling"
+					type: "item"
+				}
+				{
+					count: 3
+					id: "70512E70CE8A5349"
+					item: "alexsmobs:acacia_blossom"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01240C14250D20BB"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4D420C07888AF6BE"
+				item: "industrialforegoing:plant_sower"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			description: ["只能用于收获羊毛和牛奶。"]
+			id: "63C10E6E7B5F6FC7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 32
+					id: "769C55A93117B0C5"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+				{
+					id: "677051BE6F670FC8"
+					item: {
+						Count: 1
+						id: "enderio:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Fluid: {
+									Size: 1
+									Tanks: [{
+										Amount: 16000
+										Capacity: 16000
+										FluidName: "minecraft:milk"
+										Index: 0
+									}]
+								}
+								ForgeCaps: { }
+								IoConfig: {
+									0: 0b
+									1: 0b
+									2: 0b
+									3: 0b
+									4: 0b
+									5: 0b
+								}
+								Items: {
+									Items: [ ]
+									Size: 4
+								}
+								RedstoneControl: 0
+								id: "enderio:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "272C0809D352318D"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4E43F76BD313112A"
+				item: "industrialforegoing:animal_rancher"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5876CC0467297763"]
+			description: ["用内部缓存的食物自动喂食。"]
+			id: "64D22ED067D9B8D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "30A81B7D077A288A"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C2916F649E929FF"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "37707675EE454F4C"
+				item: "industrialforegoing:animal_feeder"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			description: [
+				"可以转移幼&m崽&r仔也可以转移成体，转移到机器的另一边。"
+				"{image:ftbquests:textures/pictures/036.png width:150 height:150 align:center}"
+			]
+			id: "60FB11CBF142DCA6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6F3CADD51640A764"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "64EA63BCBF48893E"
+				item: "industrialforegoing:animal_baby_separator"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			description: ["杀死动物以获取其掉落物。"]
+			id: "6D28DB1D57F00FF5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6C2933CF8CF7D0B5"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A843DA6B8D0BC31"
+				item: "industrialforegoing:mob_crusher"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["16B73E4C64F68707"]
+			description: ["直接在上方种植种子，内部放入模拟卡模拟数据，再将模拟卡放入模拟水培床中即可凭空生产作物，代价是一点以太气体。"]
+			id: "0FA77EA2C93DE103"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "59CEFA15560191EF"
+					item: "minecraft:melon_slice"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "54A8D70F645A2442"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5F35A4F3B69E0A90"
+				item: "industrialforegoing:hydroponic_bed"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["530307812FB3B98C"]
+			id: "6631CB9E2FE42BB0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7FFFAE8702A4787E"
+					item: "industrialforegoing:simulated_hydroponic_bed"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4A55E5CBB43607D9"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0B8B6CAD32160EED"
+				item: "industrialforegoing:simulated_hydroponic_bed"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["393AA5BC14DC0117"]
+			id: "3EC698A29EF91442"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5F03186A763765D4"
+					item: "industrialforegoing:essence_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "52A08252D7D38359"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "23576DC0D09DDB80"
+				item: "industrialforegoing:mob_duplicator"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["56C8199BC1045F4A"]
+			id: "783FCDD496FAE023"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 22
+					id: "2762C7433E027D04"
+					item: "wstweaks:fragment"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6E33707AB64E2853"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4408A29E7A19515C"
+				item: "industrialforegoing:wither_builder"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			id: "16B73E4C64F68707"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3CCE330483C418FF"
+				title: "农业"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0FA77EA2C93DE103"]
+			id: "530307812FB3B98C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1CCC21510BB4FEB1"
+					item: {
+						Count: 1
+						id: "industrialforegoing:hydroponic_simulation_processor"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "62BB626D4B0F1C8D"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6406F8C27263FC80"
+				item: {
+					Count: 1
+					id: "industrialforegoing:hydroponic_simulation_processor"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["64D22ED067D9B8D0"]
+			id: "4744AC5D51A56F46"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53EBDEEE5997D21F"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3ACBF86AB4C10BDC"
+				item: "industrialforegoing:sewer"
+				type: "item"
+			}]
+			x: -6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			id: "5876CC0467297763"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3BC23D6DCB02EBF5"
+				title: "畜牧业"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			description: ["虚空采矿，和一些其他物品。"]
+			id: "334702EFBFB5AAA2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "35F9000EDA2C202A"
+				title: "镭射钻"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["334702EFBFB5AAA2"]
+			description: [
+				"虚空采矿，和一些其他物品。"
+				""
+				"镭射钻在镭射钻基座范围你即可工作（注意开口朝向）。"
+				""
+				"透镜的作用是增加某种特定物品的产出，但不影响整体产出速度。"
+				"{image:ftbquests:textures/pictures/032.png width:150 height:150 align:center}"
+			]
+			id: "0A355A3EEB2B60BC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "04CBA0D30354AC28"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "56F606C5548ED159"
+				item: "industrialforegoing:ore_laser_base"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1627FB06C82C76D6"]
+			id: "35F75C5937A04EAD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "227067DAF73FE8C9"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40DD1BE271C8FD8E"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0346C1525A69CDD6"
+				item: "industrialforegoing:sludge_refiner"
+				type: "item"
+			}]
+			x: -8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["334702EFBFB5AAA2"]
+			description: [""]
+			id: "57C27DB6F37C36FB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "3BB79171D2B07FDA"
+					item: "industrialforegoing:laser_drill"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F95B803DABCD5E8"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "11C14E116FBB61A0"
+				item: "industrialforegoing:laser_drill"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["776E9278FEC572DA"]
+			description: [
+				"固定生物，包括BOSS级的凋灵，以及你自己。"
+				""
+				"&4注意：保持通电！&r"
+			]
+			id: "48D66C545AB5FCF0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1FA3555324624BF9"
+				table_id: 404698524379232999L
+				type: "random"
+			}]
+			tasks: [{
+				id: "3285E4588A2A0B53"
+				item: "industrialforegoing:stasis_chamber"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5876CC0467297763"]
+			description: [""]
+			id: "393AA5BC14DC0117"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5A90A61E6963B715"
+					item: "sophisticatedbackpacks:mob_catcher_upgrade"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "64C5D7CF4648FC22"
+					table_id: 404698524379232999L
+					type: "random"
+				}
+			]
+			subtitle: "颜色错误"
+			tasks: [{
+				id: "7BF9A046A37A8A79"
+				item: "industrialforegoing:mob_imprisonment_tool"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			id: "7EC863E366D59FFE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D4410CD65DE1E58"
+				title: "插件"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5FEFCD4FC53C24BD"]
+			description: ["可以用来放置方块。"]
+			id: "7CC704B8F1FB3202"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A4C1322F9DFB2B1"
+				item: "minecraft:acacia_log"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6B60C6085CBA6902"
+				item: "industrialforegoing:block_placer"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4A3540E870C2812F"]
+			id: "7B2CAC520B5F1A41"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7B2A7E7836473EB2"
+				title: "工业先锋"
+				type: "checkmark"
+			}]
+			title: "工业先锋物流"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			description: ["可用于随机分流。"]
+			id: "3B39980CE5702F7F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "751226D138EF85B7"
+				item: "industrialforegoing:conveyor_splitting_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6859C13DDE10BB2E"
+				item: "industrialforegoing:conveyor_splitting_upgrade"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			id: "0C5A4AB4D4DE802D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "38AA2241A3A7FF49"
+				item: "industrialforegoing:conveyor_extraction_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4014E1A92418D065"
+				item: "industrialforegoing:conveyor_extraction_upgrade"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			id: "69AE1FEEAB4B40E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "62CAB4355F7DFA57"
+				item: "industrialforegoing:conveyor_insertion_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0E4CD98D5A1BAB0D"
+				item: "industrialforegoing:conveyor_insertion_upgrade"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7B2CAC520B5F1A41"]
+			description: [
+				"物品和流体都可以传输。"
+				""
+				"传送带升级可右键进行配置。"
+				""
+				"{image:ftbquests:textures/pictures/002.png width:240 height:60 align:center}"
+			]
+			id: "489723C38F37C9EC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "2EA901AD052E265C"
+				item: "industrialforegoing:conveyor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "226448C630694D87"
+				item: "industrialforegoing:conveyor"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			id: "04100B4F8906C2BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "7667B7D8EBCE58E9"
+				item: "industrialforegoing:conveyor_detection_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6FA2565B77862639"
+				item: "industrialforegoing:conveyor_detection_upgrade"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			description: ["配合传送升级可以弹得更远。"]
+			id: "7BB5ABF52E7F07AF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "0F587F1743F399E1"
+				item: "industrialforegoing:conveyor_bouncing_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2534E1BE7C206FA4"
+				item: "industrialforegoing:conveyor_bouncing_upgrade"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			id: "6ABC82FA76B56A1A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "46B8410CA78F51C3"
+				item: "industrialforegoing:conveyor_blinking_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7761AF837874633D"
+				item: "industrialforegoing:conveyor_blinking_upgrade"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["489723C38F37C9EC"]
+			id: "1099CF98B65EFDF7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "0B9C58CFD384F8EA"
+				item: "industrialforegoing:conveyor_dropping_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7C550D6EF903F878"
+				item: "industrialforegoing:conveyor_dropping_upgrade"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+	]
+	title: "工业先锋"
+}

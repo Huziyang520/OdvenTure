@@ -1,0 +1,15 @@
+{
+	id: "43B45934062779FE"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ item: "iceandfire:manuscript", random_bonus: 2 }
+		{ item: "iceandfire:frost_lily" }
+		{ item: "iceandfire:fire_lily" }
+		{ item: "iceandfire:lightning_lily" }
+		{ item: "iceandfire:pixie_dust", weight: 0.2f }
+		{ count: 2, item: "iceandfire:dragonbone_arrow", random_bonus: 4, weight: 0.5f }
+		{ count: 3, item: "alltheores:silver_ingot", random_bonus: 4 }
+	]
+	title: "冰火基础"
+}

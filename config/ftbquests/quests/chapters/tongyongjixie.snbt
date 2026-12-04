@@ -1,0 +1,1701 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tongyongjixie"
+	group: "13C1AACD3766AB8A"
+	icon: "mekanism:metallurgic_infuser"
+	id: "77883B77E10ED3A0"
+	images: [
+		{
+			height: 5.0d
+			image: "ftbquests:textures/pictures/004.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.0d
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			height: 1.5d
+			image: "ftbquests:textures/pictures/024.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 6.0d
+			x: -3.0d
+			y: 4.5d
+		}
+	]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["26B37990CED8021B"]
+			description: [
+				"通用机械第一台机器。"
+				""
+				"其实可以用红石供能。"
+				""
+				"灌注材料更建议选择富集物品，用&e富集仓&r进行富集。（那是之后的事了）&e编写样板时需计算好原料和灌注材料的比例&r。"
+				""
+				"通用机械的机器可以&4自行配置每个面的输入输出&r，并可以对物品，流体，能量，化学品（通用机械专属的一种流体）进行分别配置。冶金灌注机的额外栏位输入灌注材料。（也可以手动放入，自动转化为化学品形式）"
+				""
+				"卡住的灌注材料可以手动释放，也可以用滴管。"
+			]
+			icon_scale: 1.5d
+			id: "7CD3BCAAE4BEF7E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "74FE3E1316A373BE"
+					item: "mekanism:metallurgic_infuser"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "0F0F50606B82BF4E"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					count: 20
+					id: "6E7396C71D48F43A"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "7CB4E1D245A7CC29"
+				item: "mekanism:metallurgic_infuser"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: [
+				"需要充电才能使用。"
+				""
+				"放入Mek的发电机即可充电。"
+				""
+				"潜行并转动滚轮可以切换模式，物品/流体/化学品模式下对着机器的面可以对对应的项进行调节，对着任意通用机械管道的连接处可以更改连接模式。扳手模式可以快速拆卸机器，旋转模式可以给机器转向。"
+			]
+			id: "1950600417E1B6AA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29B8E2B13C771C2D"
+				item: "mekanism:energy_tablet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A8DDE401F34A1EA"
+				item: "mekanism:configurator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7CD3BCAAE4BEF7E7"]
+			description: ["Mek的合金可以直接给管道升级（右键），一次最多作用于8个管道。"]
+			id: "4BFD542E8D79BA89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "762B9BF955B5DCA7"
+				item: "mekanism:alloy_infused"
+				random_bonus: 6
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "74729ACE7C1AEE59"
+				item: "mekanism:alloy_infused"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			id: "678892AC3BA5A684"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5F1E05F9B5C89AEF"
+				item: "mekanism:alloy_reinforced"
+				random_bonus: 6
+				team_reward: true
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "77304A3C0820E2B8"
+				item: "mekanism:alloy_reinforced"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"678892AC3BA5A684"
+				"3F071BA7561910DD"
+			]
+			id: "00404CD35A3120A7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "574217E566CDB87C"
+				item: "mekanism:alloy_atomic"
+				random_bonus: 6
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "26719702A746F591"
+				item: "mekanism:alloy_atomic"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7CD3BCAAE4BEF7E7"]
+			id: "347C3C3D02F6A978"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7968523CD531AF7C"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "582FF31D7D0B736B"
+				item: "mekanism:basic_control_circuit"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4BFD542E8D79BA89"
+				"347C3C3D02F6A978"
+			]
+			id: "2682414249F31287"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "553C8F5A238DA206"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "20C69C240A08F480"
+				item: "mekanism:advanced_control_circuit"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2682414249F31287"
+				"678892AC3BA5A684"
+			]
+			id: "07448F61040699E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B981940C7DEF1CD"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "635D7AB5324A9A9A"
+				item: "mekanism:elite_control_circuit"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"00404CD35A3120A7"
+				"07448F61040699E8"
+			]
+			id: "69BD1BE11CB4D5D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2EAD7E7394899B62"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F7EADDE5C6CAC07"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "733374DFC41B2DDC"
+				item: "mekanism:ultimate_control_circuit"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["347C3C3D02F6A978"]
+			description: ["对普通机器潜行右键，升级为基础工厂，可以用更高级的安装器继续升级。"]
+			id: "676E27FDAF1EAFEA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "00F07430C9CC28F6"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7A9DAF24188F06C6"
+				item: "mekanism:basic_tier_installer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"4BFD542E8D79BA89"
+				"2682414249F31287"
+				"676E27FDAF1EAFEA"
+			]
+			id: "3ADD7E4C20ACB762"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "05D61DBA9BE96925"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0145DA7C73D6FF6F"
+				item: "mekanism:advanced_tier_installer"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"678892AC3BA5A684"
+				"07448F61040699E8"
+				"3ADD7E4C20ACB762"
+			]
+			id: "105720887471270F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "64A0E864E4931D98"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F9A9EC178700D23"
+				item: "mekanism:elite_tier_installer"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"00404CD35A3120A7"
+				"69BD1BE11CB4D5D4"
+				"105720887471270F"
+			]
+			id: "60AD43F6F13B14A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0C9E18BC30439B80"
+					item: "mekanism:ultimate_control_circuit"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0EC5ED5BA80756BB"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0F338580709E296A"
+				item: "mekanism:ultimate_tier_installer"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["在其它参数不变的前提下&4降低机器能耗&r，并增加最大能量缓存。装载满8个能量升级，可以将机器耗能减小到原来的1/10，并将能量缓存提高到原来的10倍。但是对电解分离器和维度稳定锚只会增大能量缓存而不会降低能耗。"]
+			hide_dependency_lines: true
+			id: "11A2FAAAA2F7F5D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6F449A3E55BD6CF8"
+				item: "mekanism:upgrade_energy"
+				random_bonus: 9
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "054370488C81A689"
+				item: "mekanism:upgrade_energy"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["提升机械的运行速度，同时提升耗电，建议配合能量升级使用。"]
+			hide_dependency_lines: true
+			id: "480B78482AECB292"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 5
+				id: "4D2108D01A14A485"
+				item: "mekanism:upgrade_speed"
+				random_bonus: 10
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "4685AE9DD9672B82"
+				item: "mekanism:upgrade_speed"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7CD3BCAAE4BEF7E7"]
+			description: ["快速产钢。"]
+			id: "5A2106F9482730E7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "23029960E18697D4"
+				item: "mekanism:enriched_iron"
+				type: "item"
+			}]
+			tasks: [{
+				id: "02BD910C7BEA0804"
+				item: "mekanism:enriched_iron"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["电动泵的专用升级，安装后使电动泵从水中抽取重水，同时效率降为原来的1%。"]
+			hide_dependency_lines: true
+			id: "38D4718EB9F4EB9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "29084F03BCB96FC9"
+				item: "mekanism:upgrade_filter"
+				random_bonus: 9
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "28A85B22E5DB9EA9"
+				item: "mekanism:upgrade_filter"
+				type: "item"
+			}]
+			x: 5.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["字面意思，降低机器运行时的噪声，&m当然关掉特定音效也有类似效果&r。"]
+			hide_dependency_lines: true
+			id: "196AF47DDFD35757"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CFBB474EE4E237F"
+				item: "mekanism:upgrade_muffling"
+				random_bonus: 9
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "7F3BF50214F5103F"
+				item: "mekanism:upgrade_muffling"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["玩家可以将化学品升级插入化学溶解室、化学压射室（及其升级后工厂）、提纯仓（及其升级后工厂）中，以&4降低其化学品消耗率&r。"]
+			hide_dependency_lines: true
+			id: "10DC25934211F61F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2D87CE253CDE198C"
+				item: "mekanism:upgrade_gas"
+				random_bonus: 9
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "1C45988DBA6FC174"
+				item: "mekanism:upgrade_gas"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["可安装在&b数字型采矿机&r中，在其需要替代挖掘掉的方块时自动提供圆石或石头，可以&4防止地面塌陷&r防止挖掘产生的空洞而导致怪物生成。（需手动配置替换的方块，否则不生效）"]
+			hide_dependency_lines: true
+			id: "0303DAF1E0A1AE3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "646152750E0C1B36"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "1584E470708C04AD"
+				item: "mekanism:upgrade_stone_generator"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["用于制造强化黑曜石锭和强化荧石锭。"]
+			id: "3F071BA7561910DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3C532C5147CAF6FD"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6E950BAB9DD81A9A"
+				item: "mekanism:osmium_compressor"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["与通量网络的接入\\接出节点中的区块加载功能类似，一个区块内仅需一个生效即可。"]
+			hide_dependency_lines: true
+			id: "497A68423ACF291A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1582737233FF0807"
+				item: "mekanism:upgrade_anchor"
+				random_bonus: 4
+				team_reward: true
+				type: "item"
+			}]
+			tasks: [{
+				id: "4667FAF93E4C32C4"
+				item: "mekanism:upgrade_anchor"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["使用FE的熔炉，可以使用工厂升级、速度升级等提高效率，能配置输入输出与自动弹出。"]
+			id: "0D667729E11459E3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "28CB61E992623027"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5021340A593ADE8F"
+				item: "mekanism:energized_smelter"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: [
+				"17AF5F173DBB73D9"
+				"232DBACF31DDC4D1"
+			]
+			description: ["&4矿物增产&r的重要机器。"]
+			id: "6C2E552A4726ED6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5467031ED3575AA7"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "056F3A54EFCCBC3C"
+				item: "mekanism:enrichment_chamber"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["5A2106F9482730E7"]
+			description: ["通用机械（Mek)中许多机器的合成材料之一。"]
+			icon_scale: 1.4d
+			id: "232DBACF31DDC4D1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4419347F0F1D214E"
+					item: "alltheores:steel_ingot"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "00A1308537536D4A"
+					item: "mekanism:steel_casing"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "7953D1E0225FD28D"
+				item: "mekanism:steel_casing"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.3999999999999995d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["融合物品，例如，矿与圆石获得该种矿的方块、燃料混合"]
+			id: "2A9916A2002A607C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0D267FDA0E565DD7"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2F5465137971752B"
+				item: "mekanism:combiner"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["机如其名，粉碎物品"]
+			id: "2F8EFB49ED9F77F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "77B255A8EC2197D5"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "112F81781164E49A"
+				item: "mekanism:crusher"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["输入部分染色物品（羊毛、蜡烛等）可提取出相应颜色的颜料，其中染料的合成原材料（骨粉、花朵等）&4可提取出三倍颜料&r。"]
+			id: "64121F961C462DFF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "627A4E9CB368A644"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0AFF66BAE39FB63E"
+				item: "mekanism:pigment_extractor"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["347C3C3D02F6A978"]
+			description: ["可以对物品进行&4筛选、分类&r，用于处理一台机器的多材料配方的材料发放（仅部分需要，若一种物品不能放置在其他槽位则不需要分类）。（&m实际上没啥用&r）"]
+			id: "3D02706A6665E0C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5D489C9033EBE11F"
+				item: "mekanism:logistical_sorter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "21DEA40C97C47400"
+				item: "mekanism:logistical_sorter"
+				type: "item"
+			}]
+			title: "物流"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["切割原木、一些作物、拆解木制品，并获得锯末。"]
+			hide_dependency_lines: false
+			id: "2DFF6CECDAE95747"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "329543DCBC320FC6"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5036DDFBA4B5DDD0"
+				item: "mekanism:precision_sawmill"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["电解液体，例如2H₂O==2H₂↑+O₂↑（通电）"]
+			id: "6CA0D368D0E7CC98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "22D302AC826D978E"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "246722B771E0B9AD"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: [
+				"用于较为复杂的化学合成配方，例如乙烯合成。"
+				""
+				"后续的裂变等也会用到。"
+			]
+			id: "69977C12485C3275"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "656ECF50CDE02EC6"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2D2625F0DBE002BF"
+				item: "mekanism:pressurized_reaction_chamber"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2DFF6CECDAE95747"
+				"2F8EFB49ED9F77F5"
+				"6CA0D368D0E7CC98"
+				"69977C12485C3275"
+				"36872C511794447A"
+			]
+			description: ["前中期&4高效的发电方式&r，作物产出->粉碎机产出生物燃料/电解分离器生产氢气->加压反应室产出乙烯->燃气发电机，作物可以从热力膨胀的&6有机灌注机&r或沉浸工程的&6园艺玻璃罩&r批量生产，也可以&6植物盆栽&r堆量。"]
+			id: "6516089587A43FC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7E364572BD30E31B"
+					table_id: 4843515639233348106L
+					type: "choice"
+				}
+				{
+					id: "7E6EB63757402920"
+					item: "mekanism:upgrade_gas"
+					random_bonus: 5
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "654396F4965C3325"
+				item: "mekanismgenerators:gas_burning_generator"
+				type: "item"
+			}]
+			title: "燃气发电"
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["347C3C3D02F6A978"]
+			description: ["基础管道四件套（其实还有个热导线缆，但很少用到），其中物流管道传物品有传送动画，使用过多可能导致卡顿。"]
+			id: "17CBCB39AA5DA14E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6063355328595550"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "2F7296F50D67C5E2"
+					item: "mekanism:basic_mechanical_pipe"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7A03244034726392"
+					item: "mekanism:basic_logistical_transporter"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "2DF12A229FE437F4"
+					item: "mekanism:basic_universal_cable"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1BF30DE15DD8AEEB"
+					item: "mekanism:basic_pressurized_tube"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "34C47C0A41FD8DF0"
+					item: "mekanism:basic_mechanical_pipe"
+					type: "item"
+				}
+				{
+					id: "77F69D3C24D05E13"
+					item: "mekanism:basic_pressurized_tube"
+					type: "item"
+				}
+				{
+					id: "28F63CCCAF2A1E8A"
+					item: "mekanism:basic_universal_cable"
+					type: "item"
+				}
+				{
+					id: "59243AF24DC988DC"
+					item: "mekanism:basic_logistical_transporter"
+					type: "item"
+				}
+			]
+			title: "基础管道四件套"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			id: "59AD727BDA6BA34A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "25D0355270D7CEC4"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "5B4C105DE81EF04D"
+					item: "mekanism:advanced_logistical_transporter"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "767AEED3DCDCA6C8"
+					item: "mekanism:advanced_universal_cable"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "7D770A0D4DE078A3"
+					item: "mekanism:advanced_universal_cable"
+					type: "item"
+				}
+				{
+					id: "5CD0737E66290DCC"
+					item: "mekanism:advanced_mechanical_pipe"
+					type: "item"
+				}
+				{
+					id: "36A3F5FD7FE72AEA"
+					item: "mekanism:advanced_logistical_transporter"
+					type: "item"
+				}
+				{
+					id: "0745C1E8FB9B1B95"
+					item: "mekanism:advanced_pressurized_tube"
+					type: "item"
+				}
+			]
+			title: "高级管道四件套"
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["678892AC3BA5A684"]
+			id: "6666D6ECE7F93152"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5CEEF15ACAD3EB6D"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					count: 5
+					id: "3DB7ED75438AE432"
+					item: "mekanism:elite_logistical_transporter"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "1DA4BD6B1073FC95"
+					item: "mekanism:elite_mechanical_pipe"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					count: 5
+					id: "7B66CEDE14959394"
+					item: "mekanism:elite_universal_cable"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "02C7A227BAE37B13"
+					item: "mekanism:elite_universal_cable"
+					type: "item"
+				}
+				{
+					id: "116350BAAC7BC084"
+					item: "mekanism:elite_mechanical_pipe"
+					type: "item"
+				}
+				{
+					id: "03DF0D2FA8393BD0"
+					item: "mekanism:elite_pressurized_tube"
+					type: "item"
+				}
+				{
+					id: "33B628972935B2EA"
+					item: "mekanism:elite_logistical_transporter"
+					type: "item"
+				}
+			]
+			title: "精英管道四件套"
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["00404CD35A3120A7"]
+			description: ["该等级管道&b缓存普遍巨大&r，&4谨慎使用&r，例如终极通用线缆，可能抽干通量网络的电力，如果优先级设置不正确可能导致气体区域间歇性断电。"]
+			id: "3EBA16C1ECE9BBC5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "386198ECCCC942AC"
+					item: "mekanism:ultimate_logistical_transporter"
+					random_bonus: 31
+					team_reward: true
+					type: "item"
+				}
+				{
+					id: "4292C30942192129"
+					item: "mekanism:ultimate_mechanical_pipe"
+					random_bonus: 31
+					team_reward: true
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "093372B6B5147944"
+					item: "mekanism:ultimate_universal_cable"
+					type: "item"
+				}
+				{
+					id: "530EC07E759C4297"
+					item: "mekanism:ultimate_pressurized_tube"
+					type: "item"
+				}
+				{
+					id: "2C777A6B2FEDBAEC"
+					item: "mekanism:ultimate_logistical_transporter"
+					type: "item"
+				}
+				{
+					id: "41607789D065537A"
+					item: "mekanism:ultimate_mechanical_pipe"
+					type: "item"
+				}
+			]
+			title: "终极管道四件套"
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["48C3541E62C74D52"]
+			description: ["用于跨距离无线传输物品、电力、流体、气体等物资，可以跨维度传输（需要锚升级）。"]
+			id: "62B9C4F9AA64C17B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "024D340297857BE0"
+					item: "mekanism:quantum_entangloporter"
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "47D33DCC0B2697D2"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6B328319E2945B60"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0F4B144DA542EFF6"
+				item: "mekanism:quantum_entangloporter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["00404CD35A3120A7"]
+			description: ["高级材料，造价较贵，用于合成便携传送器、传送机、数字型采矿机、机密桌以及量子传送装置。"]
+			id: "48C3541E62C74D52"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "49400ECCF76A0DC1"
+					item: "mekanism:teleportation_core"
+					random_bonus: 9
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6467883EECB0CBD0"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5A1286B7A32BF10E"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7992DAEF15A98600"
+				item: "mekanism:teleportation_core"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["48C3541E62C74D52"]
+			description: ["右键设置传送机框架（类似于下界传送门的搭建方法）频率，可以传送到另一个传送机框架内。便携式的可以单向传送至传送机框架。&m其实tp也行&r"]
+			id: "1A18D516D61F5609"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "52E30C90FB211CCA"
+					item: "mekanism:teleporter"
+					random_bonus: 8
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5AB7DDAA812A39E8"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3AFD9E8A95CA82F8"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4D36393E2C472B5E"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "41AA52FA57FEC9F8"
+					item: "mekanism:teleporter"
+					type: "item"
+				}
+				{
+					id: "37AD4DA24D0EA357"
+					item: "mekanism:portable_teleporter"
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4BFD542E8D79BA89"]
+			description: ["可以使玩家可以像马那样爬上一格高的方块，可以使玩家免受摔落伤害（耗电量为掉血心数×4）。"]
+			id: "417352B2B5FAD90B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4C7766867EE7873A"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "60DFA93BDDC910FB"
+				item: "mekanism:free_runners"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6CA0D368D0E7CC98"]
+			description: ["廉价获得飞行、浮空能力的方法之一。使用氢气作为燃料（可在任意装有氢气的Mek机器/容器中装填）的飞行装备。氢气容量上限为24000mB。"]
+			id: "0AA7694F41B76877"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5AC525AC76101227"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5E457E85A60E59B5"
+				item: "mekanism:jetpack"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["69977C12485C3275"]
+			id: "7EF40483C6149C22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "4E934C624BCEA59C"
+				item: "mekanism:substrate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "320D9FA822BBD101"
+				item: "mekanism:substrate"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7EF40483C6149C22"]
+			id: "5F91176CD6149DC0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 33
+				id: "4F4EC36D23218756"
+				item: "mekanism:hdpe_pellet"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7A519C14DB860975"
+				item: "mekanism:hdpe_pellet"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["00404CD35A3120A7"]
+			description: ["必须搭配充电台。"]
+			id: "388AA6AE29318E6D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "037037096BF839ED"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "375BC08AE67BE0EF"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "614BF6C55A66AE3C"
+				item: "mekanism:robit"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"48C3541E62C74D52"
+				"388AA6AE29318E6D"
+			]
+			id: "3CD1AD20AF272BC6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "7AAA85F9F4983B6E"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5ABA2716800DC441"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "20896BA0AFE4D8C8"
+				item: "mekanism:digital_miner"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["388AA6AE29318E6D"]
+			id: "713264ACBE5372A2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1570421F3A4CCE6A"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19496D330E802001"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7063142F2487957F"
+				item: "mekanism:chargepad"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["00404CD35A3120A7"]
+			description: ["shift＋滚轮可以切换挖掘速度。"]
+			id: "64F8FC84EC5904AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6EDA78EFCEC9FBB3"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "04FFF148F34F5D2D"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5C2D6E5C4B122819"
+				item: "mekanism:atomic_disassembler"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["64121F961C462DFF"]
+			id: "3A9B340B12481F73"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7B5B72A4AD4217F8"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "61C055BF83903E9A"
+				item: "mekanism:pigment_mixer"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["64121F961C462DFF"]
+			id: "54DA007DD81810D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3377FBC4F923449B"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "52190B18A233ACFE"
+				item: "mekanism:painting_machine"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["区块加载，需要大量能量！"]
+			id: "1C411C344E0B53CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FB3B6D3D87C826E"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "753557026557184C"
+				item: "mekanism:dimensional_stabilizer"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["412A5736615A33E0"]
+			description: ["向下方区域填充流体。"]
+			id: "23BB72F3C2DCC3C1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A33E2BAD9428407"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "187F1FF4A4BDCE1B"
+				item: "mekanism:fluidic_plenisher"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["适合做一些不可堆叠的物品，或者部分不方便用AE做的配方。"]
+			id: "09801B2BF4FCE218"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3686FF8892615002"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32B11B5F49B68DE7"
+				item: "mekanism:formulaic_assemblicator"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: [
+				"快速抽取液体。"
+				""
+				"抽取正下方的液体，水可以无限抽取，上方连接管道送出。"
+				""
+				"可以远程抽取，但需要保证开始抽取时下方为液体源，只会抽取相邻的一片液体源。"
+			]
+			id: "412A5736615A33E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3A6850DCB3F95C67"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "2BF45641866121D4"
+				item: "mekanism:electric_pump"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["可以用于吸引监守者！"]
+			id: "1DBDAF9DA6D6D329"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "52E9D3BBB60C7C3E"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7AC4F9CECFBCF660"
+				item: "mekanism:seismic_vibrator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1DBDAF9DA6D6D329"]
+			description: ["直接读取y轴方向上所有方块信息，强力的地质探测！"]
+			id: "110B141045AC341B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4599717C8FE2D1B5"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "10E441116F4BCCE0"
+				item: "mekanism:seismic_reader"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: ["大一统！"]
+			id: "683B1825FA7CE89D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D90D727EB114884"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "775C580DD37EED91"
+				item: "mekanism:oredictionificator"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			id: "434A1AF4022383D4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "504F9365A0A7CB86"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0633E3DF16D55515"
+				item: "mekanism:nutritional_liquifier"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["434A1AF4022383D4"]
+			description: ["其实是餐壶啦！"]
+			id: "4157F210B32D9651"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "20EB2848885CBAB2"
+				table_id: 1938333873174218407L
+				type: "random"
+			}]
+			tasks: [{
+				id: "553C570B50F92D50"
+				item: "mekanism:canteen"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.5d
+		}
+		{
+			description: [""]
+			id: "5E0ADF96264179AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "33949265EA8A8FCF"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5FEBE9412BCBA764"
+				title: "通用管道"
+				type: "checkmark"
+			}]
+			title: "通用管道"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "0A560EA9B2CF18F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "70A4AD5FE2EFE37C"
+				item: "mekanism:basic_thermodynamic_conductor"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B1AE3FA5CA9AD58"
+				item: "mekanism:basic_thermodynamic_conductor"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "016A6A06A243E940"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "285A960815C3B71C"
+				item: "mekanism:basic_logistical_transporter"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1F3D86F48235388C"
+				item: "mekanism:basic_logistical_transporter"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "1DD90BEFF19FE7D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "39001183E1C8364E"
+				item: "mekanism:basic_mechanical_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2CE3E6CC042E4D1D"
+				item: "mekanism:basic_mechanical_pipe"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "73A910B57BEC463F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "04B3A728144F1205"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			tasks: [{
+				id: "35C15BA85E0238CB"
+				item: "mekanism:basic_universal_cable"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "227323034C231911"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "7203D1ACAB07001E"
+				item: "mekanism:basic_pressurized_tube"
+				type: "item"
+			}]
+			tasks: [{
+				id: "38895102502AE746"
+				item: "mekanism:basic_pressurized_tube"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "0A82452653CBB600"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5793D57173BEDCAE"
+				item: "mekanism:basic_fluid_tank"
+				type: "item"
+			}]
+			tasks: [{
+				id: "406ED1D078546BF3"
+				item: "mekanism:basic_fluid_tank"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "24709EE9AFC03C5A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "231DF55EC99E899B"
+				item: "mekanism:basic_chemical_tank"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4B0F58C9D2DF1895"
+				item: "mekanism:basic_chemical_tank"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			description: [""]
+			id: "5FDA03D42101EF2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7FC4864A38676F56"
+				item: "mekanism:basic_bin"
+				type: "item"
+			}]
+			subtitle: "？！抽屉！？"
+			tasks: [{
+				id: "775E298E82E2E5E9"
+				item: "mekanism:basic_bin"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5E0ADF96264179AE"]
+			id: "09E177D861B9F3E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "204145286F4F5E55"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			tasks: [{
+				id: "41F646F8545B45E7"
+				item: "mekanism:basic_energy_cube"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+	]
+	title: "通用机械"
+}

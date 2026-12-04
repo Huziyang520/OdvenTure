@@ -1,0 +1,2041 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tongyongjixie-duofangkuai"
+	group: "13C1AACD3766AB8A"
+	icon: "mekanism:thermal_evaporation_controller"
+	id: "0898D471515ACFFD"
+	images: [
+		{
+			height: 12.0d
+			image: "mekanism:block/models/multipart/ultimate_logistical_transporter"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 12.0d
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			height: 10.0d
+			image: "ftbquests:textures/pictures/029.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 10.0d
+			x: 0.0d
+			y: -13.5d
+		}
+		{
+			height: 8.0d
+			image: "ftbquests:textures/pictures/016.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 5.0d
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			height: 2.25d
+			image: "ftbquests:textures/pictures/024.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 9.0d
+			x: 0.0d
+			y: -8.5d
+		}
+		{
+			height: 1.0d
+			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: -90.0d
+			width: 1.0d
+			x: 0.0d
+			y: -3.5d
+		}
+	]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["23DB8B9170F86DD3"]
+			description: [
+				"将裂变反应堆产出的蒸汽通入涡轮产生&b电力&r，正式进入&2核能时代&r，并可以冷凝蒸汽将水&4回流&r到裂变反应堆，以&4减少耗水速度&r。温馨提示：建议使用裂变反应堆逻辑适配器配置自动紧急停堆逻辑，避免反应堆爆炸&m（核电轻而易举。。。）&r，泄露后（包括核废料）将导致周围充满辐射，没有保护的玩家将持续掉血&m（或许可以作为一种防御措施）&r。&4涡轮发电机的电容量满时，机器停转，会导致裂变反应堆无法输出蒸汽引起爆炸&r，如果你目前电量存储/消耗不够，可以用电阻型加热器消耗多余的电量。"
+				""
+				"建议建得跟裂变反应堆差不多大（最小尺寸5×5×5，最大尺寸17×17×18，底边长必须为奇数），可以紧贴搭建，&e裂变的蒸汽输出端口对着涡轮的输入阀门&r。"
+				""
+				"输出蒸汽涡轮转子的数量与结构尺寸有关，在JEI中可以查看。涡轮叶片对着涡轮转子右键即可安装。安装好后涡轮转子上方放置复杂旋钮装置，复杂旋钮装置这层铺满分压元件，上一层放电磁线圈，数量是涡轮转子数量的一半（向上取整）。"
+				""
+				"分压元件层上方的空腔可以放饱和冷凝器，&e将多余的蒸汽冷凝成水，然后可以输送到裂变反应堆&r，需在上方设置阀门用于输出。"
+				""
+				"复杂旋钮装置层及以上的立方体框架以外的外壳部分建议全部替换成涡轮排气口（包括顶部，可以预留阀门用于回水到裂变反应堆），作用是排出过量蒸汽。"
+			]
+			id: "34423CB64E5CDC40"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 10
+					id: "3F66E86688119B7D"
+					item: "mekanismgenerators:turbine_casing"
+					random_bonus: 20
+					team_reward: true
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "35347C5CF9C3FA87"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0B4810963270D5E0"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78DED4D1FC14035E"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7C75BB6B9FB8E90C"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.4d
+			tasks: [
+				{
+					id: "7DEA0339419E3B52"
+					item: "mekanismgenerators:turbine_casing"
+					type: "item"
+				}
+				{
+					id: "5F6C975AAA3372FF"
+					item: "mekanismgenerators:turbine_valve"
+					type: "item"
+				}
+				{
+					id: "064E0E9464C2323B"
+					item: "mekanismgenerators:turbine_rotor"
+					type: "item"
+				}
+				{
+					id: "54172BA98A4E7EEF"
+					item: "mekanismgenerators:turbine_blade"
+					type: "item"
+				}
+				{
+					id: "64BBA2F4FB64B1F5"
+					item: "mekanismgenerators:rotational_complex"
+					type: "item"
+				}
+				{
+					id: "2B93780008B604CF"
+					item: "mekanism:pressure_disperser"
+					type: "item"
+				}
+				{
+					id: "399A68D3BDA4EEA5"
+					item: "mekanismgenerators:electromagnetic_coil"
+					type: "item"
+				}
+				{
+					id: "23BAAFBA9BB52ECB"
+					item: "mekanismgenerators:saturating_condenser"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7857691D4F77A227"
+					item: "mekanismgenerators:turbine_vent"
+					type: "item"
+				}
+			]
+			title: "涡轮发电"
+			x: -4.490476190476187d
+			y: 5.90340136054418d
+		}
+		{
+			dependencies: ["3BB6081DAB30F074"]
+			description: [
+				"&4蒸馏塔&r升温后将水蒸馏为盐水，将盐水蒸馏为液态锂，然后在&4太阳能中子活化器&r中将气态锂转化为氚。&4搭建蒸馏塔&r先使用热力蒸馏方块建出4x4空间大小的底座，在4x4的侧边上继续堆积热力蒸馏方块(算底座高度为3-18)，可以把蒸馏塔的四个面和顶层的棱换成结构玻璃，如果没有顶棱被结构玻璃完全替换则不需要建顶角。如果有则被替换的棱两侧的角至少需要有一个角为热力蒸馏方块。需要一个热力蒸馏控制器（查看信息）。"
+				""
+				"端口用来输入原料或者导入热量，输出产物。"
+				""
+				"热量的产生可以用电阻型加热器，贴着端口放置就可以（两个蒸馏塔可以隔一格，中间放一个电阻型加热器，同时加热两个蒸馏塔，也可以用热导线缆传输热量），可以自行调整耗电速率。"
+				""
+				"蒸馏塔的蒸馏速率会越来越快（有最大值），&e需要维持一定的温度&r。"
+			]
+			id: "401B15EBA737E35E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 10
+					id: "150C0D6CFB9EF5DE"
+					item: "mekanism:thermal_evaporation_block"
+					random_bonus: 30
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "14BAA1EAE07C43D6"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0732A6CD81B1FC29"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.4d
+			tasks: [
+				{
+					id: "59D34B5C944B2B3D"
+					item: "mekanism:thermal_evaporation_block"
+					type: "item"
+				}
+				{
+					id: "74EF2C302619345D"
+					item: "mekanism:thermal_evaporation_controller"
+					type: "item"
+				}
+				{
+					id: "235C6B6B5D249E18"
+					item: "mekanism:thermal_evaporation_valve"
+					type: "item"
+				}
+			]
+			title: "蒸馏塔搭建"
+			x: -6.7d
+			y: 0.0d
+		}
+		{
+			dependencies: ["401B15EBA737E35E"]
+			id: "3AF1F97C8924AC9C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3C7BA9380C4FA540"
+					item: {
+						Count: 1
+						id: "mekanism:advanced_fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								FluidTanks: [{
+									Tank: 0b
+									stored: {
+										Amount: 45000
+										FluidName: "mekanism:brine"
+									}
+								}]
+								ForgeCaps: { }
+								Items: [ ]
+								activeState: 0b
+								componentFrequency: {
+									Security: {
+										name: "Security"
+										owner: [I;
+											1612032754
+											-446086362
+											-1640182810
+											132649248
+										]
+										publicFreq: 1b
+									}
+								}
+								componentSecurity: {
+									owner: [I;
+										1612032754
+										-446086362
+										-1640182810
+										132649248
+									]
+									securityMode: 0
+								}
+								currentRedstone: 10
+								editMode: 0
+								id: "mekanism:advanced_fluid_tank"
+								redstone: 0b
+								updateDelay: 0
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+							mekData: {
+								FluidTanks: [{
+									Tank: 0b
+									stored: {
+										Amount: 45000
+										FluidName: "mekanism:brine"
+									}
+								}]
+								editMode: 0
+								owner: [I;
+									1612032754
+									-446086362
+									-1640182810
+									132649248
+								]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0D8CF79039C64348"
+					item: {
+						Count: 1
+						id: "immersiveengineering:wooden_barrel"
+						tag: {
+							BlockEntityTag: {
+								ForgeCaps: { }
+								id: "immersiveengineering:woodenbarrel"
+								sideConfig: [I;
+									2
+									1
+								]
+								tank: {
+									Amount: 12000
+									FluidName: "mekanism:lithium"
+								}
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0184A01179346C98"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "593C02A1CA355095"
+				item: "mekanism:brine_bucket"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BB6081DAB30F074"]
+			id: "2B49A1B2D3FB0CF5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "24D474418A459649"
+					item: "mekanism:fuelwood_heater"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F56C30DA1CF8735"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "313AAAE66AE7D91D"
+				item: "mekanism:fuelwood_heater"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3BB6081DAB30F074"]
+			id: "1A7F1550447E59D3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4ABCD69660831747"
+					item: "mekanism:resistive_heater"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "234DEFFF9A5C64AD"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0E295610E58DD570"
+				item: "mekanism:resistive_heater"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: [
+				"主要用于获取锂。"
+				""
+				"需要的是热量而不是能量，获得热量需要加热器，太阳能发电机也可以。"
+			]
+			id: "3BB6081DAB30F074"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5D88812D2CCADBDA"
+				type: "checkmark"
+			}]
+			title: "热力蒸馏塔"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: [
+				"裂变反应堆可能发生爆炸！请做好完全准备。"
+				""
+				"通常与涡轮发电机配合使用。图为建在一起的裂变反应堆和涡轮发电机。"
+				""
+				"&l&4不要破坏任何装有放射性化学品的设备或管道！&r&r"
+				"{image:ftbquests:textures/pictures/026.png width:150 height:150 align:center}"
+			]
+			id: "25E021ADCFC780D0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "67E236F9D20A7965"
+				type: "checkmark"
+			}]
+			title: "裂变反应堆"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["25E021ADCFC780D0"]
+			description: [
+				"使用&b裂变反应堆外壳&r搭建框架，&4最小&r为3*3*4（高为4），&4最大&r为18*18*18，面可使用裂变&b反应堆外壳或者强化玻璃填充&r（另外必须有一个裂&b变反应堆逻辑适配器和至少四个裂变反应堆端口&r），在中间放置&b裂变燃料组件&r其顶端放置1个&b控制棒组件&r，整体结构呈条形，且在竖直方向上排列。"
+				""
+				"越大的反应堆想要供上足够的冷却液就越困难。&e大小不影响产率，主要影响效率&r，产物的需求量并不大，按照需求选择合适的大小即可。燃料消耗速率可以自行设置，&e速率越大冷却液消耗速率越快。"
+				""
+				"端口分别用于&e燃料输出，冷却剂输入，核废料输出，冷却剂转化物输出&r，冷却剂可以是水或者钠，一般来说选择水即可。"
+				""
+				"建议内部以棋盘形式放置柱状燃料棒（这种结构有助于散热，现实中也是如此）。"
+			]
+			id: "2F2A640CB425D0E5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 10
+					id: "2E46E8FF481B0649"
+					item: "mekanismgenerators:fission_reactor_casing"
+					random_bonus: 20
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7FA4698B54C1E69C"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2AC3722394ADEFE2"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6991ECEF504B7E1B"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.2d
+			tasks: [
+				{
+					id: "1F0F916E7C21B494"
+					item: "mekanismgenerators:fission_reactor_casing"
+					type: "item"
+				}
+				{
+					id: "331B0BDC5D922D3B"
+					item: "mekanismgenerators:fission_reactor_port"
+					type: "item"
+				}
+				{
+					id: "430C89103E6E152A"
+					item: "mekanismgenerators:fission_reactor_logic_adapter"
+					type: "item"
+				}
+				{
+					id: "7096262402AE139E"
+					item: "mekanismgenerators:fission_fuel_assembly"
+					type: "item"
+				}
+				{
+					id: "582775C876407B8B"
+					item: "mekanismgenerators:control_rod_assembly"
+					type: "item"
+				}
+			]
+			title: "裂变搭建"
+			x: -0.6d
+			y: 5.3999999999999995d
+		}
+		{
+			dependencies: ["232DBACF31DDC4D1"]
+			description: [
+				"Mek的多方快结构大多比较简单，都是类立方体结构。"
+				""
+				"每个面除了框架，基本可以用结构玻璃（核反应堆则是反应堆玻璃），或者端口代替框架方块，部分多方快成型需要类似控制器的方块。"
+				""
+				"端口需要用配置器调整输入/输出。"
+				""
+				"&4小体积的反应堆尽量不要跨区块！&r（F3+G开关区块边界显示，笔记本同时按下fn）"
+			]
+			id: "22A1C5257F97799D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5D48A9E61F191B23"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 9
+					id: "00294D0D386E51E5"
+					item: "alltheores:steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "27C52FE4F893F7AA"
+				title: "多方快结构"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3C3F251DEBF3F7CD"]
+			id: "6047D2BDEE0153BF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 64
+					id: "73073820D731739E"
+					item: "mekanism:yellow_cake_uranium"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17ABE7B1B9B33F04"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "09BF38824711B71D"
+				item: { Count: 16, id: "mekanism:yellow_cake_uranium" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			dependencies: [
+				"6047D2BDEE0153BF"
+				"3013241807F00BA5"
+			]
+			description: ["制取氧化铀和二氧化硫。"]
+			id: "16E1B029FDBC8EA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "50A27FCE74E921DE"
+					item: "mekanism:yellow_cake_uranium"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "1CC3F0E7D5B687BB"
+					item: "ftbmaterials:sulfur_dust"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3592CBA8DB483EB8"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "280A80607C26D67D"
+				item: "mekanism:chemical_oxidizer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			id: "3013241807F00BA5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3FDDA8A20772800D"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					count: 64
+					id: "6161A0C29C7F6CFA"
+					item: "thermal:sulfur_dust"
+					type: "item"
+				}
+			]
+			tasks: [{
+				count: 16L
+				id: "544F5E19911326D5"
+				item: { Count: 16, id: "thermal:sulfur_dust" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+		{
+			description: ["电解水获得氧气。"]
+			id: "0213E4D2C8EA61D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "088E00428135858F"
+					item: "mekanism:electrolytic_core"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C627C33B2EB20C4"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5A3E08BB78268661"
+				item: "mekanism:electrolytic_separator"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 11.7d
+		}
+		{
+			dependencies: [
+				"16E1B029FDBC8EA7"
+				"0213E4D2C8EA61D0"
+				"1F0C616E660A838C"
+			]
+			description: ["制取三氧化硫，然后和三氧化硫和水蒸气灌注获得硫酸。"]
+			id: "4800081B66FA2E9E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7C18E20416901917"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69951DF3DA316D9D"
+				item: "mekanism:chemical_infuser"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 11.7d
+		}
+		{
+			dependencies: ["46D940C85C39BA62"]
+			id: "4CAB98A7793982E1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3D063D0EA34C67A0"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "03EA71D8E42844BD"
+				item: "mekanism:rotary_condensentrator"
+				type: "item"
+			}]
+			x: -11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4800081B66FA2E9E"]
+			description: ["硫酸和氟一起制取氢氟酸，再在化学灌注器中用氢氟酸和氧化铀制取六氟化铀。"]
+			id: "6C27213046BF458C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B9ABAF417D97B9A"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "39905CCD877E402D"
+				item: "mekanism:chemical_dissolution_chamber"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 13.2d
+		}
+		{
+			dependencies: ["25E021ADCFC780D0"]
+			description: ["以防万一！"]
+			id: "667F53AB9E111F60"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D187C954EB6384D"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [
+				{
+					id: "67568A09083F5DFC"
+					item: "mekanism:hazmat_mask"
+					type: "item"
+				}
+				{
+					id: "31359E0B516290C7"
+					item: "mekanism:hazmat_gown"
+					type: "item"
+				}
+				{
+					id: "4524BB3B381B687E"
+					item: "mekanism:hazmat_pants"
+					type: "item"
+				}
+				{
+					id: "2BC7883D63FB79EC"
+					item: "mekanism:hazmat_boots"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 5.199999999999999d
+		}
+		{
+			dependencies: ["25E021ADCFC780D0"]
+			id: "39D2FC7ADC2A71CA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3101502BA7EE604B"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "58E0BA3135EA829E"
+				item: "mekanism:geiger_counter"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 5.199999999999999d
+		}
+		{
+			dependencies: ["25E021ADCFC780D0"]
+			icon: "mekanismgenerators:fission_fuel_assembly"
+			id: "3C3F251DEBF3F7CD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4AB2BF90EDDE7E19"
+					item: "ftbmaterials:uranium_raw_block"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "660A08DFBE500824"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			size: 1.0d
+			tasks: [{
+				id: "024CAEC26B8AB3BB"
+				item: "ftbmaterials:uranium_raw_ore"
+				type: "item"
+			}]
+			title: "产线搭建"
+			x: 0.0d
+			y: 7.199999999999999d
+		}
+		{
+			dependencies: ["6C27213046BF458C"]
+			description: [
+				"裂变燃料产线的最后一步。"
+				""
+				"核废料的处理也需要用到。"
+			]
+			id: "1D2667EF5C875D07"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "424FF0AD17407072"
+					item: "mekanism:isotopic_centrifuge"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6F12C8F8F9B38762"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4C14BF42B508FAC6"
+				item: "mekanism:isotopic_centrifuge"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: [""]
+			id: "23DB8B9170F86DD3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6AB56C6AC314F76B"
+				title: "涡轮发电机"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: ["建议在聚变反应堆之前制作。"]
+			id: "5EAAE346DD87A625"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "56AF2A2C312CC610"
+				title: "感应矩阵"
+				type: "checkmark"
+			}]
+			title: "输导矩阵"
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5EAAE346DD87A625"]
+			description: [
+				"搭建非常简单。"
+				""
+				"输导元件的储电量很高，但不能像能量立方一样便携地进行输入输出，需要放置在输导矩阵中，用输导端口进行输入输出。"
+				""
+				"输导供应器的作用是改变传输速率上限，实际上需求量并不大。"
+			]
+			id: "32B55D610D0E8736"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 10
+					id: "0690E4DF9858AC7C"
+					item: "mekanism:induction_casing"
+					random_bonus: 10
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7D29D2DDD57F21A1"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1053A3A159D0F3DB"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.4d
+			tasks: [
+				{
+					id: "4367041BB797A099"
+					item: "mekanism:induction_casing"
+					type: "item"
+				}
+				{
+					id: "64106B9D08472BC6"
+					item: "mekanism:induction_port"
+					type: "item"
+				}
+			]
+			title: "输导矩阵搭建"
+			x: 6.3d
+			y: -6.3d
+		}
+		{
+			dependencies: ["5EAAE346DD87A625"]
+			id: "6DA913510BC29867"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3A857ED8D872C2AE"
+					item: "mekanism:basic_induction_cell"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61E63B22E98F4673"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3F09FCA251A106F3"
+				item: "mekanism:basic_induction_cell"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6DA913510BC29867"]
+			id: "5EC33AE47506DCC5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "49C8012C1AF431E0"
+					item: "mekanism:advanced_induction_cell"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "346646D22BD51CA5"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5F7DA37FAAA901D7"
+				item: "mekanism:advanced_induction_cell"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5EC33AE47506DCC5"]
+			id: "088F76D3C928D931"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7CC51BE6C020FA05"
+					item: "mekanism:elite_induction_cell"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "01E570EEAEDB550C"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0412CCFEF24825CD"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "27AD1A0CBFA79760"
+				item: "mekanism:elite_induction_cell"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["088F76D3C928D931"]
+			id: "2DA15AA433F625D8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "376483B25E9D6BE8"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "136E98875D86AFBF"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0DB124C5F457075D"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0F96B5E275530BE7"
+				item: "mekanism:ultimate_induction_cell"
+				type: "item"
+			}]
+			x: 7.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4CAB98A7793982E1"]
+			id: "6605D60271CCF8C5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5FC453FC8DA0D493"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0ACFC61C26B49DE5"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6605D60271CCF8C5"]
+			id: "142A63079603059C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "45C59C0A1995D354"
+					item: "mekanism:dust_lithium"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31F91B90852A9101"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "38F962BD95C86E99"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				count: 64L
+				id: "62C55CFB574970AC"
+				item: "mekanism:dust_lithium"
+				type: "item"
+			}]
+			x: -11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3AF1F97C8924AC9C"]
+			id: "46D940C85C39BA62"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5D94D8993EDD6E73"
+					item: {
+						Count: 1
+						id: "immersiveengineering:wooden_barrel"
+						tag: {
+							BlockEntityTag: {
+								ForgeCaps: { }
+								id: "immersiveengineering:woodenbarrel"
+								sideConfig: [I;
+									2
+									1
+								]
+								tank: {
+									Amount: 12000
+									FluidName: "mekanism:lithium"
+								}
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "385C8167C6F9ED7F"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "08ED8DEBE1A3102F"
+				item: "mekanism:lithium_bucket"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EAAE346DD87A625"]
+			id: "28C71792720C7330"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7AE93BCAAB1063FA"
+					item: "mekanism:basic_induction_provider"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "528FF5DD57A21A06"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3F8EAB9D4B446684"
+				item: "mekanism:basic_induction_provider"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["28C71792720C7330"]
+			id: "6C6B64D86C224FD4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "26AF708E3241F5F4"
+					item: "mekanism:advanced_induction_provider"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1A18C023455BDDF8"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "38F18925C40B2D62"
+				item: "mekanism:advanced_induction_provider"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6C6B64D86C224FD4"]
+			id: "4732286FDE05A8B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0D03D94D5B4A2EC8"
+					item: "mekanism:elite_induction_provider"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "09DAD8E81FFB873B"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "40D4EB348AA71CA7"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "33D38F245177DDD5"
+				item: "mekanism:elite_induction_provider"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["4732286FDE05A8B3"]
+			id: "57897BBFD5819100"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "799BBE82448F88D6"
+					item: "mekanism:ultimate_induction_provider"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "59212688CFB60FEA"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "03BE36043C7F67E1"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3E49EB3396D13FC1"
+				item: "mekanism:ultimate_induction_provider"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["25E021ADCFC780D0"]
+			description: ["用尽的核废料导入此桶中，会慢慢耗散，可以多做几个，缓存用终极加压管道即可。"]
+			id: "388EADD72065FECF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "39D5C0C73A72051D"
+					item: "mekanism:ultimate_pressurized_tube"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					count: 3
+					id: "0020851A3D68E1B0"
+					item: "mekanism:radioactive_waste_barrel"
+					random_bonus: 1
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "32FF54763842AB8A"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7319765E7887EEAC"
+				item: "mekanism:radioactive_waste_barrel"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: [
+				"提示：&e聚变堆产生能量的效率十分恐怖！建议先搭建好输导矩阵！&r"
+				""
+				"聚变堆的原料实际上都是从水里面来的，也就是说，原料不会缺，可以一直保持开启状态！"
+				""
+				"聚变堆的端口可以输出热量，用来给蒸馏塔加热。"
+				""
+				"{image:ftbquests:textures/pictures/027.png width:180 height:180 align:center}"
+			]
+			id: "63D281E9C06E2A54"
+			quest_enhance_disable_scroll_paging: false
+			subtitle: "不会爆炸"
+			tasks: [{
+				id: "01378112AFA4C4FD"
+				title: "裂变反应堆"
+				type: "checkmark"
+			}]
+			title: "聚变反应堆"
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["63D281E9C06E2A54"]
+			description: [
+				"聚变反应堆和超临界移相器结构不是完整立方体，但也很好搭建。"
+				""
+				"建议一个面一个面地搭建，从底面开始。"
+				""
+				"聚变堆控制器必须放在顶部中心有一个槽位，用来放置装满燃料的黑体辐射腔，启动反应堆后直接消耗。"
+				""
+				"燃料可以是&e氘，氚一起输入&r或者直接输入&4氘氚燃料（会导致消耗速率不可控，始终维持最大速率，但利用率更高）&r。（详见下方任务）"
+				""
+				"聚变燃料需要的机器在前面你应该都已经使用过，本部分不再赘述。"
+			]
+			id: "16E28405A0B8571B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0DB90D5514D51F4A"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					random_bonus: 3
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79E6D2E041100F2B"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78B36131A5418204"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.3d
+			tasks: [
+				{
+					id: "1015D498EC486983"
+					item: "mekanismgenerators:fusion_reactor_controller"
+					type: "item"
+				}
+				{
+					id: "4B6F83561E8D2C96"
+					item: "mekanismgenerators:fusion_reactor_frame"
+					type: "item"
+				}
+				{
+					id: "6022FD58A2FC10BE"
+					item: "mekanismgenerators:fusion_reactor_port"
+					type: "item"
+				}
+				{
+					id: "1FA1B502559F0DBB"
+					item: "mekanismgenerators:fusion_reactor_logic_adapter"
+					type: "item"
+				}
+				{
+					id: "5868450A4E54FECE"
+					item: "mekanismgenerators:laser_focus_matrix"
+					type: "item"
+				}
+			]
+			title: "聚变搭建"
+			x: 4.550000000000001d
+			y: 5.8500000000000005d
+		}
+		{
+			dependencies: ["1D2667EF5C875D07"]
+			description: [
+				"获取钋。一部分用于制造钋靶丸，另一部分用于制造反物质（超临界移相器）。"
+				""
+				"只能在白天工作，上方不要有完整方块遮挡。"
+			]
+			id: "574671AC8D4198DB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5D5CD80AD8C4A7AC"
+					item: "mekanism:solar_neutron_activator"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "79BA58138F334813"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4D6C85C4C4AE60E1"
+				item: "mekanism:solar_neutron_activator"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+		{
+			dependencies: ["574671AC8D4198DB"]
+			id: "45F59850C3C28A69"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "5ABBCAA7C86127B9"
+					item: "mekanism:pellet_polonium"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "20E4EDBF915E89EB"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "411707A23C3260EF"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "75F18F97338848A4"
+				item: "mekanism:pellet_polonium"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["1D2667EF5C875D07"]
+			id: "6815797F9D63D5ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "64D5F0888C1CA039"
+					item: "mekanism:pellet_plutonium"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "5D7D15B1CAC52C57"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1F0D9F4C9D291630"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "52344D477C3E08BB"
+				item: "mekanism:pellet_plutonium"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 14.7d
+		}
+		{
+			dependencies: ["34423CB64E5CDC40"]
+			description: ["用任务屏障提交此类任务，任务屏障可以用任意管道输入。"]
+			id: "217D99438FE49688"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7745909BE8735AF2"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0C4C60416009AA51"
+				max_input: 1000L
+				type: "forge_energy"
+				value: 10000000L
+			}]
+			title: "小试牛刀"
+			x: -4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["63D281E9C06E2A54"]
+			description: ["&4激光的破坏性极强，请注意使用安全！&r（&m小心基地被破坏&r）"]
+			id: "0774EAE59AFF4DB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "079FC8B02406FB5B"
+					item: "mekanism:laser"
+					random_bonus: 2
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "277E2B0E1D10E566"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6FE7FA7AE7EDCE5A"
+				item: "mekanism:laser"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["63D281E9C06E2A54"]
+			description: [
+				"可以接收激光储存能量（调整为接收红石信号激活），收到红石信号后可将能量全部释放出。"
+				""
+				"聚变堆侧面中心放一个激光聚焦矩阵，聚变堆用激光增幅器充能，启动需要1GJ（&4400MFE&r，思索中的数据错误）。"
+			]
+			id: "0B701960435BC4ED"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "74E1F42AFB3C54DA"
+					item: "fluxnetworks:flux_point"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "790307569B9E2C24"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "077C77100E61E105"
+				item: "mekanism:laser_amplifier"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["0B701960435BC4ED"]
+			description: [
+				"用于给激光转向，红色口是激光射出的方向，可以用配置器调整方向。"
+				""
+				"激光破坏的方块会储存在激光牵引光束中（&m这还是中文吗&r）。"
+			]
+			id: "614FF1D074B3D4DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "64A9784F8F72D12D"
+					item: "mekanism:laser_tractor_beam"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2C666CB686BB47F5"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "73B7CFAFF29DA3B8"
+				item: "mekanism:laser_tractor_beam"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["16E28405A0B8571B"]
+			id: "5D4B6A5085B00A5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "68ACAE43B263E866"
+				table_id: 4843515639233348106L
+				type: "random"
+			}]
+			tasks: [{
+				id: "24DF83AB7EA1B39F"
+				max_input: 1000L
+				type: "forge_energy"
+				value: 200000000L
+			}]
+			title: "不成问题"
+			x: 4.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			description: [
+				"超临界移相器需要消耗大量能量，建议先做好聚变反应堆。"
+				"{image:ftbquests:textures/pictures/034.png width:150 height:150 align:center}"
+			]
+			id: "0479838D786BB3CA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "15AF9337D124C651"
+				title: "超临界移相器"
+				type: "checkmark"
+			}]
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0479838D786BB3CA"
+				"430944735FAA7724"
+			]
+			description: [
+				"超临界移相器作为终局结构，其建造成本十分高昂，功能也十分强大！外壁建议使用结构玻璃！"
+				""
+				"结构是一个7×7×7范围的球形，类似于聚变反应堆。"
+				""
+				"{image:ftbquests:textures/pictures/030.png width:180 height:180 align:center}"
+			]
+			id: "085CE5AB175DBFAE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "0E191F66140B4C3D"
+					item: "mekanism:sps_casing"
+					random_bonus: 16
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "500433625E264D3D"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "37F634FDDA5542BD"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			size: 1.4d
+			tasks: [
+				{
+					id: "65E1D3479A14FD67"
+					item: "mekanism:sps_port"
+					type: "item"
+				}
+				{
+					id: "5F9D5B455B9C28D9"
+					item: "mekanism:sps_casing"
+					type: "item"
+				}
+			]
+			title: "超临界搭建"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0479838D786BB3CA"]
+			description: ["放置在内部，贴着端口，输入能量（建议直接用最高级的线缆，或者其他快速传输能量的方式）。"]
+			id: "430944735FAA7724"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "78EC344C89A780C4"
+					item: "mekanism:supercharged_coil"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "11EF48FF0F0D2E4C"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5A42A2696BA59720"
+				item: "mekanism:supercharged_coil"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"085CE5AB175DBFAE"
+				"0479838D786BB3CA"
+			]
+			description: ["不妨试试自动化。"]
+			id: "51847A74C46BDF72"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0ADB1CA80D3AC10A"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "61C54BBBDB52ABC4"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6BCFA30D6A28330C"
+				item: "mekanism:pellet_antimatter"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"51847A74C46BDF72"
+				"430944735FAA7724"
+			]
+			description: [
+				"至此，Mek主线部分基本结束。"
+				""
+				"感谢@Traveler7274对通用机械章节提供的部分任务设计与文本。"
+			]
+			id: "5EBD02BA604CA2A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "15546E88CF292A44"
+					item: "mekanism:antiprotonic_nucleosynthesizer"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "358A3B6D5DBB1C43"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					id: "04DCA960832E8533"
+					item: {
+						Count: 1
+						id: "minecraft:player_head"
+						tag: {
+							SkullOwner: {
+								Id: [I;
+									-382462120
+									-691255608
+									-1513876389
+									256994932
+								]
+								Name: "Traveler7274"
+								Properties: {
+									textures: [{
+										Signature: "VGWdpvSin+Ua37BvDkIA9qbbwYZ2pA3Pt8zCpkGXZzu+Qgpu5toNkVxP8Bru83CZ8aoKKpV/LFPrRw0PYaP/YUX8pMAYSLtrAAtbg2dhskLK8Yqj1DWsxxlN7TfunwAeXQ3055ckVFodJ0yh8gkiWggM+QUmosn/pQwc7sdmCeatAuMJyVoMMW9CfF/h3NiOEBP6d6eFXbCWEZlaaX+JF4aslJuJKWcavVJSOLHJKyhovWetj7mxYopYVC1QYEiqxwnMQgeJkOXci6Y/JHUtlnD2QbvVEkCQeD9nTNmwc6dhtEiXEvFrOH92i/7H3Llb80WDzV8UVqQloKtZZ9qy5646W8Tr6RCpx3pG235p7FwxIdJKNM9HjuBHphBvHscMgCmAzeC8Y7LUgOV4WdjbtlSe0EN+6fKI9vjM3di/N4JU1QI2DxQG9/b/+zGYLLdM99RSwyRRTEjXILnwpB/L3ycDS3b+aOMV5FWH7OXljXE3Zr24kf6h7u10IGwxsj8ywy1ogmjjYi3yBfFKnFkcZwmFC17L9h+4MI3he1tRp2fsYwmJJeXVbvcsIAq4gehuvFSpKXwPuQhBn1FjytkY6kwl33eJHfj6/5VtaTRFf37H3llj+Bnk14rzEY2G1syEPGRqGtDlA1/2K6k76OvDoGnEhPtkt4zelFdIsXHl9xA="
+										Value: "ewogICJ0aW1lc3RhbXAiIDogMTc4MjgxMTE1MjcxMywKICAicHJvZmlsZUlkIiA6ICJlOTM0MTc1OGQ2Y2M0NmM4YTVjNDE0NWIwZjUxNmU3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJUcmF2ZWxlcjcyNzQiLAogICJzaWduYXR1cmVSZXF1aXJlZCIgOiB0cnVlLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmY5OTViYjZhNjdhMjkyYzRhZTI4OWU3MDlhMjFjMTgyMzk1N2E2ZDMyNWFkNzc2Njg0YjAyNzM5MzAwYzc2MCIKICAgIH0sCiAgICAiQ0FQRSIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMmM1Nzk5NjhjNjRjMTcxOTc0MGZkOGMyYTQ1MTQ2MTg3OWIyMzgwMDI1NzRmY2U0OGY3ZDFhN2MzNmExYzdkNCIKICAgIH0KICB9Cn0="
+									}]
+								}
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58683D0CCB1831F0"
+				item: "mekanism:antiprotonic_nucleosynthesizer"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["22A1C5257F97799D"]
+			id: "1A8B27D89752110C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4A42F5B0368393C3"
+				title: "动态储罐"
+				type: "checkmark"
+			}]
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1A8B27D89752110C"]
+			description: [
+				"搭建只会用到动态储罐，动态储罐阀门，结构玻璃这三种方块，十分简单。"
+				""
+				"可以存放流体或者化学品。"
+			]
+			id: "270A6D80866A7AF7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "4B445CFAE3736071"
+				item: "mekanism:dynamic_tank"
+				random_bonus: 32
+				type: "item"
+			}]
+			size: 1.4d
+			tasks: [
+				{
+					id: "208C68AF0D58441D"
+					item: "mekanism:dynamic_tank"
+					type: "item"
+				}
+				{
+					id: "09E5C788919BB4F5"
+					item: "mekanism:dynamic_valve"
+					type: "item"
+				}
+			]
+			x: -6.3d
+			y: -6.3d
+		}
+		{
+			dependencies: [
+				"142A63079603059C"
+				"217D99438FE49688"
+				"5D4B6A5085B00A5E"
+				"57897BBFD5819100"
+				"2DA15AA433F625D8"
+				"5EBD02BA604CA2A6"
+				"45F59850C3C28A69"
+			]
+			description: [""]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "mekanism:robit"
+						ContentLocked: 1b
+						ContentType: "ENTITY"
+						CustomName: "通用机械奖杯"
+						DisplayScale: 1.0f
+						DisplayY: 0.0f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "5C7013B4DDD098BB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "460805BDCBBFF097"
+					item: {
+						Count: 1
+						id: "odventure_core:trophy_base"
+						tag: {
+							BlockEntityTag: {
+								ContentId: "mekanism:robit"
+								ContentLocked: 1b
+								ContentType: "ENTITY"
+								CustomName: "通用机械奖杯"
+								DisplayScale: 1.0f
+								DisplayY: 0.0f
+								DisplayYaw: 0.0f
+								NameLocked: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 64
+					id: "239D470BC57C92D1"
+					item: "mekanism:pellet_plutonium"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "7812F51CA6592B44"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4CF219289B19216E"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+				{
+					count: 512
+					id: "2E935121954BFE77"
+					item: "mekanism:alloy_infused"
+					type: "item"
+				}
+				{
+					count: 256
+					id: "3A1B12F29AC406CC"
+					item: "mekanism:alloy_reinforced"
+					type: "item"
+				}
+				{
+					count: 128
+					id: "413E9D7F5214A0FD"
+					item: "mekanism:alloy_atomic"
+					type: "item"
+				}
+			]
+			shape: "rsquare"
+			size: 2.2d
+			tasks: [
+				{
+					count: 2L
+					id: "437918C7896FCA65"
+					item: "mekanism:ultimate_induction_cell"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "4E76E0C5979028DF"
+					item: "mekanism:pellet_plutonium"
+					type: "item"
+				}
+				{
+					count: 128L
+					id: "7BFD948B5F405867"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "47D243AF673A6640"
+					item: "mekanism:ultimate_induction_provider"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "346CE10F730137E6"
+					item: { Count: 4, id: "mekanism:pellet_antimatter" }
+					type: "item"
+				}
+			]
+			title: "通用机械-终章"
+			x: 0.0d
+			y: -4.8999999999999995d
+		}
+		{
+			dependencies: ["45F59850C3C28A69"]
+			description: ["这部分比较简单，但造价昂贵且不像AE2，RS那样实用，本整合包不作介绍，可以自行研究。"]
+			id: "62B59FC803A01018"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "51D3CBFFBC06A07D"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2DFCC2FCADA2D08C"
+					item: "mekanism:qio_exporter"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "552697F661A8C223"
+					item: "mekanism:qio_importer"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "1D42A1B485AF2C47"
+					item: "mekanism:qio_redstone_adapter"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6B4C3048E934940A"
+					item: "mekanism:pellet_polonium"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "672FFACC23B8BDCB"
+					item: "mekanism:qio_drive_array"
+					type: "item"
+				}
+				{
+					id: "3560CAF2917938B1"
+					item: "mekanism:qio_dashboard"
+					type: "item"
+				}
+				{
+					id: "2E57738C2E00A9BA"
+					item: "mekanism:qio_exporter"
+					type: "item"
+				}
+				{
+					id: "59056DA2AE60E1A7"
+					item: "mekanism:qio_importer"
+					type: "item"
+				}
+				{
+					id: "7E49D6A6F4E30A70"
+					item: "mekanism:qio_importer"
+					type: "item"
+				}
+				{
+					id: "23E88C3AE2EBF029"
+					item: "mekanism:qio_redstone_adapter"
+					type: "item"
+				}
+				{
+					id: "235BFBD63F1D6E84"
+					item: "mekanism:portable_qio_dashboard"
+					type: "item"
+				}
+				{
+					id: "1D5C5424991F7710"
+					item: "mekanism:qio_drive_base"
+					type: "item"
+				}
+			]
+			title: "QIO"
+			x: -1.0d
+			y: 19.5d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "2401BF07068D0B50"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "081882015E0A04EC"
+					item: "mekanism:qio_drive_supermassive"
+					type: "item"
+				}
+				{
+					id: "4E0D5198221B210B"
+					item: "mekanism:pellet_antimatter"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "4AFEB8F7B3158392"
+				item: "mekanism:qio_drive_supermassive"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["45F59850C3C28A69"]
+			description: ["为Mekasuit/Meka工具添加各种插件。"]
+			id: "0C1EC58028EA6898"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "112EC94263724E78"
+				item: "mekanism:module_base"
+				type: "item"
+			}]
+			tasks: [{
+				id: "582BA544CE8792CD"
+				item: "mekanism:modification_station"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 19.5d
+		}
+	]
+	title: "通用机械-多方块"
+}

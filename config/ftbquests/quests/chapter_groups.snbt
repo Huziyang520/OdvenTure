@@ -1,0 +1,12 @@
+{
+	chapter_groups: [
+		{ id: "4B05D5601FDC9CC7", title: "冒险" }
+		{ id: "1FA69F45C281D6B9", title: "存储与物流" }
+		{ id: "76B95BB4AD390DF2", title: "BOSS挑战" }
+		{ id: "51C27C0EEAAF1774", title: "工具与装备" }
+		{ id: "4AB9DAC75B91EA44", title: "资源" }
+		{ id: "13C1AACD3766AB8A", title: "科技" }
+		{ id: "20D7E60231D2D40F", title: "魔法" }
+		{ id: "66EAA9D54FB968A2", title: "支线" }
+	]
+}

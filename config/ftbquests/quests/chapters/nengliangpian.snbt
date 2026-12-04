@@ -1,0 +1,900 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "nengliangpian"
+	group: "13C1AACD3766AB8A"
+	icon: "mekanismgenerators:gas_burning_generator"
+	id: "0C5D534F144EF8B3"
+	images: [
+		{
+			alpha: 150
+			height: 3.0d
+			image: "ironfurnaces:block/iron_furnace_front_on_smoke"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 15.0d
+			y: -0.5d
+		}
+		{
+			height: 6.3d
+			image: "fluxnetworks:item/flux_core"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 6.3d
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "mekanismgenerators:item/solar_panel"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			height: 7.0d
+			image: "ftbquests:textures/pictures/012.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 7.0d
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			height: 3.0d
+			image: "ftbquests:textures/pictures/011.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 8.817857142857129d
+			y: 3.0523809523809504d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [{
+		id: "3DFA7D6242A0F891"
+		linked_quest: "6516089587A43FC9"
+		x: 6.5d
+		y: 4.5d
+	}]
+	quests: [
+		{
+			description: [
+				"Forge能量（Forge Energy）简称FE。"
+				""
+				"t表示游戏刻，1t=0.05s（1红时刻为0.1s，不要弄混）。"
+				""
+				"su，应力（机械动力），系统消耗应力应不大于应力产出。"
+				""
+				"RPM，每分钟转速（机械动力），它决定了机器工作的快慢。"
+			]
+			id: "41B384379FA67034"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "61938056D782A21D"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "227B4BE3F0B023BE"
+				title: "能量篇"
+				type: "checkmark"
+			}]
+			title: "能量篇"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"642F5E4C4F1C7640"
+				"132EFF1281CD37D0"
+			]
+			description: [
+				"有孔的一面连接风车或者水车，其他面输出能量。"
+				""
+				"这种发电机效率低下，但没有任何消耗，可以选择堆量。"
+			]
+			id: "3EF00075CBE65DD9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "03E399137F9A13E6"
+				item: "immersiveengineering:dynamo"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "30045E2C6D39DCEE"
+				item: "immersiveengineering:dynamo"
+				type: "item"
+			}]
+			x: 1.195068027210901d
+			y: -5.29455782312926d
+		}
+		{
+			dependencies: ["41B384379FA67034"]
+			id: "132EFF1281CD37D0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4F207BF840CFEF0C"
+				title: "百级发电"
+				type: "checkmark"
+			}]
+			title: "百以内发电"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3EF00075CBE65DD9"]
+			description: [
+				"需要保证风车不被方块阻挡。"
+				""
+				"风车帆需对着风车中心右键安防。"
+			]
+			hide_dependency_lines: true
+			id: "582C5724EB8CA2F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16818186ACCAB935"
+				item: "immersiveengineering:windmill_sail"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "6FD88B0E21E35BCB"
+				item: "immersiveengineering:windmill"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3EF00075CBE65DD9"]
+			description: [
+				"建议直接放三排水车，连接动能发电机。"
+				""
+				"需要三排水流自上而下流。"
+			]
+			hide_dependency_lines: true
+			id: "3D1E871B5CB36FF8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5325E83FD9CA44AE"
+				item: "immersiveengineering:watermill"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "358C0E503F0E5E15"
+				item: "immersiveengineering:watermill"
+				type: "item"
+			}]
+			x: 0.5379251700680356d
+			y: -5.694557823129259d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			description: [
+				"利用发电机任意两边的方块/液体温差（温差很小也可以）进行发电，从任意非发电面输出电能。"
+				""
+				"例如，一面放水，一面放岩浆块，可以产出15FE/t。"
+				""
+				"这种发电机效率低下，但没有任何消耗，可以选择堆量。"
+			]
+			id: "2D4E54101435DB94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4AEB47826379FC37"
+				item: "minecraft:ice"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "6146F83EEF153302"
+				item: "immersiveengineering:thermoelectric_generator"
+				type: "item"
+			}]
+			x: -1.3477891156462505d
+			y: -4.8374149659864045d
+		}
+		{
+			dependencies: ["41B384379FA67034"]
+			id: "7D9E90C9017BB55A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63A8435ADF525A8B"
+				title: "千级发电"
+				type: "checkmark"
+			}]
+			title: "百级发电"
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			id: "6E79F197B648771C"
+			quest_enhance_disable_scroll_paging: false
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "17F7E0388CE31654"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			x: -1.9500000000000002d
+			y: -5.2d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			description: ["热力系列的能源炉都可以通过升级改变效率。"]
+			id: "4A4C01DB4B501842"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5EC204D1E217BA8B"
+				item: "minecraft:coal_block"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.3d
+			tasks: [{
+				id: "40A8E06E9DF547FD"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "thermal:dynamos"
+					}
+				}
+				title: "Any #thermal:dynamos"
+				type: "item"
+			}]
+			title: "热力能源炉"
+			x: -0.7477891156462491d
+			y: -4.55170068027212d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			description: [
+				"燃料发电机。"
+				""
+				"建议使用熔岩。"
+			]
+			id: "6810200D9A8542A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3D6B5AE52CF866A3"
+				item: "minecraft:lava_bucket"
+				type: "item"
+			}]
+			shape: "none"
+			size: 1.2d
+			tasks: [{
+				id: "62B0303A7F6A9C4D"
+				item: "mekanismgenerators:heat_generator"
+				type: "item"
+			}]
+			x: 1.8522108843537524d
+			y: -5.008843537414972d
+		}
+		{
+			dependencies: ["7D9E90C9017BB55A"]
+			description: ["放在较高的地方，发电效率更高。"]
+			id: "273124D98DE9886C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "7E3353AAA156A309"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			tasks: [{
+				id: "52FF73C49084F474"
+				item: "mekanismgenerators:wind_generator"
+				type: "item"
+			}]
+			x: 6.501530612244892d
+			y: -0.32312925170067075d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			id: "0FE8DD980F0E713D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "5C1F416C3249C2A7"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6C378401017E5A67"
+				item: "mekanismgenerators:solar_generator"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"0FE8DD980F0E713D"
+				"7D9E90C9017BB55A"
+			]
+			description: ["效率是普通太阳能发电机的六倍，直接选这个吧。"]
+			id: "56A8A6AA11207A42"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "302B200405A402A8"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					id: "159E3818005A2FDA"
+					item: "mekanismgenerators:advanced_solar_generator"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1CD3DB509A314E91"
+				item: "mekanismgenerators:advanced_solar_generator"
+				type: "item"
+			}]
+			x: 6.445408163265313d
+			y: -2.2159863945578167d
+		}
+		{
+			dependencies: ["41B384379FA67034"]
+			id: "36872C511794447A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5083BA89F83B9D98"
+				title: "万级发电"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["41B384379FA67034"]
+			id: "1A692261A69E0FF0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6132E318F5F7A167"
+				title: "千级发电"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"1A692261A69E0FF0"
+				"10AF7EE6D98A28A3"
+				"5FDFCF6FA2F18BE1"
+			]
+			id: "57F86600B7FDB462"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "380B6003C3609506"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "70C848791EF0BB64"
+				item: "ironfurnaces:netherite_furnace"
+				type: "item"
+			}]
+			x: 8.8d
+			y: 1.6500000000000001d
+		}
+		{
+			dependencies: [
+				"57F86600B7FDB462"
+				"36872C511794447A"
+				"5FDFCF6FA2F18BE1"
+			]
+			description: ["{image:ftbquests:textures/pictures/035.png width:200 height:200 align:center}"]
+			id: "08B2A64C315FCC20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "53F9E355DFE38E46"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "370FB675F4E18865"
+				item: {
+					Count: 1
+					id: "ironfurnaces:million_furnace"
+					tag: {
+						display: {
+							Name: "{\"extra\":[{\"color\":\"light_purple\",\"text\":\"彩\"},{\"color\":\"red\",\"text\":\"虹\"},{\"color\":\"blue\",\"text\":\"熔\"},{\"color\":\"blue\",\"text\":\"炉\"}],\"text\":\"\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 8.8d
+			y: 2.75d
+		}
+		{
+			dependencies: [
+				"7D9E90C9017BB55A"
+				"5FDFCF6FA2F18BE1"
+			]
+			id: "0F9D9298571FA2B7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "56EEA8023D9E8A76"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "464F89163FC658BD"
+				item: "ironfurnaces:diamond_furnace"
+				type: "item"
+			}]
+			x: 8.8d
+			y: -2.75d
+		}
+		{
+			dependencies: [
+				"7D9E90C9017BB55A"
+				"0F9D9298571FA2B7"
+				"5FDFCF6FA2F18BE1"
+			]
+			id: "3292EE41E2B14712"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E033CA853955E68"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "41D8748D981B6E83"
+				item: "ironfurnaces:emerald_furnace"
+				type: "item"
+			}]
+			x: 8.8d
+			y: -0.55d
+		}
+		{
+			dependencies: [
+				"7D9E90C9017BB55A"
+				"3292EE41E2B14712"
+				"5FDFCF6FA2F18BE1"
+			]
+			id: "10AF7EE6D98A28A3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13D90C5CD2A7D864"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "0014AD2ACB0F7DFF"
+				item: "ironfurnaces:obsidian_furnace"
+				type: "item"
+			}]
+			x: 8.8d
+			y: 0.55d
+		}
+		{
+			dependencies: ["54CE70D28530C5AA"]
+			description: ["为熔炉加上发电机升级，消耗燃料发电。"]
+			id: "5FDFCF6FA2F18BE1"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.0d
+			tasks: [{
+				id: "76EE57D6D417D1B4"
+				item: "ironfurnaces:augment_generator"
+				type: "item"
+			}]
+			x: 11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"7D9E90C9017BB55A"
+				"5FDFCF6FA2F18BE1"
+			]
+			id: "25E7E52CA7BFC03A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "74E7C5EF96B42842"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			size: 1.1d
+			tasks: [{
+				id: "38EC4C106A52F6F8"
+				item: "ironfurnaces:crystal_furnace"
+				type: "item"
+			}]
+			x: 8.8d
+			y: -1.6500000000000001d
+		}
+		{
+			dependencies: ["5FDFCF6FA2F18BE1"]
+			id: "664F5DE309B60D8F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B96A0D9D02263E4"
+				table_id: 4604261169600016727L
+				type: "random"
+			}]
+			tasks: [{
+				id: "238D9F3B9AA3AC1C"
+				item: "ironfurnaces:iron_furnace"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["5FDFCF6FA2F18BE1"]
+			id: "3C1037D85FDC8AD6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "431D86F58EA93AD8"
+				table_id: 4604261169600016727L
+				type: "random"
+			}]
+			tasks: [{
+				id: "09CA15AE8F700D9B"
+				item: "ironfurnaces:silver_furnace"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5FDFCF6FA2F18BE1"]
+			id: "0A2C8BDDC61079CB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1F2666A7CC90EBEC"
+				table_id: 4604261169600016727L
+				type: "random"
+			}]
+			tasks: [{
+				id: "32140F369C86DE7A"
+				item: "ironfurnaces:copper_furnace"
+				type: "item"
+			}]
+			x: 13.5d
+			y: -2.0d
+		}
+		{
+			description: ["用电力代替熔炼。"]
+			id: "30355FD875D70B68"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55267565482E85E1"
+				item: "ironfurnaces:augment_factory"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -0.5d
+		}
+		{
+			id: "684990E631A67AC2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "63CCAAC35D1BCDED"
+				item: "ironfurnaces:heater"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -2.0d
+		}
+		{
+			id: "768EE06FCE11336A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "228CD6F5FD0F4DC7"
+				item: "ironfurnaces:item_heater"
+				type: "item"
+			}]
+			x: 16.5d
+			y: 1.0d
+		}
+		{
+			id: "502DAF68FDDB632B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A8E346ABDEBC1D3"
+				item: "ironfurnaces:augment_speed"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			id: "29B36EE5F34B67ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28141B8B79A06CBE"
+				item: "ironfurnaces:augment_fuel"
+				type: "item"
+			}]
+			x: 15.0d
+			y: -2.0d
+		}
+		{
+			icon: "minecraft:furnace"
+			icon_scale: 1.3d
+			id: "54CE70D28530C5AA"
+			quest_enhance_disable_scroll_paging: false
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				id: "6BB7C680DD24503A"
+				title: "更多熔炉"
+				type: "checkmark"
+			}]
+			x: 11.467517006802716d
+			y: -2.490136054421775d
+		}
+		{
+			dependencies: [
+				"3292EE41E2B14712"
+				"10AF7EE6D98A28A3"
+				"08B2A64C315FCC20"
+				"3C1037D85FDC8AD6"
+				"664F5DE309B60D8F"
+				"57F86600B7FDB462"
+				"0A2C8BDDC61079CB"
+				"0F9D9298571FA2B7"
+				"25E7E52CA7BFC03A"
+				"5FDFCF6FA2F18BE1"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "ironfurnaces:million_furnace"
+						ContentLocked: 1b
+						ContentType: "BLOCK"
+						CustomName: "更多熔炉奖杯"
+						DisplayScale: 1.0f
+						DisplayY: 0.0f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "4B035A6834E4DC14"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "649EA128D6E59F6F"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "ironfurnaces:million_furnace"
+							ContentLocked: 1b
+							ContentType: "BLOCK"
+							CustomName: ""
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 0b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "none"
+			size: 2.0d
+			tasks: [{
+				id: "74D29302EDA43254"
+				title: "更多熔炉-完成"
+				type: "checkmark"
+			}]
+			title: "更多熔炉-终章"
+			x: 15.0d
+			y: -0.6d
+		}
+		{
+			description: ["远距离无限能量传输。"]
+			id: "4D7B574BD9885B4B"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "16CDD86D153FE6E0"
+				title: "通量网络"
+				type: "checkmark"
+			}]
+			title: "通量网络-远程输电"
+			x: -4.477380952380955d
+			y: -2.5081632653061305d
+		}
+		{
+			dependencies: [
+				"7CC8FCCD94273218"
+				"4D7B574BD9885B4B"
+			]
+			description: [
+				"在基岩上方丢红石粉，在这一格的上方放一块黑曜石，左键黑曜石即可。"
+				""
+				"你可以一次性多丢一点红石。"
+			]
+			id: "24D7C1D564619408"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "587B2782F457F3D3"
+				item: "fluxnetworks:flux_dust"
+				type: "item"
+			}]
+			tasks: [{
+				id: "23CDE8E861AC077C"
+				item: "fluxnetworks:flux_dust"
+				type: "item"
+			}]
+			title: "某科学的通量创造"
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			id: "7CC8FCCD94273218"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7212FEAC19CB9644"
+				item: "fluxnetworks:flux_configurator"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24D7C1D564619408"]
+			description: ["创建一个网络频道。"]
+			id: "312D5AFF04C5ACB2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7A82046CA4D57B54"
+				item: "fluxnetworks:flux_controller"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24D7C1D564619408"]
+			description: [
+				"为网络供能，可进行配置。"
+				""
+				"你需要手动选择一下网络。"
+			]
+			id: "6861DAF4339AA04C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0BC9CB8917CDCE71"
+				item: "fluxnetworks:flux_plug"
+				type: "item"
+			}]
+			tasks: [{
+				id: "56E1D4480CB3D98C"
+				item: "fluxnetworks:flux_plug"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["24D7C1D564619408"]
+			description: [
+				"用它来远程供能，连接到用电器或者能量管道/线缆。"
+				""
+				"你需要手动选择网络。"
+			]
+			id: "451DD449C9439099"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "04DCECC093C1A912"
+				item: "fluxnetworks:flux_point"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["24D7C1D564619408"]
+			description: ["暂存一些能量。"]
+			id: "73FD12270F3027F1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F58639907BB449E"
+				item: "fluxnetworks:basic_flux_storage"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			id: "740E748A1D2BD72D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F78E9F9F8887D5A"
+				item: "enderio:energetic_photovoltaic_module"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			id: "605547DDDD7B0E88"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "55626879A6A34221"
+				item: "enderio:pulsating_photovoltaic_module"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["132EFF1281CD37D0"]
+			id: "606F57469883F255"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5AC6B15B6B4EA123"
+				item: "enderio:vibrant_photovoltaic_module"
+				type: "item"
+			}]
+			x: 7.5d
+			y: -4.5d
+		}
+		{
+			id: "6743D994C0292E8C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 7
+				id: "14423D7BED0C9448"
+				item: "minecraft:charcoal"
+				type: "item"
+			}]
+			shape: "none"
+			tasks: [{
+				id: "36F4625CAD30F699"
+				item: "enderio:stirling_generator"
+				type: "item"
+			}]
+			x: -0.0906462585033907d
+			y: -4.151700680272114d
+		}
+	]
+	title: "前期能源"
+}

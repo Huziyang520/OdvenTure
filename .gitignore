@@ -1,0 +1,72 @@
+# =====================================================================
+#  OdvenTure 整合包仓库 —— 白名单模式
+#  只有下面用 ! 显式放行的路径才会被 git 跟踪，其余一律忽略。
+#  也就是说：进仓库的 = 打包整合包时勾选的那批文件/文件夹。
+# =====================================================================
+
+# 先忽略根目录下的一切
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+
+# ---------- 顶层打包文件 ----------
+!/manifest.json
+!/icon.png
+!/options.txt
+!/hmclversion.cfg
+!/patchouli_data.json
+!/enigmatic_persistence.dat
+!/third-party-mods.txt
+
+# ---------- 打包进 overrides 的目录 ----------
+!/config/
+!/defaultconfigs/
+!/kubejs/
+!/fancymenu_data/
+!/resourcepacks/
+!/shaderpacks/
+!/mods_disabled/
+!/moonlight-global-datapacks/
+!/schematics/
+!/thingpacks/
+
+# =====================================================================
+#  显式排除：即使被上面规则间接放行也不入库
+# =====================================================================
+# 含 CurseForge Core API Key，泄露即被盗刷
+/config.json
+
+# 本机工具脚本：含密钥读取逻辑，只在本地用，绝不入库
+/push.ps1
+/push.cmd
+/制作CurseForge整合包.ps1
+/制作CurseForge整合包.cmd
+
+# 本机数据 / 存档 / 缓存 / 日志 / 启动器
+/saves/
+/screenshots/
+/local/
+/xaero/
+/XaeroWaypoints_BACKUP240807/
+/mods/
+/data/
+/patchouli_books/
+/PCL/
+/.vscode/
+/versions/
+/libraries/
+/assets/
+/logs/
+/crash-reports/
+/backups/
+
+# 输出产物 / 临时文件（仅根目录，避免误伤整合包内的正常文件）
+/*.zip
+/*.log
+/*.bak
+/*.tmp
+/*.part
+Thumbs.db
+desktop.ini
+.DS_Store

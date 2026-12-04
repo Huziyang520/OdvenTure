@@ -1,0 +1,879 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chuanshuo"
+	group: "4B05D5601FDC9CC7"
+	icon: "iceandfire:hydra_skull"
+	id: "482B08FC8ED48CA5"
+	images: [
+		{
+			height: 2.0d
+			image: "iceandfire:item/dragonegg_red"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.532142857142858d
+			y: 2.0d
+		}
+		{
+			height: 1.0d
+			image: "jei:textures/jei/atlas/gui/recipe_arrow_filled.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 90.0d
+			width: 1.0d
+			x: 1.5d
+			y: 3.767857142857146d
+		}
+		{
+			height: 2.2d
+			image: "iceandfire:textures/thaumcraft/dragon.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.2d
+			x: 1.5d
+			y: 2.267857142857146d
+		}
+		{
+			height: 2.0d
+			image: "iceandfire:block/dragonforge_fire_brick_grill"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 3.0d
+			y: 7.767857142857146d
+		}
+		{
+			height: 2.0d
+			image: "iceandfire:block/dragonforge_ice_brick_grill"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 5.5d
+			y: 7.767857142857146d
+		}
+		{
+			height: 2.0d
+			image: "iceandfire:block/dragonforge_lightning_brick_grill"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 2.0d
+			x: 8.0d
+			y: 7.767857142857146d
+		}
+		{
+			height: 2.0d
+			image: "ftbquests:textures/pictures/014.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 9.0d
+			x: 5.535714285714278d
+			y: 3.8964285714285793d
+		}
+	]
+	order_index: 2
+	progression_mode: "flexible"
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			id: "606B173CA8129913"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "4BDDAE24973100FC"
+				title: "神话"
+				type: "checkmark"
+			}]
+			title: "冰火神话"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: ["攻击独眼巨人的眼睛会让他失去战斗力，但我不建议你这么做。"]
+			icon: "iceandfire:cyclops_skull"
+			id: "2BA1E09AEC215E50"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "4595ED7F0484718E"
+					table_id: 4878622376325511678L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "136FF211C88C0312"
+					table_id: 3374245587907502173L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:cyclops"
+				id: "141879F41534DDFD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BA1E09AEC215E50"]
+			id: "757852C69FFD0268"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "021AF789059D2849"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "6297E1D80830DDA4"
+				item: {
+					Count: 1
+					id: "iceandfire:cyclops_eye"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: ["在海上行船时，小心海妖的魅惑！建议戴上耳塞。"]
+			hide_dependency_lines: true
+			icon: "iceandfire:siren_tear"
+			id: "7945A93F406DD826"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6CFD1F46A7570BEA"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:siren"
+				id: "2FE3117AA7ACD067"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7945A93F406DD826"]
+			id: "0336F3DA31354385"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "000A786B6F1C6950"
+				item: {
+					Count: 1
+					id: "iceandfire:siren_flute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: [
+				"&4“用燃烧的树枝灼烧断颈，封住伤口阻止再生”"
+				"&r"
+				"你可能需要火焰附加或者火矢魔咒。。。"
+			]
+			icon: "iceandfire:hydra_skull"
+			id: "6564ADB097CF677D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "45849F5AABFB437D"
+					table_id: 4878622376325511678L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "229DF29756C65EDD"
+					table_id: 3374245587907502173L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:hydra"
+				id: "674AC7B34E7C79FA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6564ADB097CF677D"]
+			id: "08A17CDCA735364B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "372F15792C61D04D"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "1307E966FD85FC26"
+				item: "iceandfire:hydra_heart"
+				type: "item"
+			}]
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: ["可以拴住更加强大的生物。"]
+			id: "0E32BC3241673D67"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6333216F1F728500"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			tasks: [{
+				id: "7AA04E16CD8C5990"
+				item: "iceandfire:chain"
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: ["&4美杜莎&r是希腊神话中著名的蛇发女妖，凡直视她双眼者皆会瞬间石化。她原是雅典娜神庙中的美丽祭司，因被海神波塞冬玷污而遭雅典娜诅咒，最终被英雄珀耳修斯斩首。"]
+			disable_toast: true
+			icon: {
+				Count: 1
+				id: "iceandfire:gorgon_head"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "01109170DB7D25B6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "03CD097A8CD2956C"
+					table_id: 4878622376325511678L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "496FEED4B6CBBF9B"
+					table_id: 3374245587907502173L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:gorgon"
+				id: "1AC783E280377E13"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01109170DB7D25B6"]
+			id: "015AEC1EB929B2DC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "415BE882CC708964"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "404A5A7B06CC7CFC"
+				item: {
+					Count: 1
+					id: "iceandfire:gorgon_head"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["606B173CA8129913"]
+			id: "122CB50C480B8469"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2BA30517B454455C"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "251E0F7047DC9E41"
+				title: "传奇的土地。。。"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			id: "6278F1A9195B80B9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "43114BCE2A31EF3D"
+				item: {
+					Count: 1
+					id: "iceandfire:earplugs"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 9.5d
+			y: 1.0d
+		}
+		{
+			id: "743D5D4AD5A73FE7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B65F648F683898D"
+				item: {
+					Count: 1
+					id: "iceandfire:blindfold"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: ["在手稿誊写桌上花费一定数量的手稿学习词条。"]
+			id: "24D8DA6D9FFE7F22"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5345803A26239007"
+				item: "iceandfire:manuscript"
+				type: "item"
+			}]
+			tasks: [{
+				id: "517EAC4F38775943"
+				item: "iceandfire:bestiary"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			hide_dependency_lines: true
+			icon: "iceandfire:deathworm_chitin_yellow"
+			id: "24AA71CB1FEF216C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4FF1E9E30563A9FF"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "iceandfire:deathworm"
+				id: "738BD27DEE1D09D2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["24AA71CB1FEF216C"]
+			id: "3862781AE5887E08"
+			quest_enhance_disable_scroll_paging: false
+			shape: "diamond"
+			tasks: [{
+				id: "335E0012BF4C49A1"
+				item: {
+					Count: 1
+					id: "iceandfire:deathworm_gauntlet_yellow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 11.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["122CB50C480B8469"]
+			description: [
+				"抄书吏的工作方块。"
+				""
+				"可以买到很多手稿。"
+			]
+			id: "530C4D5EAAAB4A20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "02131C035B8CC0E2"
+				item: "iceandfire:manuscript"
+				type: "item"
+			}]
+			tasks: [{
+				id: "48D4E264D08B6FF2"
+				item: "iceandfire:lectern"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["15E4827CBC3456D1"]
+			hide_dependency_lines: true
+			icon: "iceandfire:dragonforge_fire_core"
+			id: "60DD3FE3BBBD19A1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "06BCF83023ECC9B5"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:fire_dragon"
+				id: "66883F96D871BA6E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 4.767857142857146d
+		}
+		{
+			dependencies: ["15E4827CBC3456D1"]
+			hide_dependency_lines: true
+			icon: "iceandfire:dragonforge_ice_core"
+			id: "7549F7FDC3BBD725"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0622BAE556A179DF"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:ice_dragon"
+				id: "442E7B80E9903993"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.5d
+			y: 4.767857142857146d
+		}
+		{
+			dependencies: ["15E4827CBC3456D1"]
+			hide_dependency_lines: true
+			icon: "iceandfire:dragonforge_lightning_core"
+			id: "48381CD0FD3298F6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "148ECFA1505171F0"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "pentagon"
+			tasks: [{
+				entity: "iceandfire:lightning_dragon"
+				id: "4382714085C16176"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 4.767857142857146d
+		}
+		{
+			dependencies: ["606B173CA8129913"]
+			description: [
+				"击杀龙获得龙骨，龙鳞（空手右键剥皮），龙血（玻璃瓶右键）。"
+				""
+				"只有地底的四级、五级龙才会掉落龙蛋。"
+				""
+				"用世界地图可以快速寻找地下龙巢，试试调整洞穴模式的层数。"
+				""
+				"关于龙息锻炉的知识，请查看异兽手记。"
+			]
+			hide_dependency_lines: true
+			id: "15E4827CBC3456D1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1B9154F6EA792D50"
+				title: "龙骑士"
+				type: "checkmark"
+			}]
+			x: 1.5d
+			y: 4.767857142857146d
+		}
+		{
+			dependencies: ["15E4827CBC3456D1"]
+			id: "371713EEDB692F9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "40EF20EBE93BBFE9"
+				item: {
+					Count: 1
+					id: "iceandfire:bestiary"
+					tag: {
+						Pages: [I;
+							0
+							4
+							24
+							26
+							1
+							20
+							12
+							25
+							9
+							14
+							2
+							15
+							10
+							16
+							22
+							21
+							3
+							8
+							5
+							11
+							13
+							17
+							6
+							19
+							7
+							23
+							18
+						]
+						RepairCost: 0
+						display: {
+							Name: "{\"text\":\"异兽手记-完整版\"}"
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "179F8FC32CBF3399"
+					item: "iceandfire:dragon_flute"
+					type: "item"
+				}
+				{
+					id: "10FE5A98B8BE9D29"
+					item: "iceandfire:dragon_stick"
+					type: "item"
+				}
+				{
+					id: "46723AD2FB7354F4"
+					item: "iceandfire:dragon_horn"
+					type: "item"
+				}
+			]
+			title: "驯龙三件套"
+			x: 1.5d
+			y: 6.267857142857146d
+		}
+		{
+			dependencies: [
+				"60DD3FE3BBBD19A1"
+				"7549F7FDC3BBD725"
+				"48381CD0FD3298F6"
+			]
+			dependency_requirement: "one_completed"
+			description: ["各种龙蛋的孵化方法可查询异兽手记。"]
+			hide_dependency_lines: true
+			icon: "iceandfire:dragon_meal"
+			id: "01E290E8136D5BCE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5408D645A7D30292"
+				item: "iceandfire:dragon_meal"
+				type: "item"
+			}]
+			shape: "circle"
+			tasks: [{
+				id: "565F18826D278807"
+				title: "养龙"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 2.267857142857146d
+		}
+		{
+			dependencies: ["60DD3FE3BBBD19A1"]
+			description: ["这得杀不少龙，先生。"]
+			id: "0D972DAA5906A935"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "2F1A95F9FF2B7815"
+					item: "iceandfire:dragonscales_red"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "7D2DF23BBEBDC576"
+					item: "iceandfire:dragonscales_green"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "191D65B9D0386043"
+					item: "iceandfire:dragonscales_bronze"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6FC7ACE9EA08685E"
+					item: "iceandfire:dragonscales_gray"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "5A731A9C7F0917AE"
+				item: "iceandfire:dragonforge_fire_core_disabled"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.267857142857146d
+		}
+		{
+			dependencies: ["7549F7FDC3BBD725"]
+			id: "21BE9C93E87C3BB1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "1F5D51C231279023"
+					item: "iceandfire:dragonscales_blue"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "6E90618364D1BEC2"
+					item: "iceandfire:dragonscales_white"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "4E0F8E0DF09F3656"
+					item: "iceandfire:dragonscales_sapphire"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "736E20E72506382E"
+					item: "iceandfire:dragonscales_silver"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "74A94B36DE6F2B89"
+				item: "iceandfire:dragonforge_ice_core_disabled"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 6.267857142857146d
+		}
+		{
+			dependencies: ["48381CD0FD3298F6"]
+			id: "211A866AF606125C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "7484DB3FF7D555AB"
+					item: "iceandfire:dragonscales_electric"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3F9564185F559BFD"
+					item: "iceandfire:dragonscales_amythest"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "3EDFD3AFBFFE1604"
+					item: "iceandfire:dragonscales_copper"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "37B7559030E98391"
+					item: "iceandfire:dragonscales_black"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0F06E2519C408B3D"
+					table_id: 4878622376325511678L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			tasks: [{
+				id: "2EA5FC9409702DD0"
+				item: "iceandfire:dragonforge_lightning_core_disabled"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 6.267857142857146d
+		}
+		{
+			dependencies: ["0D972DAA5906A935"]
+			id: "7FFDB436BB57CC84"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "66946C95ABB6A2A1"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "7C3CFAA7E7849D02"
+				item: "iceandfire:dragonsteel_fire_ingot"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.767857142857146d
+		}
+		{
+			dependencies: ["21BE9C93E87C3BB1"]
+			id: "2D064882B1F59262"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4BC8C9EF6186D79B"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "2127590A187E5F2F"
+				item: "iceandfire:dragonsteel_ice_ingot"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.767857142857146d
+		}
+		{
+			dependencies: ["211A866AF606125C"]
+			id: "17EB79DA4BAAD5EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A281AB6EC50D0D7"
+				table_id: 4878622376325511678L
+				type: "random"
+			}]
+			shape: "none"
+			size: 1.5d
+			tasks: [{
+				id: "0B581DAB4DEF41A2"
+				item: "iceandfire:dragonsteel_lightning_ingot"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 7.767857142857146d
+		}
+		{
+			dependencies: [
+				"2D064882B1F59262"
+				"17EB79DA4BAAD5EF"
+				"7FFDB436BB57CC84"
+			]
+			description: ["本来想用龙做奖杯的，但骏鹰更帅。。。"]
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "iceandfire:hippogryph"
+						ContentLocked: 1b
+						ContentType: "ENTITY"
+						CustomName: "冰火奖杯"
+						DisplayScale: 1.0f
+						DisplayY: 0.0f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "03D38B08A1617A57"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5CDED67361A38351"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "iceandfire:hippogryph"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "冰火奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "24590D19ED8AEC69"
+				title: "冰火传说-终章"
+				type: "checkmark"
+			}]
+			x: 5.5d
+			y: 10.267857142857146d
+		}
+	]
+	title: "冰火传说"
+}

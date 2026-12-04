@@ -1,0 +1,474 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "keji-chenjingongcheng-yuanyou"
+	group: "66EAA9D54FB968A2"
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			Parent: {
+				Items: [ ]
+				Size: 4
+			}
+		}
+		id: "immersivepetroleum:speedboat"
+	}
+	id: "2621FF4E17C53EC3"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5C6FA1BB357FB0C0"]
+			id: "643ECE6615B601B3"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "0E88456C8E64D146"
+				title: "沉浸原油"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["643ECE6615B601B3"]
+			description: [
+				"装填鹿弹，右键即可获取探测图。"
+				""
+				"若探测点没有任何可探测流体，探测图可以打开并可以观察附近是否有流体存在; 否则可以直接查看液体相关信息。"
+			]
+			id: "1061861CDD3C4688"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "3154F962D0D90C3D"
+				item: "immersiveengineering:buckshot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "24B504B150405F29"
+				item: "immersivepetroleum:seismic_survey"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1061861CDD3C4688"]
+			description: ["初步开采原油，初步开采后需拆除。"]
+			icon: "immersivepetroleum:derrick"
+			icon_scale: 2.0d
+			id: "5C44F12D33172AA9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "13C0BE00071FE31D"
+				table_id: 915540325058116875L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "1B4A28BFDB7B924C"
+					item: { Count: 8, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "51795E823107BC2E"
+					item: { Count: 2, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "338E23E82216DC35"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 19L
+					id: "17C476AAECCCF02D"
+					item: { Count: 19, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "73731C3D15F22D66"
+					item: { Count: 16, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "4A02F3E3093EA352"
+					item: { Count: 4, id: "immersiveengineering:slab_steel_scaffolding_grate_top" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "33B994B546E0A55E"
+					item: { Count: 9, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "1A89DEBA819FC5D7"
+					type: "checkmark"
+				}
+			]
+			title: "井架"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"68518020864286A1"
+				"643ECE6615B601B3"
+			]
+			id: "743995682AEFB111"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "460EF65D77CBD123"
+				item: {
+					Count: 1
+					id: "enderio:fluid_tank"
+					tag: {
+						BlockEntityTag: {
+							Fluid: {
+								Size: 1
+								Tanks: [{
+									Amount: 16000
+									Capacity: 16000
+									FluidName: "immersiveengineering:concrete"
+									Index: 0
+								}]
+							}
+							ForgeCaps: { }
+							IoConfig: {
+								0: 0b
+								1: 0b
+								2: 0b
+								3: 0b
+								4: 0b
+								5: 0b
+							}
+							Items: {
+								Items: [ ]
+								Size: 4
+							}
+							RedstoneControl: 0
+							id: "enderio:fluid_tank"
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "1ED6CF28556CA9FE"
+				item: "immersiveengineering:concrete_bucket"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5C44F12D33172AA9"]
+			description: ["拆除井架，用抽油机进一步开采原油。"]
+			icon: "immersivepetroleum:pumpjack"
+			id: "0C3F357B19DA5A11"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5222D1556E3CE6DA"
+				table_id: 915540325058116875L
+				type: "random"
+			}]
+			tasks: [
+				{
+					count: 2L
+					id: "52F7898B9003863A"
+					item: { Count: 2, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					id: "292ACC4C4078F219"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "5CF937C5AA07993E"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "06F77D8126FB2F36"
+					item: { Count: 2, id: "immersiveengineering:storage_steel" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "01A3C71B2776A43A"
+					item: { Count: 4, id: "immersiveengineering:sheetmetal_steel" }
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "1005409BFB7986E1"
+					item: { Count: 11, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "3AEFF14695FB7113"
+					item: { Count: 6, id: "immersiveengineering:treated_fence" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "361DB275918F5537"
+					item: { Count: 4, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "4C7ED4A54EF1CB0E"
+					title: "抽油机"
+					type: "checkmark"
+				}
+			]
+			title: "抽油机"
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["643ECE6615B601B3"]
+			description: ["超大的多方快结构，分为好几层。"]
+			icon: "immersivepetroleum:coker_unit"
+			icon_scale: 1.6d
+			id: "440EF456D2DEF622"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "132B415A4D982751"
+					table_id: 915540325058116875L
+					type: "random"
+				}
+				{
+					id: "5BB918D644605909"
+					item: {
+						Count: 1
+						id: "odventure_core:trophy_base"
+						tag: {
+							BlockEntityTag: {
+								ContentId: "immersivepetroleum:coker_unit"
+								ContentLocked: 1b
+								ContentType: "BLOCK"
+								CustomName: "沉浸原油奖杯"
+								DisplayScale: 0.18f
+								DisplayY: 0.0f
+								DisplayYaw: 0.0f
+								NameLocked: 1b
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "？！大大！？"
+			tasks: [
+				{
+					id: "79F61045B7E616AA"
+					item: "immersivepetroleum:coker_unit"
+					type: "item"
+				}
+				{
+					count: 18L
+					id: "2810F54071507F82"
+					item: { Count: 18, id: "immersiveengineering:concrete" }
+					type: "item"
+				}
+				{
+					id: "4E8A7647A61FE435"
+					item: "immersiveengineering:storage_steel"
+					type: "item"
+				}
+				{
+					count: 7L
+					id: "1FF46622EC0C1080"
+					item: { Count: 7, id: "immersiveengineering:light_engineering" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "435B5EC2CFA9AFE1"
+					item: { Count: 4, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "58E4E736266A24C6"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					id: "091B9664F70129CE"
+					item: "immersiveengineering:treated_wood_horizontal"
+					type: "item"
+				}
+				{
+					count: 184L
+					id: "682B8377CE085213"
+					item: "immersiveengineering:sheetmetal_iron"
+					type: "item"
+				}
+				{
+					count: 27L
+					id: "47657AD6DDF1402E"
+					item: { Count: 27, id: "immersiveengineering:concrete_tile" }
+					type: "item"
+				}
+				{
+					count: 29L
+					id: "09C516BD05716212"
+					item: { Count: 29, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "74003B19D52676A1"
+					item: { Count: 16, id: "immersiveengineering:slab_storage_steel" }
+					type: "item"
+				}
+				{
+					count: 193L
+					id: "1A83DBD142D06AD9"
+					item: { Count: 193, id: "immersiveengineering:steel_fence" }
+					type: "item"
+				}
+				{
+					count: 82L
+					id: "08B767973E35F810"
+					item: { Count: 82, id: "immersiveengineering:slab_steel_scaffolding_grate_top" }
+					type: "item"
+				}
+				{
+					count: 51L
+					id: "2960B9024CF284C6"
+					item: { Count: 51, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5C44F12D33172AA9"]
+			id: "5C1BC3CF40570D03"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E6AC05260D6E410"
+				item: "immersivepetroleum:crudeoil_bucket"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["643ECE6615B601B3"]
+			icon: "immersivepetroleum:distillation_tower"
+			icon_scale: 1.6d
+			id: "77EFE7FDC6681463"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					count: 4L
+					id: "4B41724F1BD5EB7C"
+					item: { Count: 4, id: "immersiveengineering:heavy_engineering" }
+					type: "item"
+				}
+				{
+					id: "1399259FB4E9A347"
+					item: "immersiveengineering:rs_engineering"
+					type: "item"
+				}
+				{
+					count: 60L
+					id: "3EB6D81AA32398ED"
+					item: { Count: 60, id: "immersiveengineering:sheetmetal_iron" }
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "1FDC1324CBF3751B"
+					item: { Count: 25, id: "immersiveengineering:steel_scaffolding_standard" }
+					type: "item"
+				}
+				{
+					count: 30L
+					id: "203AAD7F2C8F47E4"
+					item: "immersiveengineering:steel_scaffolding_grate_top"
+					type: "item"
+				}
+				{
+					count: 17L
+					id: "0E619580C2AFD313"
+					item: { Count: 17, id: "immersiveengineering:fluid_pipe" }
+					type: "item"
+				}
+				{
+					id: "495A75386E1B39F1"
+					title: "蒸馏塔"
+					type: "checkmark"
+				}
+			]
+			title: "蒸馏塔"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5C1BC3CF40570D03"
+				"77EFE7FDC6681463"
+			]
+			id: "6BCCBE482BF94399"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 64
+				id: "65945356B59F6940"
+				item: "thermal:bitumen"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2C242629877D1E01"
+				item: "thermal:bitumen"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"6BCCBE482BF94399"
+				"440EF456D2DEF622"
+			]
+			id: "4909C3CAFF4E4B88"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "28D1257484D83ABC"
+				item: "immersivepetroleum:petcoke_block"
+				type: "item"
+			}]
+			tasks: [{
+				id: "30B6EC259238DC35"
+				item: "immersivepetroleum:petcoke"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+	]
+	title: "沉浸工程-原油"
+}

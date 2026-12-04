@@ -1,0 +1,189 @@
+
+["Goety Ladder Necromancers"]
+
+	["Goety Ladder Necromancers"."Void Necromancer"]
+		#XP reward when killed, Default: 500
+		#Range: > 0
+		voidNecromancerXpReward = 500
+
+		["Goety Ladder Necromancers"."Void Necromancer".Summoning]
+			#Maximum number of servants summoned per cast, Default: 4
+			#Range: 1 ~ 16
+			voidNecromancerSummonCountMax = 4
+			#Maximum number of servants a Void Necromancer can have, Default: 12
+			#Range: 1 ~ 64
+			voidNecromancerMaxSummons = 6
+			#Minimum number of servants summoned per cast, Default: 1
+			#Range: 1 ~ 16
+			voidNecromancerSummonCountMin = 1
+
+		["Goety Ladder Necromancers"."Void Necromancer".Radius]
+			#Void Overload shock radius in blocks, Default: 3.0
+			#Range: 0.5 ~ 16.0
+			voidNecromancerOverloadRadius = 3.0
+			#Void Rift radius in blocks, Default: 2.0
+			#Range: 0.5 ~ 16.0
+			voidNecromancerRiftRadius = 2.0
+			#Void Burst radius in blocks, Default: 5.0
+			#Range: 1.0 ~ 32.0
+			voidNecromancerBurstRadius = 5.0
+			#Void Tide (fire counter) radius in blocks, Default: 4.0
+			#Range: 1.0 ~ 16.0
+			voidNecromancerTideRadius = 4.0
+
+		["Goety Ladder Necromancers"."Void Necromancer"."Fire Weakness"]
+			#Fire damage multiplier when on fire (1.75 = 175%), Default: 1.75
+			#Range: 1.0 ~ 5.0
+			voidNecromancerFireDamageMultiplier = 1.5
+			#Fire Resistance duration from Tide ability in sec, Default: 10
+			#Range: 1.0 ~ 60.0
+			voidNecromancerTideFireResistDuration = 10.0
+
+		["Goety Ladder Necromancers"."Void Necromancer".Parameters]
+			#Void Bolt speed multiplier, Default: 1.2
+			#Range: 0.10000000149011612 ~ 5.0
+			voidNecromancerVoidBoltSpeed = 0.5
+			#Additional Void Shocks per phase below 50% HP (each 20% HP), Default: 4
+			#Range: 0 ~ 16
+			voidNecromancerOverloadCountPerPhase = 4
+			#Base number of Void Shocks in Overload, Default: 12
+			#Range: 4 ~ 64
+			voidNecromancerOverloadCount = 12
+			#Base number of bolts in Orbit, Default: 8
+			#Range: 2 ~ 32
+			voidNecromancerOrbitCount = 8
+
+		["Goety Ladder Necromancers"."Void Necromancer".Phases]
+			#Health percentage threshold for Rage phase (50% = 0.5), Default: 0.5
+			#Range: 0.10000000149011612 ~ 0.8999999761581421
+			voidNecromancerRageThreshold = 0.5
+			#Damage bonus received in Rage phase (0.15 = 15%), Default: 0.15
+			#Range: 0.0 ~ 1.0
+			voidNecromancerRageDamageBonus = 0.15000000596046448
+			#Cooldown multiplier in Echo phase (0.5 = half cooldown), Default: 0.5
+			#Range: 0.0 ~ 1.0
+			voidNecromancerEchoCooldownMultiplier = 0.5
+			#Percentage of damage healed back in Echo phase (0.1 = 10%), Default: 0.1
+			#Range: 0.0 ~ 1.0
+			voidNecromancerEchoHealPercent = 0.05000000074505806
+			#Health percentage threshold for Echo phase (20% = 0.2), Default: 0.2
+			#Range: 0.05000000074505806 ~ 0.4000000059604645
+			voidNecromancerEchoThreshold = 0.20000000298023224
+
+		["Goety Ladder Necromancers"."Void Necromancer".Shield]
+			#Additional fire damage reduction when shield is active (0.6 = 40% reduction), Default: 0.6
+			#Range: 0.0 ~ 1.0
+			voidNecromancerShieldFireReduction = 0.6000000238418579
+			#Damage reduction when shield is active (0.4 = 60% reduction), Default: 0.4
+			#Range: 0.0 ~ 0.8999999761581421
+			voidNecromancerShieldDamageReduction = 0.4000000059604645
+
+		["Goety Ladder Necromancers"."Void Necromancer".Attributes]
+			#Void Necromancer knockback resistance, Default: 0.6
+			#Range: 0.0 ~ 1.0
+			voidNecromancerKnockbackResist = 0.6
+			#Void Necromancer follow/aggro range, Default: 32.0
+			#Range: 4.0 ~ 128.0
+			voidNecromancerFollowRange = 32.0
+			#Void Necromancer base max health, Default: 280.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerHealth = 280.0
+			#Void Necromancer movement speed, Default: 0.28
+			#Range: 0.0 ~ 1.0
+			voidNecromancerSpeed = 0.28
+			#Void Necromancer base attack damage, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerAttackDamage = 6.0
+			#Void Necromancer base armor toughness, Default: 2.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidNecromancerToughness = 2.0
+			#Void Necromancer base armor points, Default: 6.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidNecromancerArmor = 6.0
+
+		["Goety Ladder Necromancers"."Void Necromancer"."Level Scaling"]
+			#Damage multiplier per NecroLevel, Default: 0.5
+			#Range: 0.0 ~ 2.0
+			voidNecromancerDamagePerLevel = 0.5
+			#Health multiplier per NecroLevel (0=1.0, 1=1.5, 2=2.0), Default: 0.5
+			#Range: 0.0 ~ 2.0
+			voidNecromancerHealthPerLevel = 0.5
+
+		["Goety Ladder Necromancers"."Void Necromancer".Cooldowns]
+			#Tide (fire counter) cooldown in ticks, Default: 600
+			#Range: > 0
+			voidNecromancerTideCooldown = 600
+			#Void Rift cooldown in ticks, Default: 300
+			#Range: > 0
+			voidNecromancerRiftCooldown = 300
+			#Teleport cooldown in ticks, Default: 120
+			#Range: > 0
+			voidNecromancerTeleportCooldown = 120
+			#Orbit cooldown in ticks, Default: 300
+			#Range: > 0
+			voidNecromancerOrbitCooldown = 300
+			#Void Burst cooldown in ticks, Default: 120
+			#Range: > 0
+			voidNecromancerBurstCooldown = 120
+			#Overload cooldown in ticks, Default: 600
+			#Range: > 0
+			voidNecromancerOverloadCooldown = 600
+			#Shield cooldown in ticks, Default: 700
+			#Range: > 0
+			voidNecromancerShieldCooldown = 700
+			#Shield active duration in ticks, Default: 200
+			#Range: > 0
+			voidNecromancerShieldDuration = 200
+
+		["Goety Ladder Necromancers"."Void Necromancer".Damage]
+			#Void Overload base damage per shock, Default: 8.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerOverloadDamage = 8.0
+			#Void Orbit bolt base damage, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerOrbitDamage = 6.0
+			#Void Rift base damage, Default: 4.0
+			#Range: 0.0 ~ 1.7976931348623157E308
+			voidNecromancerRiftDamage = 4.0
+			#Void Bolt base damage, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerVoidBoltDamage = 4.0
+			#Void Burst base damage, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidNecromancerBurstDamage = 6.0
+
+	["Goety Ladder Necromancers"."Forced Teleport"]
+		#Cooldown after forced teleport in ticks, Default: 20 (1 second)
+		#Range: 5 ~ 100
+		voidNecromancerForcedTeleportCooldown = 20
+		#Chance to teleport when target is within close range (0.2 = 20%), Default: 0.2
+		#Range: 0.0 ~ 1.0
+		voidNecromancerCloseRangeChance = 0.2
+		#Close range distance in blocks to trigger forced teleport, Default: 3.0
+		#Range: 0.5 ~ 10.0
+		voidNecromancerCloseRangeDistance = 3.0
+		#Damage tracking window in ticks (20 = 1 second), Default: 60 (3 seconds)
+		#Range: 20 ~ 200
+		voidNecromancerHighDamageWindow = 60
+		#Minimum teleport distance when forced teleport, Default: 6.0
+		#Range: 2.0 ~ 20.0
+		voidNecromancerForcedTeleportMinDist = 6.0
+		#Percentage of max health taken within window to trigger forced teleport (0.1 = 10%), Default: 0.1
+		#Range: 0.009999999776482582 ~ 1.0
+		voidNecromancerHighDamagePercent = 0.10000000149011612
+		#Maximum teleport distance when forced teleport, Default: 10.0
+		#Range: 2.0 ~ 32.0
+		voidNecromancerForcedTeleportMaxDist = 10.0
+
+	["Goety Ladder Necromancers".Features]
+		#Enable Void Toughness passive - Void Necromancers reduce fire damage that exceeds 10% of max health. Default: true
+		voidNecromancerVoidToughnessEnabled = true
+		#Enable Void Rift (GIFT) ability for Void Necromancers. Default: false
+		voidNecromancerGiftEnabled = false
+		#Enable Fire Weakness mechanic - Void Necromancers take more fire damage when on fire. Default: true
+		voidNecromancerFireWeaknessEnabled = true
+		#Enable forced teleport for Void Necromancer (includes skill triggers). Default: true
+		voidNecromancerForcedTeleportEnabled = true
+		#Enable teleport when Void Necromancer falls into void. Default: true
+		voidNecromancerVoidFallProtectionEnabled = true
+

@@ -1,0 +1,234 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kuangwuziyuan"
+	group: "4AB9DAC75B91EA44"
+	icon: "create:crushing_wheel"
+	id: "22518354CC62A26B"
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [{
+		id: "7EA403A63B681AD7"
+		linked_quest: "6C2E552A4726ED6C"
+		x: 3.5d
+		y: 1.0d
+	}]
+	quests: [
+		{
+			description: ["选择你的方案。"]
+			id: "4FEA84F8FD7FEBE4"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "1E7D78B58CFD8F92"
+				title: "矿石处理"
+				type: "checkmark"
+			}]
+			title: "矿物生产与处理"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FEA84F8FD7FEBE4"]
+			id: "17AF5F173DBB73D9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7EB548159EAFCDA8"
+				title: "2倍"
+				type: "checkmark"
+			}]
+			title: "两倍"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["17AF5F173DBB73D9"]
+			id: "7E03350D63D5666B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "76E877385A33748E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2B8590D8280B88E7"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "365AFB9AF384FC0D"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["4FEA84F8FD7FEBE4"]
+			id: "26A32BE93DF44D6F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "11DAF07FBF9512DE"
+				title: "3倍"
+				type: "checkmark"
+			}]
+			title: "三倍"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"232DBACF31DDC4D1"
+				"26A32BE93DF44D6F"
+			]
+			description: ["三倍矿产线，原矿以此通过提纯，粉碎，富集，熔炼即可。"]
+			id: "0362CBF2B3515CD5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "5B56F40A5FBFC57A"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2DD61D3A46898E90"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "41B9264D4C0F4B69"
+				item: "mekanism:purification_chamber"
+				type: "item"
+			}]
+			title: "三倍矿产线"
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4FEA84F8FD7FEBE4"]
+			id: "0CA28621973ABFCF"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4CF3D4066211D37D"
+				title: "四倍"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0CA28621973ABFCF"
+				"232DBACF31DDC4D1"
+			]
+			description: ["将粗矿压射为四倍数量的矿物碎片，后续处理较为简单，按照JEI来即可，不再赘述。"]
+			id: "3B485445F3151C51"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0CCA5FB3CC4DFAB5"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1CDED8836377D3BF"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "5EEEB7C3B4549A34"
+				item: "mekanism:chemical_injection_chamber"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4FEA84F8FD7FEBE4"]
+			description: [""]
+			id: "1F0C616E660A838C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "31621551D2B6B45A"
+				title: "五倍"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4800081B66FA2E9E"
+				"1F0C616E660A838C"
+			]
+			description: [
+				"请先完成硫酸的产线，详见裂变反应堆部分。"
+				""
+				"可以通过任务窗口左上角的箭头快速跳转。"
+				""
+				"五倍矿带来的增产和新增产线的复杂程度是否匹配需要您自己考虑。"
+			]
+			id: "505C36686F32DD83"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "1B81F1E5FA16F62B"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "17E71A091BED584F"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "7F9DB1C9E9B0E84A"
+				item: "mekanism:chemical_washer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["505C36686F32DD83"]
+			description: ["后续处理较为简单，且与四倍矿产线大部分重合，按照JEI来即可，不再赘述。"]
+			id: "301BA2E46C8855F3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "69C6FEFCBBE93CFD"
+					table_id: 4843515639233348106L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4CDEF53AD571C31E"
+					table_id: 1938333873174218407L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "2AD060607832F9E6"
+				item: "mekanism:chemical_crystallizer"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+	]
+	title: "矿物资源"
+}

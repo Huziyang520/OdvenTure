@@ -1,0 +1,146 @@
+
+[spawn_multipliers]
+
+	[spawn_multipliers.magnetic_caves]
+		#Spawn rate multiplier for Magnetron (magnetic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		magnetron = 1.0
+		#Spawn rate multiplier for Teletor (magnetic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		teletor = 1.0
+		#Spawn rate multiplier for Boundroid (magnetic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		boundroid = 1.0
+		#Spawn rate multiplier for Ferrouslime (magnetic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		ferrouslime = 1.0
+		#Spawn rate multiplier for Notor (magnetic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		notor = 1.0
+
+	[spawn_multipliers.toxic_caves]
+		#Spawn rate multiplier for Gammaroach (toxic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gammaroach = 1.0
+		#Spawn rate multiplier for Brainiac (toxic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		brainiac = 1.0
+		#Spawn rate multiplier for Nucleeper (toxic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		nucleeper = 1.0
+		#Spawn rate multiplier for Raycat (toxic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		raycat = 1.0
+		#Spawn rate multiplier for Radgill (toxic caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		radgill = 1.0
+
+	[spawn_multipliers.primordial_caves]
+		#Spawn rate multiplier for Subterranodon (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		subterranodon = 1.0
+		#Spawn rate multiplier for Vallumraptor (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		vallumraptor = 1.0
+		#Spawn rate multiplier for Grottoceratops (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		grottoceratops = 1.0
+		#Spawn rate multiplier for Tremorsaurus (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		tremorsaurus = 1.0
+		#Spawn rate multiplier for Relicheirus (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		relicheirus = 1.0
+		#Spawn rate multiplier for Atlatitan (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		atlatitan = 1.0
+		#Spawn rate multiplier for Trilocaris (primordial caves). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		trilocaris = 1.0
+
+	[spawn_multipliers.abyssal_chasm]
+		#Spawn rate multiplier for Deep One (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		deep_one = 1.0
+		#Spawn rate multiplier for Deep One Knight (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		deep_one_knight = 1.0
+		#Spawn rate multiplier for Deep One Mage (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		deep_one_mage = 1.0
+		#Spawn rate multiplier for Lanternfish (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		lanternfish = 1.0
+		#Spawn rate multiplier for Hullbreaker (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		hullbreaker = 1.0
+		#Spawn rate multiplier for Tripodfish (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		tripodfish = 1.0
+		#Spawn rate multiplier for Sea Pig (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		sea_pig = 1.0
+		#Spawn rate multiplier for Gossamer Worm (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gossamer_worm = 1.0
+		#Spawn rate multiplier for Mine Guardian (abyssal chasm). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		mine_guardian = 1.0
+
+	[spawn_multipliers.forlorn_hollows]
+		#Spawn rate multiplier for Gloomoth (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gloomoth = 1.0
+		#Spawn rate multiplier for Underzealot (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		underzealot = 1.0
+		#Spawn rate multiplier for Corrodent (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		corrodent = 1.0
+		#Spawn rate multiplier for Vesper (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		vesper = 1.0
+		#Spawn rate multiplier for Watcher (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		watcher = 1.0
+		#Spawn rate multiplier for Forsaken (forlorn hollows). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		forsaken = 1.0
+
+	[spawn_multipliers.candy_cavity]
+		#Spawn rate multiplier for Candicorn (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		candicorn = 1.0
+		#Spawn rate multiplier for Gummy Bear (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gummy_bear = 1.0
+		#Spawn rate multiplier for Caniac (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		caniac = 1.0
+		#Spawn rate multiplier for Gumbeeper (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gumbeeper = 1.0
+		#Spawn rate multiplier for Gum Worm (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gum_worm = 1.0
+		#Spawn rate multiplier for Caramel Cube (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		caramel_cube = 1.0
+		#Spawn rate multiplier for Licowitch (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		licowitch = 1.0
+		#Spawn rate multiplier for Gingerbread Man (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		gingerbread_man = 1.0
+		#Spawn rate multiplier for Sweetish Fish (candy cavity). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		sweetish_fish = 1.0
+
+	[spawn_multipliers.special]
+		#Spawn rate multiplier for Luxtructosaurus (surface boss). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		luxtructosaurus = 1.0
+		#Spawn rate multiplier for Tremorzilla (primordial boss). Default: 1.0
+		#Range: 0.0 ~ 10.0
+		tremorzilla = 1.0
+

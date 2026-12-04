@@ -1,0 +1,20 @@
+
+["Goety Ladder Metals"]
+
+	["Goety Ladder Metals"."Void Metal"]
+		#Void Metal tool durability (how many uses before breaking), Default: 650
+		#Range: > 1
+		voidMetalDurability = 650
+		#Void Metal tool base attack damage, Default: 4.0
+		#Range: 1.0 ~ 100.0
+		voidMetalAttackDamage = 4.0
+		#Void Metal tool enchantability (higher = better enchantments), Default: 22
+		#Range: 1 ~ 100
+		voidMetalEnchantability = 22
+		#Void Metal tool mining level (4 = Netherite level), Default: 4
+		#Range: 0 ~ 10
+		voidMetalMiningLevel = 4
+		#Void Metal tool mining speed, Default: 10.0
+		#Range: 1.0 ~ 100.0
+		voidMetalSpeed = 10.0
+

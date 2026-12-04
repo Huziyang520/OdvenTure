@@ -1,0 +1,12 @@
+
+["Goety Ladder Difficulty"]
+	#Enable Ladder Difficulty system. Default: true
+	#If enabled, bosses can be summoned as Ladder Difficulty through special means.
+	#If disabled, Ladder Difficulty bosses cannot be summoned at all.
+	ladderDifficultyEnabled = true
+	#Force ALL bosses to be Ladder Difficulty regardless of summon method. Default: false
+	#Only effective when LadderDifficultyEnabled is true.
+	#If enabled, every boss spawned will be Ladder Difficulty.
+	#This is a real challenge. If you insist on enabling it, I wish you luck :)
+	ladderDifficultyForceAllBosses = false
+

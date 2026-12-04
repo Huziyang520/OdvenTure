@@ -1,0 +1,476 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "16EC5092663DEC3E"
+	group: "4B05D5601FDC9CC7"
+	icon: "aether:aether_portal_frame"
+	id: "16EC5092663DEC3E"
+	images: [
+		{
+			height: 2.0d
+			image: "aether:textures/gui/title/aether.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 10.0d
+			x: 5.5d
+			y: 0.0d
+		}
+		{
+			height: 1.0d
+			image: "ancient_aether:block/ambrosium_campfire_fire"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: -3.0d
+			y: -3.0d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "30FDA66ED0B96464"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "57C2F1D41298486A"
+				title: "天境之旅"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"0FE76D8675619F02"
+				"30FDA66ED0B96464"
+			]
+			description: [
+				"用荧石搭建一个至少宽两格，高三格的框架，用桶装水激活。"
+				""
+				"天境的物品可以放在天境手册查看信息。"
+				""
+				"用探险家指南针搜索“地牢”。有青铜，黄铜，白银，黄金，铂金五种地牢。"
+				""
+				"注意：天境的饰品必须装在天境饰品栏中。"
+			]
+			icon: "aether:aether_portal_frame"
+			id: "6000DE39370CBF12"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "002B52EECCC48180"
+				item: {
+					Count: 1
+					id: "aether:golden_parachute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				dimension: "aether:the_aether"
+				id: "1C54ABBAE02D9FEB"
+				type: "dimension"
+			}]
+			title: "天境"
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: [
+				"这个BOSS很烦。。。"
+				""
+				"反弹冰球到它身上，然后你才可以对其造成伤害，抓紧时间赶紧输出。"
+				""
+				"用某个来自暮色森林的神器可以很好地对付它。。。"
+			]
+			icon: "umbral_skies:sun_spirit_trophy"
+			id: "36CDC643C84E62EB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4A76ECC11FBB7EC1"
+					item: "aether:skyroot_boat"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6C531C69FC8B1FD0"
+					item: "aether_treasure_reforging:pyral_ingot"
+					type: "item"
+				}
+				{
+					id: "2B306D57E0F3D0E9"
+					item: "aether_treasure_reforging:phoenix_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "aether:sun_spirit"
+				icon: "aether:gold_dungeon_key"
+				id: "65D3FD6B9AFF442E"
+				type: "kill"
+				value: 1L
+			}]
+			x: -6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5A4B2CD7505C1C33"
+				"5D30FC0591243EB9"
+				"36CDC643C84E62EB"
+				"346DBE6C3C2028FC"
+				"447C5F9F9E8D9BD3"
+			]
+			hide_dependency_lines: true
+			icon: {
+				Count: 1
+				id: "odventure_core:trophy_base"
+				tag: {
+					BlockEntityTag: {
+						ContentId: "aether:sun_spirit"
+						ContentLocked: 1b
+						ContentType: "ENTITY"
+						CustomName: "天境奖杯"
+						DisplayScale: 1.0f
+						DisplayY: 0.0f
+						DisplayYaw: 0.0f
+						NameLocked: 1b
+					}
+				}
+			}
+			id: "767EC29FD620FF3A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "32F9D84973BF03E2"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "aether:sun_spirit"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "天境奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "rsquare"
+			size: 1.2d
+			tasks: [{
+				id: "67F3627B3FDD8567"
+				title: "天境终章"
+				type: "checkmark"
+			}]
+			x: -9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: [
+				"青铜地牢分为多层，武神女王可能在任意一层。"
+				""
+				"地牢十分复杂，你可能要先上三楼，才能找到去二楼某个区域的路（举个例子）。"
+				""
+				"跟女武神王战斗时，尽量远离她！"
+				""
+				"冲击和击退其实在某些时候特别好用。。。"
+			]
+			icon: "umbral_skies:valkyrie_queen_trophy"
+			id: "346DBE6C3C2028FC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "2746EBA8B6F5F616"
+					item: "aether_treasure_reforging:valkyrum_ingot"
+					type: "item"
+				}
+				{
+					id: "6C45DE64CC7CFD14"
+					item: "aether_treasure_reforging:valkyrie_upgrade_smithing_template"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "aether:valkyrie_queen"
+				id: "0E332B7BCCA24459"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: ["镐击！"]
+			icon: "umbral_skies:slider_trophy"
+			id: "447C5F9F9E8D9BD3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "4D89D43014C16FD7"
+					item: {
+						Count: 1
+						id: "aether:zanite_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5B181EDDC2360294"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:knockback"
+								lvl: 2s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "24196861A9DDF75F"
+					item: "aether:zanite_block"
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "aether:slider"
+				id: "08BC527F6C4E0C49"
+				type: "kill"
+				value: 1L
+			}]
+			x: -5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: [
+				"你会喜欢追踪弓的。。。"
+				""
+				"探险家指南针搜索Brass Dungeon。"
+			]
+			icon: "deep_aether:brass_dungeon_key"
+			id: "5A4B2CD7505C1C33"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "17172602848F338E"
+				item: {
+					Count: 1
+					id: "minecraft:splash_potion"
+					tag: {
+						Potion: "minecraft:fire_resistance"
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "deep_aether:eots_controller"
+					id: "191E61F1BF91C2AB"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "deep_aether:eots_segment"
+					id: "407D87ACE100F371"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["36CDC643C84E62EB"]
+			id: "5D30FC0591243EB9"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "lost_aether_content:aerwhale_king"
+				icon: "lost_aether_content:platinum_key"
+				id: "05E20CF62A125A27"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["36CDC643C84E62EB"]
+			icon: "aether:aechor_petal"
+			id: "4949A2DA79CEE094"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				entity: "ancient_aether:mutated_aechor_plant"
+				id: "7E629778B84B9D77"
+				type: "kill"
+				value: 1L
+			}]
+			x: -8.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			id: "75199F803B1ADA1F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1D032588369F1AD9"
+				item: "aether:aechor_petal"
+				type: "item"
+			}]
+			tasks: [{
+				advancement: "aether:obtain_egg"
+				criterion: ""
+				id: "09281C8780139998"
+				type: "advancement"
+			}]
+			title: "恐鸟"
+			x: -3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["75199F803B1ADA1F"]
+			id: "14D2196FB5163705"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4335D7F1955C8622"
+				table_id: 4542763558491069150L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0BBCEE241EEE63A9"
+				item: "aether:incubator"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			id: "7A7A8C0D67F7B693"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6EAC06C8DEA2D28B"
+				item: "aether:ambrosium_shard"
+				type: "item"
+			}]
+			tasks: [{
+				id: "142765D8C4FC6DCE"
+				item: "aether:altar"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7A7A8C0D67F7B693"]
+			id: "751B8F42010A9A71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3E0FC25C5EBABF8B"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0815EE7CA2307C22"
+				item: "aether:healing_stone"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: [
+				"现在，马鞍可以制作了。"
+				""
+				"如果你没有更好的赶路方式，可以试试天境的牛或者猪。"
+			]
+			id: "0AE913A7660BF22D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "7A9ADFCD415F6D62"
+				item: "immersiveengineering:ersatz_leather"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A3E3EAD9A4F55EA"
+				item: "minecraft:saddle"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["346DBE6C3C2028FC"]
+			description: ["我有两颗再生之石！！！"]
+			id: "0C1527E37B4D5F07"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "119EB9D719842405"
+				item: "aether:regeneration_stone"
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["36CDC643C84E62EB"]
+			description: ["？！强！？"]
+			id: "05A7E7EAF0D1B80B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "51600D26BCA7B3EF"
+				item: {
+					Count: 1
+					id: "aether:vampire_blade"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6000DE39370CBF12"]
+			description: ["双倍掉落！"]
+			id: "1FDA12F6EE7B368E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "42D15595409EFD0E"
+				item: {
+					Count: 1
+					id: "aether:skyroot_sword"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+	]
+	title: "天境"
+}

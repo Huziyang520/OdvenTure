@@ -1,0 +1,406 @@
+
+["Goety Ladder Spells"]
+
+	["Goety Ladder Spells"."Void Spells"]
+
+		["Goety Ladder Spells"."Void Spells"."Void Blink"]
+			#Void Blink Spell Cost, Default: 12
+			#Range: > 0
+			voidBlinkCost = 12
+			#Minimum teleport distance (Sneak mode), Default: 8
+			#Range: 1 ~ 64
+			voidBlinkMinDistSneak = 8
+			#Buff radius (Normal mode) in blocks, Default: 6
+			#Range: 1 ~ 64
+			voidBlinkNormalBuffRadius = 6
+			#Maximum debuff level applied to target, Default: 2
+			#Range: 0 ~ 10
+			voidBlinkMaxDebuffLevel = 2
+			#Void Blink Spell Cooldown (Normal mode), Default: 60
+			#Range: > 0
+			voidBlinkCoolDown = 60
+			#Minimum teleport distance (Normal mode), Default: 3
+			#Range: 1 ~ 32
+			voidBlinkMinDistNormal = 5
+			#Maximum teleport distance (Normal mode), Default: 8
+			#Range: 1 ~ 32
+			voidBlinkMaxDistNormal = 8
+			#Maximum teleport distance (Sneak mode), Default: 15
+			#Range: 1 ~ 64
+			voidBlinkMaxDistSneak = 15
+			#Buff radius (Sneak mode) in blocks, Default: 12
+			#Range: 1 ~ 64
+			voidBlinkSneakBuffRadius = 12
+			#Buff duration (Normal mode) in ticks, Default: 100
+			#Range: > 0
+			voidBlinkNormalBuffDuration = 100
+			#Cooldown multiplier when sneaking, Default: 5
+			#Range: 1 ~ 100
+			voidBlinkSneakCooldownMultiplier = 5
+			#Buff duration (Sneak mode) in ticks, Default: 300
+			#Range: > 0
+			voidBlinkSneakBuffDuration = 300
+			#Maximum buff level applied to allies, Default: 2
+			#Range: 0 ~ 10
+			voidBlinkMaxBuffLevel = 2
+			#Debuff duration (Normal mode) in ticks, Default: 60
+			#Range: > 0
+			voidBlinkNormalDebuffDuration = 60
+
+		["Goety Ladder Spells"."Void Spells"."Void Totem"]
+			#Base shoot interval of Void Totems in ticks, Default: 100
+			#Range: 5 ~ 6000
+			voidTotemShootInterval = 100
+			#Void Totem Spell Summon Down, Default: 0
+			#Range: 0 ~ 72000
+			voidTotemSummonDown = 0
+			#Void Totem Spell Cost, Default: 64
+			#Range: > 0
+			voidTotemCost = 64
+			#Void Totem Spell Cooldown, Default: 600
+			#Range: > 0
+			voidTotemCoolDown = 600
+			#Base number of Void Totems summoned, Default: 2
+			#Range: 1 ~ 16
+			voidTotemCount = 2
+			#Number of Void Totems a player can have, Default: 6
+			#Range: > 1
+			voidTotemLimit = 6
+			#Time to cast Void Totem Spell, Default: 100
+			#Range: 0 ~ 72000
+			voidTotemDuration = 100
+
+		["Goety Ladder Spells"."Void Spells"."Dragon Breath"]
+			#Base radius of Dragon Breath effect, Default: 12.0
+			#Range: 1.0 ~ 64.0
+			dragonBreathRadius = 12.0
+			#How long the Dragon Breath Spell can be casted, setting to 0 allows indefinite casting, Default: 100
+			#Range: 0 ~ 72000
+			dragonBreathDuration = 100
+			#Dragon Breath Spell Soul Cost, Default: 4
+			#Range: > 0
+			dragonBreathCost = 4
+			#Base range of Dragon Breath in blocks, Default: 12
+			#Range: 1 ~ 64
+			dragonBreathRange = 12
+			#How much base damage Dragon Breath deals per tick, Default: 4.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			dragonBreathDamage = 4.0
+			#How many ticks the Dragon Breath Spell must charge before casting, Default: 0
+			#Range: > 0
+			dragonBreathChargeUp = 0
+			#Dragon Breath Spell Cooldown, Default: 120
+			#Range: > 0
+			dragonBreathCoolDown = 120
+			#Base burning duration in seconds applied by Dragon Breath, Default: 3
+			#Range: > 0
+			dragonBreathBurning = 3
+
+		["Goety Ladder Spells"."Void Spells"."Void Exchange"]
+			#Void Exchange maximum range in blocks, Default: 24
+			#Range: 1 ~ 64
+			voidExchangeRange = 24
+			#Void Exchange Spell Cooldown, Default: 200
+			#Range: > 0
+			voidExchangeCoolDown = 200
+			#Void Exchange Spell Cost, Default: 128
+			#Range: > 0
+			voidExchangeCost = 128
+			#Resistance duration after exchange in ticks, Default: 40
+			#Range: > 0
+			voidExchangeResistanceDuration = 40
+			#Void Exchange Spell Duration, Default: 0
+			#Range: > 0
+			voidExchange = 0
+
+		["Goety Ladder Spells"."Void Spells"."Void Resonance"]
+			#Void Resonance base Duration sec, Default: 10
+			#Range: > 0
+			voidResonanceDurationBase = 10
+			#Void Resonance Spell Cost, Default: 20
+			#Range: > 0
+			voidResonanceCost = 20
+			#Void Resonance effect radius in blocks, Default: 5.0
+			#Range: 1.0 ~ 64.0
+			voidResonanceRadius = 5.0
+			#Void Resonance Spell Cooldown, Default: 200
+			#Range: > 0
+			voidResonanceCoolDown = 200
+			#Void Resonance base potency level, Default: 0
+			#Range: 0 ~ 10
+			voidResonancePotency = 0
+			#Time to cast Void Resonance Spell, Default: 30
+			#Range: 0 ~ 72000
+			voidResonanceDuration = 30
+
+		["Goety Ladder Spells"."Void Spells"."Void Gravity"]
+			#Void Gravity Spell Cost, Default: 100
+			#Range: > 0
+			voidGravityCost = 100
+			#Base effect duration in sec, Default: 20
+			#Range: > 0
+			voidGravityBaseDuration = 20
+			#Maximum slowness level (capped by potency), Default: 2
+			#Range: 0 ~ 10
+			voidGravityMaxSlowLevel = 2
+			#Void Gravity Spell Cooldown, Default: 500
+			#Range: > 0
+			voidGravityCoolDown = 500
+			#Void Gravity effect range in blocks, Default: 8
+			#Range: 1 ~ 64
+			voidGravityRange = 8
+			#Time to cast Void Gravity Spell, Default: 40
+			#Range: 0 ~ 72000
+			voidGravityDuration = 40
+			#Void Gravity radius multiplier in block, Default: 5.0
+			#Range: 1.0 ~ 64.0
+			voidGravityRadius = 5.0
+			#Maximum Void Wane level (capped by potency), Default: 4
+			#Range: 0 ~ 10
+			voidGravityMaxWaneLevel = 4
+
+		["Goety Ladder Spells"."Void Spells"."Void Zombie"]
+			#Void Zombie Spell Cooldown, Default: 200
+			#Range: > 0
+			voidZombieCoolDown = 200
+			#Void Zombie Spell Summon Down, Default: 150
+			#Range: 0 ~ 72000
+			voidZombieSummonDown = 150
+			#Base number of Void Zombies summoned, Default: 3
+			#Range: 1 ~ 16
+			voidZombieCount = 3
+			#Void Touch duration applied by Void Zombies in seconds, Default: 5
+			#Range: 0 ~ 60
+			voidZombieVoidTouchDuration = 5
+			#Void Touch level applied by Void Zombies, Default: 1
+			#Range: 0 ~ 10
+			voidZombieVoidTouchLevel = 1
+			#Time to cast Void Zombie Spell, Default: 30
+			#Range: 0 ~ 72000
+			voidZombieDuration = 30
+			#Number of Void Zombies a player can have, Default: 8
+			#Range: > 1
+			voidZombieLimit = 8
+			#Void Zombie Spell Cost, Default: 20
+			#Range: > 0
+			voidZombieCost = 20
+
+		["Goety Ladder Spells"."Void Spells"."Star Down"]
+			#Star Down Spell Duration, Default: 350 (VoidShockDuration * 10)
+			#Range: 15 ~ 72000
+			starDownDuration = 350
+			#How much base damage Star Down's Void Shocks deal, Default: 5.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			starDownDamage = 5.0
+			#How many ticks between each VoidShock spawn, Default: 6
+			#Range: 1 ~ 100
+			starDownTickRate = 6
+			#Star Down Spell Cooldown, Default: 600
+			#Range: > 0
+			starDownCoolDown = 600
+			#Star Down Spell Cost, Default: 240 (VoidShockCost * 15)
+			#Range: > 0
+			starDownCost = 240
+
+		["Goety Ladder Spells"."Void Spells"."Void Slash"]
+			#Void Slash Spell Duration
+			#Range: > 0
+			voidSlashDuration = 0
+			#How much base damage Void Slash deals, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidSlashDamage = 6.0
+			#Void Slash blade radius in blocks, Default: 1.0
+			#Range: 0.5 ~ 16.0
+			voidSlashRadius = 1.0
+			#Void Slash Spell Cost, Default: 80
+			#Range: > 0
+			voidSlashCost = 80
+			#Base number of blades spawned, Default: 4
+			#Range: 1 ~ 64
+			voidSlashBladeCount = 4
+			#Void Slash Spell Cooldown, Default: 300
+			#Range: > 0
+			voidSlashCoolDown = 300
+
+		["Goety Ladder Spells"."Void Spells"."Void Necromancer"]
+			#Base number of Blastling archers summoned, Default: 1
+			#Range: 0 ~ 16
+			voidNecromancerBlastlingCount = 1
+			#Void Necromancer Spell Cost, Default: 120
+			#Range: > 0
+			voidNecromancerCost = 120
+			#Attack damage added per potency level, Default: 0.5
+			#Range: 0.0 ~ 10.0
+			voidNecromancerDamagePerPotency = 0.5
+			#Void damage percentage from Void Skeleton arrows, Default: 0.08
+			#Range: 0.0 ~ 1.0
+			voidNecromancerVoidDamagePercent = 0.08
+			#Time to cast Void Necromancer Spell, Default: 80
+			#Range: 0 ~ 72000
+			voidNecromancerDuration = 80
+			#Base number of Void Skeletons summoned, Default: 2
+			#Range: 0 ~ 16
+			voidNecromancerSkeletonCount = 2
+			#Void Necromancer Spell Summon Down, Default: 400
+			#Range: 0 ~ 72000
+			voidNecromancerSummonDown = 400
+			#Base number of Watchling warriors summoned, Default: 1
+			#Range: 0 ~ 16
+			voidNecromancerWatchlingCount = 1
+			#Health added per potency level, Default: 2.0
+			#Range: 0.0 ~ 100.0
+			voidNecromancerHealthPerPotency = 2.0
+			#Void Necromancer Spell Cooldown, Default: 500
+			#Range: > 0
+			voidNecromancerCoolDown = 500
+			#Base number of Void Zombies summoned, Default: 2
+			#Range: 0 ~ 16
+			voidNecromancerZombieCount = 2
+			#Total number of Void Necromancer servants a player can have, Default: 24
+			#Range: > 1
+			voidNecromancerLimit = 24
+
+		["Goety Ladder Spells"."Void Spells"."Void Gel"]
+			#Void Gel Spell Cooldown, Default: 300
+			#Range: > 0
+			voidGelCoolDown = 300
+			#Void Gel Spell Summon Down, Default: 200
+			#Range: 0 ~ 72000
+			voidGelSummonDown = 200
+			#Void Gel Spell Cost, Default: 48
+			#Range: > 0
+			voidGelCost = 48
+			#Time to cast Void Gel Spell, Default: 50
+			#Range: 0 ~ 72000
+			voidGelDuration = 50
+			#Number of Void Gels a player can have, Default: 4
+			#Range: > 1
+			voidGelLimit = 4
+
+		["Goety Ladder Spells"."Void Spells"."Void Skeleton"]
+			#Void Skeleton Spell Cost, Default: 30
+			#Range: > 0
+			voidSkeletonCost = 30
+			#Time to cast Void Skeleton Spell, Default: 50
+			#Range: 0 ~ 72000
+			voidSkeletonDuration = 50
+			#Void Skeleton Spell Summon Down, Default: 150
+			#Range: 0 ~ 72000
+			voidSkeletonSummonDown = 150
+			#Number of Void Skeletons a player can have, Default: 6
+			#Range: > 1
+			voidSkeletonLimit = 6
+			#Base Void damage percentage from Void Skeleton arrows, Default: 0.08
+			#Range: 0.0 ~ 1.0
+			voidSkeletonVoidDamagePercent = 0.08
+			#Void Skeleton Spell Cooldown, Default: 200
+			#Range: > 0
+			voidSkeletonCoolDown = 200
+			#Base number of Void Skeletons summoned, Default: 2
+			#Range: 1 ~ 16
+			voidSkeletonCount = 2
+
+		["Goety Ladder Spells"."Void Spells"."Void Arrow"]
+			#Range of Void Arrow detection, Default: 24
+			#Range: 1 ~ 64
+			voidArrowRange = 24
+			#How many ticks the Void Arrow Spell must charge before casting, Default: 15
+			#Range: > 0
+			voidArrowChargeUp = 15
+			#Base number of arrows spawned per cast, Default: 4
+			#Range: 1 ~ 64
+			voidArrowCountBase = 4
+			#Void Arrow Spell Cooldown, Default: 200
+			#Range: > 0
+			voidArrowCoolDown = 200
+			#How many shots are allowed before spell ends, set 0 for indefinite, Default: 5
+			#Range: 0 ~ 72000
+			voidArrowShots = 5
+			#Base radius of Void Arrow effect, Default: 3.0
+			#Range: 0.5 ~ 64.0
+			voidArrowRadius = 3.0
+			#Void Arrow Spell Cost, Default: 24
+			#Range: > 0
+			voidArrowCost = 24
+			#How much base damage Void Arrows deal, Default: 6.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			voidArrowDamage = 6.0
+			#Base velocity of Void Arrows, Default: 1.5
+			#Range: 0.1 ~ 10.0
+			voidArrowVelocity = 1.5
+
+	["Goety Ladder Spells"."Magic Spells"]
+
+		["Goety Ladder Spells"."Magic Spells"."Soul Heal Pro"]
+			#Soul Heal Pro Spell Cost, Default: 600
+			#Range: > 0
+			soulHealProCost = 600
+			#Soul Heal Pro Spell Cooldown, Default: 400
+			#Range: > 0
+			soulHealProCoolDown = 400
+			#Soul Heal Pro range for ally healing in blocks, Default: 32
+			#Range: 4 ~ 128
+			soulHealProRange = 32
+			#Time to cast Soul Heal Pro Spell, Default: 0
+			#Range: 0 ~ 72000
+			soulHealProDuration = 0
+			#Base heal amount per potency level, Default: 5.0
+			#Range: 1.0 ~ 1000.0
+			soulHealProAmount = 5.0
+
+		["Goety Ladder Spells"."Magic Spells"."Soul Bolt Pro"]
+			#How much base damage Soul Bolt Pro deals, Default: 4.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			soulBoltProDamage = 4.0
+			#Soul Bolt Pro Spell Duration, Default: 12 (BombardmentDuration * 2)
+			#Range: 0 ~ 72000
+			soulBoltProDuration = 12
+			#Soul Bolt Pro Spell Cost, Default: 20 (SoulBoltCost * 5)
+			#Range: > 0
+			soulBoltProCost = 20
+			#How many ticks between each Soul Bolt shot, Default: 3
+			#Range: 1 ~ 100
+			soulBoltProTickRate = 3
+			#Soul Bolt Pro Spell Cooldown, Default: 400 (BombardmentCoolDown * 4)
+			#Range: > 0
+			soulBoltProCoolDown = 400
+
+	["Goety Ladder Spells"."Void General"]
+		#Nameless Staff void spell effect multiplier (higher = stronger), Default: 1.0
+		#Range: 0.1 ~ 10.0
+		namelessStaffVoidMultiplier = 1.0
+		#Damage multiplier when wearing Void Light Crown, Default: 1.5
+		#Range: 1.0 ~ 10.0
+		voidLightCrownDamageMultiplier = 1.5
+		#Damage multiplier when wearing Void Core Relic, Default: 1.5
+		#Range: 1.0 ~ 10.0
+		voidCoreRelicDamageMultiplier = 1.5
+		#Damage multiplier when using Void Error Staff, Default: 1.2
+		#Range: 1.0 ~ 10.0
+		voidErrorStaffDamageMultiplier = 1.2
+
+	["Goety Ladder Spells"."Illager Spells"]
+
+		["Goety Ladder Spells"."Illager Spells"."Round Teeth"]
+			#Round Teeth Spell Cooldown, Default: 200
+			#Range: > 0
+			roundTeethCoolDown = 200
+			#Round Teeth Spell Cost, Default: 48
+			#Range: > 0
+			roundTeethCost = 48
+			#Base number of rings, Default: 3
+			#Range: 0 ~ 16
+			roundTeethRingCount = 3
+			#How much base damage Round Teeth deals, Default: 8.0
+			#Range: 1.0 ~ 1.7976931348623157E308
+			roundTeethDamage = 8.0
+			#Base number of fangs per ring, Default: 8
+			#Range: 1 ~ 64
+			roundTeethFangsPerRing = 8
+			#Time to cast Round Teeth Spell, Default: 30
+			#Range: 0 ~ 72000
+			roundTeethDuration = 30
+			#Maximum radius of the outermost ring in blocks, Default: 5.0
+			#Range: 1.0 ~ 32.0
+			roundTeethMaxRadius = 5.0
+

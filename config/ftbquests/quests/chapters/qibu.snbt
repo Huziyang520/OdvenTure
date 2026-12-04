@@ -1,0 +1,983 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "qibu"
+	group: "13C1AACD3766AB8A"
+	icon: "alltheores:steel_plate"
+	id: "2A9761BD3C94C322"
+	images: [
+		{
+			height: 2.2d
+			image: "create:block/cart_assembler_top"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 180.0d
+			width: 2.2d
+			x: -6.0d
+			y: -3.5d
+		}
+		{
+			height: 8.0d
+			image: "ftbquests:textures/pictures/005.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 8.0d
+			x: 11.5d
+			y: -2.5d
+		}
+		{
+			click: "quest_enhance:text_v3:3.0:17:minecraft:default从这里开始！"
+			height: 0.36666666666666664d
+			image: ""
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.6666666666666667d
+			x: -5.5d
+			y: -5.0d
+		}
+	]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1BAB840F7A1C838F"]
+			id: "642F5E4C4F1C7640"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "2209777DE8172C96"
+				item: "alltheores:iron_plate"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "19A2B04F35216195"
+				item: "alltheores:iron_plate"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["115BADBE1654E6E5"]
+			description: ["机械动力的起点。"]
+			id: "2A978DB0C17F13DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "0EFFCA173F0B7240"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [{
+				id: "299DA73541507D75"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			description: ["对去皮原木用安山合金右键获得。"]
+			id: "67802F1D3CF425D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "4295949274D1B627"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "155050B264D9984F"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["67802F1D3CF425D5"]
+			id: "1BAB840F7A1C838F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A6A9E839F7AB4A5"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			tasks: [{
+				id: "10B9881BB9508F9E"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			id: "20A3B948068F4E20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "78D1B24804BDAA49"
+				item: "supplementaries:crank"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0C7E2906C6013D72"
+				item: "create:hand_crank"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			id: "7A8D4A8B1FCC3F55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "2EADEE23E0DCEC91"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A9B5201D2E5760D"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			x: -8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			id: "5240780329D19102"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "519E6CF04AD299C3"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2180E1FA6DDB0DEC"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			description: ["早期应力源。"]
+			id: "5E210675CBC28D78"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "38A76A63EED8ADB1"
+				item: "create:sail_frame"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5D377E6CC3BAEF9D"
+				item: "create:windmill_bearing"
+				type: "item"
+			}]
+			x: -8.0d
+			y: 2.0d
+		}
+		{
+			description: [
+				"科技线从机械动力开始，起步篇走完后，你可以自由选择发展路线。（建议优先选择通用机械和沉浸工程）"
+				""
+				"对着物品形式的机械动力的设备按住W开始思索。"
+			]
+			id: "115BADBE1654E6E5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4310B65D58029EC9"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			tasks: [{
+				id: "7EEF28184815F6C1"
+				title: "机械动力"
+				type: "checkmark"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2AE87171C7D16A06"]
+			description: ["可旋转方块，按键需自行配置。（搜索“&e旋转菜单&r”）"]
+			id: "34968A24B78DF6F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4D45F2A365123869"
+				item: "alltheores:gold_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1D315A77DF62E101"
+				item: "create:wrench"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2AE87171C7D16A06"]
+			id: "0C0E269EC07662C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "1EDEB29DEFC1752E"
+				item: "alltheores:gold_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "71541A001B5388E9"
+				item: "create:goggles"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1BAB840F7A1C838F"]
+			id: "2AE87171C7D16A06"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "33E71D1530B30DE0"
+				item: "alltheores:gold_plate"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				id: "5A95949372B9551E"
+				item: "alltheores:gold_plate"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["642F5E4C4F1C7640"]
+			description: [
+				"多方快结构机器搭建好后，需使用工程师锤对特定方块右键才能成型。"
+				""
+				"注意，用工程师锤合成板材的配方已被移除。"
+				""
+				"沉浸工程的传送带可以被视为容器，可以接受自动输入。"
+			]
+			id: "19A8716158DA66A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "060646823490CE61"
+					item: {
+						Count: 1
+						id: "immersiveengineering:hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 32
+					id: "208C733B131D4DAC"
+					item: "minecraft:iron_nugget"
+					random_bonus: 32
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7D128A3DE3B51B75"
+				item: {
+					Count: 1
+					id: "immersiveengineering:hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			description: ["沉浸工程的机器是一个个多方快结构，搭建方式请查看工程师手册。"]
+			id: "15724E3886302C8A"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			tasks: [{
+				id: "5C0090A6810F5419"
+				title: "沉浸工程"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: [
+				"焦炉可以烧炼出木炭，焦炭，焦碳块，产生副产物杂酚油。"
+				""
+				"焦炉可以自动化输入输出，在后面连接管道输出流体，前面的口子用来输出物品（使用传送带），上方可以输入原料。"
+			]
+			id: "688A711385A2DE85"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 27
+					id: "48B063F00084CCC6"
+					item: "immersiveengineering:cokebrick"
+					type: "item"
+				}
+				{
+					id: "61EBF4CC26388967"
+					item: {
+						Count: 1
+						id: "create:fluid_tank"
+						tag: {
+							BlockEntityTag: {
+								Boiler: {
+									ActiveHeat: 0
+									Engines: 0
+									PassiveHeat: 0b
+									Supply: 0.0f
+									Update: 0b
+									Whistles: 0
+								}
+								ForgeCaps: { }
+								Height: 1
+								LastKnownPos: {
+									X: 40
+									Y: -60
+									Z: -181
+								}
+								Luminosity: 0
+								Owner: [I;
+									1612032754
+									-446086362
+									-1640182810
+									132649248
+								]
+								Size: 1
+								TankContent: {
+									Amount: 8000
+									FluidName: "thermal:creosote"
+								}
+								Window: 1b
+								id: "create:fluid_tank"
+							}
+							display: {
+								Lore: ["\"(+NBT)\""]
+							}
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					count: 27L
+					id: "6125E8ADD382B131"
+					item: { Count: 27, id: "immersiveengineering:cokebrick" }
+					type: "item"
+				}
+				{
+					id: "06CACD5F6C7FC468"
+					type: "checkmark"
+				}
+			]
+			title: "焦炉"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["642F5E4C4F1C7640"]
+			description: [
+				"前期矿物烧炼。（效率很高！）"
+				""
+				"鼓风机可以用于矿物的批量烧炼，但需要掉落物形式。"
+				""
+				"多个鼓风机同时加工可以加快加工速度，一半两个鼓风机的效率就足够了。"
+			]
+			id: "5088873FD6BD32EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "76856BC4CD00C9BB"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			tasks: [{
+				id: "02077C7F99667E68"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["15724E3886302C8A"]
+			description: ["螺丝刀可用于调节沉浸工程设备的模式，例如调整红石信号控制。"]
+			id: "4EA0CFE415137AA3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "658932AAD6469F3A"
+				item: "minecraft:iron_nugget"
+				random_bonus: 32
+				type: "item"
+			}]
+			tasks: [{
+				id: "44F7B021135661F0"
+				item: "immersiveengineering:screwdriver"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["15724E3886302C8A"]
+			description: ["右键连接的线圈可直接将其剪下。"]
+			id: "20BED73228B42C18"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "66F14FBD81F66936"
+				item: "minecraft:iron_nugget"
+				random_bonus: 32
+				type: "item"
+			}]
+			tasks: [{
+				id: "229066E980D5F027"
+				item: {
+					Count: 1
+					id: "immersiveengineering:wirecutter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["210B14E80725BBA0"]
+			description: [
+				"你可以用木桶暂时存放一些低温流体。"
+				""
+				"需要用工程师锤调整其底面（底面有两个，朝向任意）的输入输出模式。"
+				""
+				"它的容量太小了，你需要更好的选择。"
+			]
+			id: "62B2A40CF790EF2B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "39F2A6F10D54A93C"
+				item: "immersiveengineering:wooden_barrel"
+				type: "item"
+			}]
+			tasks: [{
+				id: "49E5A38AD7E29BC7"
+				item: "immersiveengineering:wooden_barrel"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["688A711385A2DE85"]
+			id: "210B14E80725BBA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "3CDBDA43CF8B535E"
+				item: "immersiveengineering:treated_wood_horizontal"
+				random_bonus: 4
+				type: "item"
+			}]
+			tasks: [{
+				id: "11A4D1931C531274"
+				item: "immersiveengineering:treated_wood_horizontal"
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			id: "4AC62DD02C04CBE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 27
+				id: "2A2333BC2F7CBE64"
+				item: "immersiveengineering:blastbrick"
+				type: "item"
+			}]
+			tasks: [{
+				count: 27L
+				id: "13C127FBBC4A7A50"
+				item: { Count: 27, id: "immersiveengineering:blastbrick" }
+				type: "item"
+			}]
+			title: "高炉"
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4AC62DD02C04CBE3"]
+			id: "25DC1E53EC276F8B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "4E3400B2AF2D7F5F"
+				item: "alltheores:steel_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				count: 9L
+				id: "69F97C3DA0500C66"
+				item: "alltheores:steel_ingot"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"4AC62DD02C04CBE3"
+				"26B37990CED8021B"
+			]
+			description: [
+				"强化高炉砖可以通过钢板右键高炉砖获得。"
+				""
+				"强化高炉可从上方通过漏斗输入原料，燃料，前方输出产物，后方输出矿渣。"
+			]
+			icon: "immersiveengineering:advanced_blast_furnace"
+			id: "52335F03BF442374"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2F96A5235C5CC5CC"
+				item: {
+					Count: 1
+					id: "immersiveengineering:reinforced_crate"
+					tag: {
+						BlockEntityTag: {
+							ForgeCaps: { }
+							Items: [
+								{
+									Count: 27b
+									Slot: 0b
+									id: "immersiveengineering:blastbrick_reinforced"
+								}
+								{
+									Count: 1b
+									Slot: 1b
+									id: "minecraft:hopper"
+								}
+							]
+							id: "immersiveengineering:woodencrate"
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 27L
+					id: "32FA60B4BF995E35"
+					item: { Count: 27, id: "immersiveengineering:blastbrick_reinforced" }
+					type: "item"
+				}
+				{
+					id: "1F59D1BFD68D3CA1"
+					item: "minecraft:hopper"
+					type: "item"
+				}
+				{
+					id: "42C699ADBBD1231B"
+					type: "checkmark"
+				}
+			]
+			title: "强化高炉"
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["25DC1E53EC276F8B"]
+			description: ["有些板材需要用沉浸工程的金属冲压机加工，还有一些只能用热力系列的多驱冲压机。"]
+			id: "26B37990CED8021B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "632A5EA02DF537C2"
+				item: "alltheores:steel_plate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5A441D836AD3F1FA"
+				item: "alltheores:steel_plate"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0CE053266A5A0319"]
+			description: [
+				"加速炼钢。"
+				""
+				"放置于强化高炉两侧,顶部接入能量。"
+			]
+			id: "3AC60FE1FD11F759"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "09BD72143796E277"
+				item: "immersiveengineering:blastfurnace_preheater"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5105A990050AB793"
+				item: "immersiveengineering:blastfurnace_preheater"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["642F5E4C4F1C7640"]
+			description: ["仅有一个面可以接受能量输入，加速其紧贴的熔炉烧炼，且不再需要燃料！"]
+			id: "0CE053266A5A0319"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "34D4545A544192B6"
+				item: "immersiveengineering:furnace_heater"
+				type: "item"
+			}]
+			tasks: [{
+				id: "09EB80CA1F97600F"
+				item: "immersiveengineering:furnace_heater"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			description: ["物品暂存区。"]
+			id: "0AECD6BE8F821280"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "771836E41F03DC0A"
+				item: "create:depot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5C0D870E9BD3F181"
+				item: "create:depot"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["19A8716158DA66A8"]
+			description: ["对空气右键可以切换投影模式或者选择模式，选择模式下右键选择要搭建的多方快结构，选择好后对地面右键固定投影。"]
+			id: "3894251B6E2FE90C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "488718EE9D66D584"
+				item: "immersiveengineering:lantern"
+				type: "item"
+			}]
+			tasks: [{
+				id: "233E469856E48B09"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						Parent: {
+							Items: [ ]
+							Size: 0
+						}
+					}
+					id: "immersivepetroleum:projector"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["642F5E4C4F1C7640"]
+			id: "65D0E60EB592EB8F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "1503DBD8E81C6D07"
+				item: "immersive_aircraft:hull"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1463756966DC6188"
+				item: "immersive_aircraft:hull"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			description: ["Pipez的管道需用扳手在输出端调整为抽取模式。"]
+			id: "7876755DB71FBFBF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "41E8C783FBAAEDD4"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "239815252D417745"
+				item: "pipez:wrench"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			id: "3896405A8776F68F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "060526FF51094E37"
+				item: "pipez:item_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4F2E2E67B46172BF"
+				item: "pipez:item_pipe"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			id: "0E3B24277B2F47C0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "244D5810D0BB337A"
+				item: "pipez:fluid_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "10163FCB2A8226F3"
+				item: "pipez:fluid_pipe"
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			id: "1BBADB25BB8A643A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 20
+				id: "5DA3D1AB94CA6951"
+				item: "pipez:energy_pipe"
+				type: "item"
+			}]
+			subtitle: "不推荐使用。"
+			tasks: [{
+				id: "164859DE501857A8"
+				item: "pipez:energy_pipe"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			id: "2DD4D5D0A2B2D941"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "56A8F826CA021009"
+				item: "pipez:gas_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "47D6B8070E8FDD4F"
+				item: "pipez:gas_pipe"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"0E3B24277B2F47C0"
+				"3896405A8776F68F"
+				"1BBADB25BB8A643A"
+				"2DD4D5D0A2B2D941"
+				"7F875CF621B163D8"
+			]
+			description: ["可以同时传输多种类型，自动分配。"]
+			hide_dependency_lines: true
+			id: "3324E394746AFA98"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "1A02C3AB0A509137"
+				item: "pipez:universal_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "54C474ABC97DD31A"
+				item: "pipez:universal_pipe"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			description: ["添加红石模式。"]
+			hide_dependency_lines: true
+			id: "321A02C7E3879E0A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "418B3971848FF558"
+				item: "pipez:basic_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A63B9D8C7D5F734"
+				item: "pipez:basic_upgrade"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"321A02C7E3879E0A"
+				"7F875CF621B163D8"
+			]
+			description: ["添加调度模式。"]
+			id: "45F6ACB807DB6FE2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "00B615F69064B0CA"
+				item: "pipez:improved_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0E105C72D99E47D7"
+				item: "pipez:improved_upgrade"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"45F6ACB807DB6FE2"
+				"7F875CF621B163D8"
+			]
+			description: ["添加过滤。"]
+			id: "48F84E075E778419"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "7B68FFF00A984E6B"
+				item: "pipez:advanced_upgrade"
+				type: "item"
+			}]
+			tasks: [{
+				id: "77F1D53E73C59B55"
+				item: "pipez:advanced_upgrade"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"48F84E075E778419"
+				"7F875CF621B163D8"
+			]
+			id: "02EBEAB289C624D2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "6EB71AB13AED25F8"
+					item: "pipez:ultimate_upgrade"
+					type: "item"
+				}
+				{
+					id: "725FA4A930468C8C"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3AE239791B9B212A"
+				item: "pipez:ultimate_upgrade"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7F875CF621B163D8"]
+			description: ["先右键容器进行绑定（需绑定连接管道的面），设置过滤时在左下角的格子里进行添加，实现点对点传输。"]
+			id: "49BFA2AE2940FC55"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E37920710078F93"
+				table_id: 6895572082840377234L
+				type: "random"
+			}]
+			tasks: [{
+				id: "25566E8D40A79B85"
+				item: "pipez:filter_destination_tool"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["642F5E4C4F1C7640"]
+			description: ["pipez的轮询调度如遇问题可调整为随机分配或其他模式。"]
+			id: "7F875CF621B163D8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2072917D312FDC11"
+				title: "简易管道"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+	title: "起步"
+}

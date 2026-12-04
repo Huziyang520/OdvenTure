@@ -1,0 +1,899 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "yingyongnengyuan2-jinjie"
+	group: "1FA69F45C281D6B9"
+	icon: "advanced_ae:quantum_core"
+	id: "10E18EF2754C405C"
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4EB6FD190CEFEF0B"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "02669E3A584D8D6F"
+				type: "checkmark"
+			}]
+			title: "应用能源2-进阶"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			description: ["线缆伪装板的配方是中间完整方块，上下左右均为线缆锚。搭建AE2网络时可以将线埋在地下，并用线缆伪装板包装，这样比较美观。"]
+			id: "385CDE3910D63376"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "0A56D82CCA98E192"
+					item: "ae2:cable_anchor"
+					random_bonus: 4
+					type: "item"
+				}
+				{
+					count: 4
+					id: "31D2E0DDCC45BDE4"
+					item: {
+						Count: 1
+						id: "ae2:facade"
+						tag: {
+							item: "minecraft:stone_bricks"
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "7400A3FEAB5F3965"
+				item: "ae2:cable_anchor"
+				type: "item"
+			}]
+			title: "伪装板"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			description: [
+				"配合ME IO端口可以快速制造奇点/物质球。"
+				""
+				"也可以配合ME IO端口，在某些情况先实现快速输出水。"
+			]
+			id: "1C089C2003D96411"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2349AB1269AC4069"
+				item: "ae2:fluid_cell_housing"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1764D3252A6D52A9"
+				item: {
+					Count: 1
+					id: "expatternprovider:infinity_cell"
+					tag: {
+						record: {
+							"#c": "ae2:f"
+							id: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			id: "2AE1DD38B9818353"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "62B66273DEE8CCB6"
+					table_id: 108221522772011316L
+					type: "random"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0D4338AF315A423B"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "0FCE84FC79FBCD0B"
+					item: "expatternprovider:wireless_tool"
+					type: "item"
+				}
+				{
+					id: "6B119C63DE38DA79"
+					item: "expatternprovider:wireless_connect"
+					type: "item"
+				}
+			]
+			title: "AE无线连接"
+			x: 1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3F3674824A0DD8ED"]
+			description: ["相当于一个巨型分子装配室,一台装配矩阵就足矣放入大量样板。"]
+			id: "079AFDC69C5AF755"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "3CB4A7B76009F9F2"
+					table_id: 3555742389433417963L
+					type: "random"
+				}
+				{
+					count: 4
+					id: "5EAD2BE85999868F"
+					item: "expatternprovider:assembler_matrix_speed"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "7E664069B0873EE2"
+					item: "expatternprovider:assembler_matrix_crafter"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "44292E374093B0FF"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					count: 149
+					id: "0A61A93C0A955B7D"
+					item: "expatternprovider:assembler_matrix_glass"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "6B8F4CC395DE4798"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "2E4AED5ADC252C1E"
+					item: "expatternprovider:assembler_matrix_frame"
+					type: "item"
+				}
+				{
+					id: "15C7AF87B20FBB9B"
+					item: "expatternprovider:assembler_matrix_wall"
+					type: "item"
+				}
+				{
+					id: "378E55FBFA5B1B78"
+					item: "expatternprovider:assembler_matrix_pattern"
+					type: "item"
+				}
+				{
+					id: "711C553DBC7B60D4"
+					item: "expatternprovider:assembler_matrix_speed"
+					type: "item"
+				}
+				{
+					id: "2D12E811D74A89F9"
+					item: "expatternprovider:assembler_matrix_glass"
+					type: "item"
+				}
+			]
+			title: "装配矩阵"
+			x: 5.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1596C3591AB6E9BD"]
+			description: [
+				"组成空间柱，空间柱（需处于立方体的棱上）围起来的立方体区域就是空间交互的有效区域（不包含边框）。"
+				""
+				"所有空间柱必须在一个网络中。"
+			]
+			id: "75B84250FB26C214"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3FCE25402945571B"
+				item: "ae2:spatial_pylon"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0B259D9DAFAD1E87"
+				item: "ae2:spatial_pylon"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1596C3591AB6E9BD"]
+			description: ["需处于空间塔网络内。接收红石信号后，将空间磁盘与空间塔包围空间进行交换。"]
+			id: "4DB55031AAE0BAC3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EF7BE1EAF2BDF54"
+				item: "ae2:spatial_io_port"
+				type: "item"
+			}]
+			tasks: [{
+				id: "14094706EE3945B2"
+				item: "ae2:spatial_io_port"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["66AA86AA137D5601"]
+			description: ["AE的区块加载器。"]
+			id: "2C4C9C47FB9ADD99"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "544140A3E85F1D8D"
+				item: "ae2:spatial_anchor"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			description: ["用于移动世界中的方块，例如无瑕的赛特斯石英母岩。"]
+			id: "1596C3591AB6E9BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3F41E6657FC65C60"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "433C7D273CF2896E"
+				title: "空间转移"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1596C3591AB6E9BD"]
+			description: ["用于制作空间元件。&e使用后尺寸将会被固定！&r"]
+			id: "284C40E42D33AC93"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "69C14AA611C5C19E"
+				item: "ae2:spatial_cell_component_2"
+				type: "item"
+			}]
+			tasks: [{
+				id: "536B5D502A0A4997"
+				item: "ae2:spatial_cell_component_2"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["284C40E42D33AC93"]
+			id: "2E2AC201FD2EBBBC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1355FFF60791004F"
+				item: "ae2:spatial_cell_component_16"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2DEDFD8B211762DB"
+				item: "ae2:spatial_cell_component_16"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["2E2AC201FD2EBBBC"]
+			id: "66AA86AA137D5601"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2A3D70DD899DE54E"
+				item: "ae2:spatial_cell_component_128"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2A729500BBBDCCEF"
+				item: "ae2:spatial_cell_component_128"
+				type: "item"
+			}]
+			x: -6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			description: [
+				"点对点传输。"
+				""
+				"只有ME P2P通道可以合成。可以用物品右键进行调谐，转化为其他P2P通道。具体查看JEI。"
+				""
+				"用内存卡进行绑定，对着一个P2P通道潜行右键绑定，然后右键其他P2P通道使其成为输出端。（内存卡对着空气潜行右键可以清空绑定）"
+			]
+			id: "22E56A71CA1B4A20"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "77DF2DA3605EF6BC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "0E761BD258208936"
+				title: "P2P"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22E56A71CA1B4A20"]
+			id: "467083DC90CA0B6E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "71A478247BE8CFAE"
+				item: "ae2:me_p2p_tunnel"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			description: [
+				"需要输入端输入物品的行为，不会主动传输物品。"
+				""
+				"通常配合子网用于物品均分。"
+			]
+			id: "356FD3B2C6EB6DE3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "39F4D343D453AABB"
+				item: "ae2:item_p2p_tunnel"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			description: [
+				"远距离红石信号传输，可用于超远距离控制。"
+				""
+				"很实用！"
+			]
+			id: "2CC5DD0901A63265"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2868CE7BD3B8AE37"
+				item: "ae2:redstone_p2p_tunnel"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "435FA219D7CB5FA6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "38ABCF90DF109E85"
+				item: "ae2:fluid_p2p_tunnel"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			description: ["有5%的能量损耗。"]
+			id: "0CA580FE474940A1"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5701099C018B675C"
+				item: "ae2:fe_p2p_tunnel"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "0C0D1AB061605A1F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "74CC864D9919EB58"
+				item: "ae2:light_p2p_tunnel"
+				type: "item"
+			}]
+			x: -8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "651B0A1597A2D10E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "071BE02662762369"
+				item: "arseng:source_p2p_tunnel"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "4FC948A9077230A4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3FFC901016ACAE25"
+				item: "arseng:spell_p2p_tunnel"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "6F116CC15BDBC39D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D3E1EBBA82A4EED"
+				item: "appbot:mana_p2p_tunnel"
+				type: "item"
+			}]
+			x: -10.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["467083DC90CA0B6E"]
+			id: "34F71F26F440BA26"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "42A45BF0951E18FC"
+				item: "appmek:chemical_p2p_tunnel"
+				type: "item"
+			}]
+			x: -7.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2AE1DD38B9818353"]
+			id: "73449FFE9A129958"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6439343878CEB11E"
+				item: "expatternprovider:wireless_advanced_tool"
+				type: "item"
+			}]
+			title: "高级无线设置套件"
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2AE1DD38B9818353"]
+			id: "5C2B8237CBDBC49A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "047104CEF5102B59"
+				item: "expatternprovider:wireless_hub"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"3F3674824A0DD8ED"
+				"03D0A96189242395"
+			]
+			id: "714B6535C379CFAA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 67
+					id: "150F18213443E667"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+				{
+					count: 7
+					id: "0CBA19AD157FB7C2"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+				{
+					count: 64
+					id: "0FAFFDC2D1952285"
+					item: "advanced_ae:quantum_unit"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3C79CE0286CA4693"
+					title: "量子计算机"
+					type: "checkmark"
+				}
+				{
+					id: "316EE460EEA0B099"
+					item: "advanced_ae:quantum_unit"
+					type: "item"
+				}
+				{
+					id: "055C71A52C7D28D0"
+					item: "advanced_ae:quantum_core"
+					type: "item"
+				}
+				{
+					id: "6D569589FC94BE59"
+					item: "advanced_ae:quantum_structure"
+					type: "item"
+				}
+				{
+					id: "55BC58E6584CAEA6"
+					item: "advanced_ae:quantum_accelerator"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["224502E80FA392D5"]
+			description: ["带NBT打包AE元件。"]
+			id: "3EC8C1A12AF4106B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "140119BE8EAED349"
+				item: {
+					Count: 1
+					id: "expatternprovider:me_packing_tape"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			id: "3F3674824A0DD8ED"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "49CA849A80FBEFF8"
+				title: "新增设备"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			id: "224502E80FA392D5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "23403CEDBEB349F7"
+				title: "实用物件"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["714B6535C379CFAA"]
+			id: "5EFC18BB1C870C0D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "44CAF3C0B8207CA2"
+				item: "advanced_ae:quantum_storage_128"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["5EFC18BB1C870C0D"]
+			id: "64A0924D1AF866DD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "75E07D0F8C1170B6"
+				item: "advanced_ae:quantum_storage_256"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3F3674824A0DD8ED"]
+			id: "65C42B7959A3E455"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3D981D70C428B6DD"
+				item: "advanced_ae:reaction_chamber"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3F3674824A0DD8ED"]
+			id: "406AE5DD068B90D7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5F81DDA071644DE4"
+				item: "expatternprovider:circuit_cutter"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["714B6535C379CFAA"]
+			id: "1CF439FED686117C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "57E7C63C761FB7CA"
+				item: "advanced_ae:data_entangler"
+				type: "item"
+			}]
+			x: 5.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["714B6535C379CFAA"]
+			id: "76D04487A4C413D8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6AF6A9CB215BD993"
+				item: "advanced_ae:quantum_multi_threader"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["26D4BD7AC9C3F8AE"]
+			id: "784B80188592DECB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6F770D7A465679FC"
+				item: "appflux:energy_processor"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["27DEEC7419455B69"]
+			id: "03D0A96189242395"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "30DE820E8BA10D5B"
+				item: "advanced_ae:quantum_processor"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["480CA0A829D8F8E0"]
+			id: "26D4BD7AC9C3F8AE"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2ADE2E2649368173"
+				item: "appflux:printed_energy_processor"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"5DD2F117D6641AE7"
+				"10E769E5E675633C"
+			]
+			id: "27DEEC7419455B69"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1EFB47FAEA8ECF07"
+				item: "advanced_ae:printed_quantum_processor"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			id: "070272AB85D90994"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7803435BFF384B90"
+				item: "appflux:redstone_crystal"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["4EB6FD190CEFEF0B"]
+			id: "00C12F1A9694A7AD"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "545D02DFFCF587C8"
+				item: "appflux:energy_processor_press"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["60C1264DC6697D57"]
+			id: "10E769E5E675633C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4EFD9F1972A0F50A"
+				item: "advanced_ae:quantum_processor_press"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["60C1264DC6697D57"]
+			id: "5DD2F117D6641AE7"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "72C833AAC0CE0908"
+				item: "advanced_ae:quantum_alloy"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"00C12F1A9694A7AD"
+				"070272AB85D90994"
+			]
+			id: "480CA0A829D8F8E0"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3EC88AF2BE869EEE"
+				item: "appflux:charged_redstone"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["65C42B7959A3E455"]
+			id: "60C1264DC6697D57"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0E61442F4050EB78"
+				item: "advanced_ae:shattered_singularity"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["784B80188592DECB"]
+			id: "225D09FF0EE2787D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "722763EE43241463"
+				item: "appflux:flux_accessor"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["070272AB85D90994"]
+			id: "0624B4B9C949F02B"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "497364007B0AD6C7"
+				item: "appflux:core_1k"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"0624B4B9C949F02B"
+				"784B80188592DECB"
+			]
+			id: "631298E3380F39EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "22C89C4BB82FFDE4"
+				item: "appflux:core_4k"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"631298E3380F39EC"
+				"784B80188592DECB"
+			]
+			id: "518C15D99785B808"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "54536D6BC3FB814A"
+				item: "appflux:core_16k"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"518C15D99785B808"
+				"784B80188592DECB"
+			]
+			id: "2C4436C4126936EC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0F690151C1F35C9E"
+				item: "appflux:core_64k"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"2C4436C4126936EC"
+				"784B80188592DECB"
+			]
+			id: "37F2A16F72DF2791"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "69495F73A4D20A76"
+				item: "appflux:core_256k"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["225D09FF0EE2787D"]
+			id: "0EEF1C4703BFBFBB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7FA7719AF8C44F74"
+				item: "appflux:induction_card"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -8.0d
+		}
+	]
+	title: "应用能源2-进阶"
+}

@@ -1,0 +1,106 @@
+{
+	id: "29748A8637EC0B8B"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{ count: 2, item: "alltheores:signalum_ingot", random_bonus: 1, weight: 0.35f }
+		{ count: 2, item: "alltheores:lumium_ingot", random_bonus: 1, weight: 0.35f }
+		{ item: "alltheores:enderium_ingot", weight: 0.15f }
+		{ count: 3, item: "alltheores:bronze_gear", random_bonus: 3 }
+		{ count: 3, item: "alltheores:electrum_gear", random_bonus: 3 }
+		{ count: 3, item: "alltheores:invar_gear", random_bonus: 3, weight: 0.8f }
+		{ item: "alltheores:signalum_gear", weight: 0.3f }
+		{ item: "alltheores:enderium_gear", weight: 0.1f }
+		{ count: 4, item: "alltheores:ruby", random_bonus: 4 }
+		{ count: 4, item: "alltheores:sapphire", random_bonus: 4 }
+		{ count: 8, item: "thermal:apatite", random_bonus: 8 }
+		{ count: 8, item: "thermal:cinnabar", random_bonus: 8 }
+		{ count: 8, item: "thermal:niter", random_bonus: 8 }
+		{ count: 8, item: "thermal:sulfur", random_bonus: 8 }
+		{ count: 6, item: "thermal:basalz_powder", random_bonus: 6 }
+		{ count: 4, item: "thermal:redstone_servo", random_bonus: 4 }
+		{ count: 3, item: "thermal:rf_coil", random_bonus: 2, weight: 0.8f }
+		{ item: "thermal:machine_frame", weight: 0.6f }
+		{ count: 4, item: "thermal:rubber", random_bonus: 6, weight: 0.8f }
+		{ count: 4, item: "thermal:cured_rubber", random_bonus: 6, weight: 0.8f }
+		{ count: 4, item: "thermal:slag", random_bonus: 6, weight: 0.8f }
+		{ count: 2, item: "thermal:rich_slag", random_bonus: 3, weight: 0.5f }
+		{ count: 4, item: "thermal:phytogro", random_bonus: 6, weight: 0.8f }
+		{ count: 4, item: "thermal:compost", random_bonus: 6, weight: 0.8f }
+		{ item: "thermal:satchel", weight: 0.25f }
+		{ item: "thermal:upgrade_augment_1", weight: 0.4f }
+		{ item: "thermal:upgrade_augment_2", weight: 0.15f }
+		{ item: "thermal:upgrade_augment_3", weight: 0.05f }
+		{ item: "thermal:machine_speed_augment", weight: 0.3f }
+		{ item: "thermal:machine_efficiency_augment", weight: 0.3f }
+		{ item: "thermal:machine_output_augment", weight: 0.3f }
+		{ item: "thermal:machine_catalyst_augment", weight: 0.2f }
+		{ item: "thermal:machine_cycle_augment", weight: 0.2f }
+		{ item: "thermal:xp_storage_augment", weight: 0.25f }
+		{ item: "thermal:fluid_tank_augment", weight: 0.2f }
+		{ item: "thermal:rf_coil_xfer_augment", weight: 0.2f }
+		{ item: "thermal:rf_coil_storage_augment", weight: 0.2f }
+		{ item: "thermal:area_radius_augment", weight: 0.2f }
+		{ item: "thermal:dynamo_stirling", weight: 0.35f }
+		{ item: "thermal:dynamo_magmatic", weight: 0.25f }
+		{ item: "thermal:dynamo_compression", weight: 0.2f }
+		{ item: "thermal:dynamo_lapidary", weight: 0.12f }
+		{ item: "thermal:dynamo_numismatic", weight: 0.12f }
+		{ item: "thermal:dynamo_disenchantment", weight: 0.08f }
+		{ item: "thermal:dynamo_gourmand", weight: 0.08f }
+		{ item: "thermal:energy_cell", weight: 0.12f }
+		{ item: "thermal:fluid_cell", weight: 0.12f }
+		{ count: 8, item: "thermal:energy_duct", random_bonus: 8, weight: 0.8f }
+		{ count: 8, item: "thermal:fluid_duct", random_bonus: 8, weight: 0.8f }
+		{ count: 4, item: "thermal:fluid_duct_windowed", random_bonus: 4, weight: 0.4f }
+		{ item: "thermal:filter_attachment", weight: 0.3f }
+		{ item: "thermal:servo_attachment", weight: 0.3f }
+		{ item: "thermal:energy_limiter_attachment", weight: 0.2f }
+		{ item: "thermal:turbo_servo_attachment", weight: 0.15f }
+		{ item: "thermal:item_buffer", weight: 0.15f }
+		{ item: "thermal:flux_capacitor", weight: 0.15f }
+		{ item: "thermal:flux_magnet", weight: 0.12f }
+		{ item: "thermal:flux_drill", weight: 0.12f }
+		{ item: "thermal:flux_saw", weight: 0.12f }
+		{ item: "thermal:fluid_reservoir", weight: 0.1f }
+		{ item: "thermal:potion_infuser", weight: 0.08f }
+		{ item: "thermal:potion_quiver", weight: 0.06f }
+		{ count: 4, item: "thermal:barley_seeds", random_bonus: 4, weight: 0.6f }
+		{ count: 4, item: "thermal:corn_seeds", random_bonus: 4, weight: 0.6f }
+		{ count: 4, item: "thermal:rice_seeds", random_bonus: 4, weight: 0.6f }
+		{ count: 4, item: "thermal:tomato_seeds", random_bonus: 4, weight: 0.6f }
+		{ count: 4, item: "thermal:strawberry_seeds", random_bonus: 4, weight: 0.6f }
+		{ count: 2, item: "thermal:coffee_seeds", random_bonus: 2, weight: 0.4f }
+		{ count: 2, item: "thermal:tea_seeds", random_bonus: 2, weight: 0.4f }
+		{ count: 2, item: "thermal:hops_seeds", random_bonus: 2, weight: 0.4f }
+		{ count: 2, item: "thermal:flax_seeds", random_bonus: 2, weight: 0.4f }
+		{ count: 2, item: "thermal:sadiroot_seeds", random_bonus: 2, weight: 0.3f }
+		{ count: 2, item: "thermal:glowstone_mushroom_spores", random_bonus: 2, weight: 0.3f }
+		{ count: 2, item: "thermal:slime_mushroom_spores", random_bonus: 2, weight: 0.3f }
+		{ item: "thermal:watering_can", weight: 0.15f }
+		{ item: "thermal:phytosoil", weight: 0.15f }
+		{ count: 2, item: "thermal:cheese_wedge", random_bonus: 4, weight: 0.5f }
+		{ count: 2, item: "thermal:spring_salad", random_bonus: 2, weight: 0.4f }
+		{ count: 2, item: "thermal:hearty_stew", random_bonus: 2, weight: 0.4f }
+		{ item: "thermal:pbj_sandwich", random_bonus: 1, weight: 0.3f }
+		{ item: "thermal:stuffed_pepper", random_bonus: 1, weight: 0.3f }
+		{ item: "thermal:stuffed_pumpkin", random_bonus: 1, weight: 0.2f }
+		{ item: "thermal:sushi_maki", random_bonus: 1, weight: 0.2f }
+		{ item: "thermal:xp_stew", random_bonus: 1, weight: 0.3f }
+		{ item: "thermal:carrot_cake", weight: 0.15f }
+		{ item: "thermal:chocolate_cake", weight: 0.15f }
+		{ item: "thermal:spice_cake", weight: 0.1f }
+		{ item: "thermal:potion_cake", weight: 0.08f }
+		{ count: 8, item: "thermal:lumium_rail", random_bonus: 8, weight: 0.5f }
+		{ count: 4, item: "thermal:lumium_powered_rail", random_bonus: 4, weight: 0.4f }
+		{ count: 8, item: "thermal:prismarine_rail", random_bonus: 8, weight: 0.5f }
+		{ count: 4, item: "thermal:prismarine_powered_rail", random_bonus: 4, weight: 0.4f }
+		{ count: 4, item: "thermal:crossover_rail", random_bonus: 4, weight: 0.3f }
+		{ item: "thermal:energy_minecart", weight: 0.15f }
+		{ item: "thermal:fluid_minecart", weight: 0.15f }
+		{ item: "thermal:underwater_minecart", weight: 0.15f }
+		{ item: "thermal:ender_tnt_minecart", weight: 0.05f }
+		{ item: "thermal:nuke_tnt_minecart", weight: 0.05f }
+	]
+	title: "热力系列"
+}

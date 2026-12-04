@@ -1,0 +1,286 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "zhongzhang"
+	group: ""
+	icon: "goety:void_echo"
+	id: "25E7BB51FD45A6A5"
+	images: [{
+		height: 7.5d
+		image: "goety:textures/entity/cultist/summon_apostle.png"
+		quest_enhance_exclude_from_box_selection: false
+		rotation: 0.0d
+		width: 7.5d
+		x: 0.0d
+		y: 0.0d
+	}]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			id: "1AD7C5CED1B3FD05"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "719D45F62DC19C9B"
+				title: "终章"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "6BDA208005623BFC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "5FCA38BDA2C901F9"
+				item: "mekanism:mekasuit_helmet"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "44A4651D28995C5C"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2A182370C4B2F197"
+				item: "mekanism:mekasuit_bodyarmor"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "7561633FBB250553"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "33586E8E8AFFBC50"
+				item: "mekanism:mekasuit_pants"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "21E08934C29CA93D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "14F5C2FD513A1F64"
+				item: "mekanism:mekasuit_boots"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5EBD02BA604CA2A6"]
+			id: "026B99330747D45F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "3CDE6B4505277FB3"
+				item: "mekanism:meka_tool"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			id: "179410CDF28F11CA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4B271A7AAC040B36"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "twilightforest:twilight_portal_miniature_structure"
+							ContentLocked: 1b
+							ContentType: "BLOCK"
+							CustomName: "暮色奖杯"
+							DisplayScale: 1.5f
+							DisplayY: -0.1f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -1.5d
+			y: 7.5d
+		}
+		{
+			id: "3993D046A0157696"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6146905470BBC4BF"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "aether:sun_spirit"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "天境奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 0.0d
+			y: 7.5d
+		}
+		{
+			id: "01466513EA735213"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "07B5507A677E27EA"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "refinedstorage:portable_grid"
+							ContentLocked: 1b
+							ContentType: "BLOCK"
+							CustomName: "RS奖杯"
+							DisplayScale: 1.2f
+							DisplayY: 0.0f
+							DisplayYaw: 4.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 1.5d
+			y: 7.5d
+		}
+		{
+			id: "6F0C4401A3347766"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E9CEF17F5043187"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "iceandfire:hippogryph"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "冰火奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 3.0d
+			y: 7.5d
+		}
+		{
+			id: "5E3E82BD103B1ECB"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "582FC870EF30FCB2"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "mekanism:robit"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "通用机械奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -3.0d
+			y: 7.5d
+		}
+		{
+			id: "21D5108F477CE324"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7CA8063C4D985C1A"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "ironfurnaces:million_furnace"
+							ContentLocked: 1b
+							ContentType: "BLOCK"
+							CustomName: "更多熔炉奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: -1.5d
+			y: 9.0d
+		}
+		{
+			id: "138D25850990B612"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1A3485C1F2ED2F4B"
+				item: {
+					Count: 1
+					id: "odventure_core:trophy_base"
+					tag: {
+						BlockEntityTag: {
+							ContentId: "minecraft:cow"
+							ContentLocked: 1b
+							ContentType: "ENTITY"
+							CustomName: "硕牛奖杯"
+							DisplayScale: 1.0f
+							DisplayY: 0.0f
+							DisplayYaw: 0.0f
+							NameLocked: 1b
+						}
+					}
+				}
+				match_nbt: true
+				type: "item"
+			}]
+			x: 1.5d
+			y: 9.0d
+		}
+	]
+	title: "终章"
+}

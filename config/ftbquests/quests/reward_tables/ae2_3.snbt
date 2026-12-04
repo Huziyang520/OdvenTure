@@ -1,0 +1,12 @@
+{
+	id: "6A3A59B75EEAA4B4"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{ item: "ae2:formation_core", random_bonus: 2 }
+		{ item: "ae2:annihilation_core", random_bonus: 3 }
+		{ item: "ae2:basic_card", random_bonus: 1, weight: 0.5f }
+		{ item: "ae2:advanced_card", weight: 0.3f }
+	]
+	title: "ae2 高级"
+}

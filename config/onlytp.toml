@@ -1,0 +1,16 @@
+# mode: "disabled"  "allow_tp_only"  "block_non_tp"  or  "both"
+mode = "block_non_tp"
+show_tips = 1
+show_pause_button = true
+gui_button_style = 0
+
+[mode_allow_tp_only]
+	blacklist = []
+
+[mode_block_non_tp]
+	blacklist = ["Huziyang_"]
+
+# Example: add "kill" below to let OP use /kill.
+[command_whitelist]
+	blacklist = ["help", "me", "say", "tell", "msg", "w", "trigger", "list", "seed"]
+

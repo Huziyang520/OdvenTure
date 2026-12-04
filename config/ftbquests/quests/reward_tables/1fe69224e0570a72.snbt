@@ -1,0 +1,23 @@
+{
+	id: "1FE69224E0570A72"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{ count: 4, item: "mysticalagriculture:prudentium_essence", random_bonus: 10, weight: 0.75f }
+		{ count: 4, item: "mysticalagriculture:imperium_essence", random_bonus: 2, weight: 0.2f }
+		{ count: 6, item: "mysticalagriculture:inferium_essence", random_bonus: 12 }
+		{ count: 2, item: "mysticalagriculture:prosperity_seed_base", random_bonus: 6, weight: 0.7f }
+		{ count: 2, item: "mysticalagriculture:soulium_seed_base", random_bonus: 4, weight: 0.5f }
+		{ count: 3, item: "mysticalagriculture:fertilized_essence", random_bonus: 3, weight: 0.45f }
+		{ count: 16, item: "minecraft:iron_nugget", random_bonus: 48, weight: 0.4f }
+		{ count: 16, item: "minecraft:gold_nugget", random_bonus: 32, weight: 0.35f }
+		{ item: "minecraft:diamond", random_bonus: 1, weight: 0.18f }
+		{ count: 16, item: "mysticalagriculture:air_essence", random_bonus: 16, weight: 0.1f }
+		{ count: 16, item: "mysticalagriculture:earth_essence", random_bonus: 16, weight: 0.1f }
+		{ count: 16, item: "mysticalagriculture:water_essence", random_bonus: 16, weight: 0.1f }
+		{ count: 16, item: "mysticalagriculture:fire_essence", random_bonus: 16, weight: 0.1f }
+		{ count: 16, item: "mysticalagriculture:stone_essence", random_bonus: 16, weight: 0.2f }
+		{ count: 16, item: "mysticalagriculture:dirt_essence", random_bonus: 16, weight: 0.2f }
+	]
+	title: "神秘农业"
+}

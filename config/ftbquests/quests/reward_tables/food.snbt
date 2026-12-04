@@ -1,0 +1,10 @@
+{
+	id: "3F0B23634A731ADE"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ count: 2, item: "minecraft:bread", random_bonus: 2 }
+		{ item: "minecraft:golden_carrot", random_bonus: 1, weight: 0.19f }
+	]
+	title: "基础食物"
+}

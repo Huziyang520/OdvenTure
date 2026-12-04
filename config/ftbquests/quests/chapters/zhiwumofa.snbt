@@ -1,0 +1,386 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "zhiwumofa"
+	group: "20D7E60231D2D40F"
+	icon: "botania:lexicon"
+	id: "4BB9146206482296"
+	images: [
+		{
+			height: 3.2d
+			image: "botania:block/alfheim_portal_activated"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.2d
+			x: -0.007482993197271526d
+			y: -0.023469387755106652d
+		}
+		{
+			height: 1.0d
+			image: "minecraft:item/charcoal"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.0d
+			x: -2.5d
+			y: -4.5d
+		}
+	]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"植物魔法的开篇从采集神秘花开始，做一个菜花袋，顺手采集一点神秘花。采花袋可以对着容器“卸货”。"
+				""
+				"提示：关闭&e植物魔法辞典&r后，可以对着植物魔法的物品“按住ctrl开始思索“。"
+				""
+				"你可能需要时常翻阅&e植物魔法辞典&r。"
+				""
+				"植物魔法的自动化与物流内容写在了本章中，而不是&b”存储与物流“&r篇章。"
+			]
+			id: "402F17FABD2C331F"
+			quest_enhance_disable_scroll_paging: false
+			shape: "square"
+			size: 1.6d
+			tasks: [{
+				id: "4682B98B96F14961"
+				item: "botania:flower_bag"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["402F17FABD2C331F"]
+			description: [
+				"用水桶右键来装水。现在，做一朵白雏菊。"
+				""
+				"向其丢水桶也可以装水，然后你需要想办法回收水桶（比如精妙系列的磁铁升级）。注意，编写样板时，水桶要放在第一个。"
+			]
+			id: "0DD6D46DEE9A2BA7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7997230356538D01"
+					item: "minecraft:water_bucket"
+					type: "item"
+				}
+				{
+					id: "1F059595DE4FB222"
+					item: "quark:chute"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "690E12F46588B19B"
+				item: "botania:apothecary_default"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0DD6D46DEE9A2BA7"]
+			id: "41E29F198E54AB66"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "393D6F3074C8A731"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			tasks: [{
+				id: "480EC0B29F1D2B45"
+				item: "botania:pure_daisy"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["41E29F198E54AB66"]
+			description: [
+				"植物魔法的基础材料，建议用子网做成被动产线。"
+				""
+				"一个白雏菊可以转化周围8格的原木或者石头，而一个没有ME控制器的AE网络只有8个频道，如果你想要最大化利用白雏菊，你需要增加控制器。"
+				""
+				"实际上也可以用植物魔法的方法实现自动化。"
+				"{image:ftbquests:textures/pictures/001.png width:130 height:100 align:center}"
+			]
+			id: "0F80618A1BFD79A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "08A876021D2DE87E"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "5FA5E3063646FE8B"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "327616157963C4CF"
+					item: "botania:livingwood_log"
+					type: "item"
+				}
+				{
+					id: "2C440D3DAC6A10E5"
+					item: "botania:livingrock"
+					type: "item"
+				}
+			]
+			title: "活木与活石"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["2EC0B749E448AACA"]
+			description: ["自动化的好帮手。"]
+			id: "487A5FAE0BF17D74"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "479F64A61B67A5D2"
+				item: "botania:hopperhock"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["41E29F198E54AB66"]
+			description: [
+				"吸收燃料然后产魔。"
+				""
+				"想办法给它持续提供掉落物形式的燃料，比如投掷器，还有。。。"
+			]
+			id: "7F23BECB910331BD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "7AEF3946030CBF17"
+					item: "botania:endoflame"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "33DF9D1E5A81DE41"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+				{
+					id: "7956989EE3A41103"
+					item: "quark:chute"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "43B06698973489C4"
+				item: "botania:endoflame"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0F80618A1BFD79A5"]
+			description: ["接收物品输入，并向下丢出，类似于溜槽，不过丢下的物品一段时间内不会被漏斗花拾取。"]
+			id: "3EFD2AD1AEDDDB85"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "15373F8DBA64EDC1"
+				item: "botania:open_crate"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4ED6E7E711BBA37A"
+				item: "botania:open_crate"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["0F80618A1BFD79A5"]
+			description: [
+				"接受产能花的魔力输入，然后向魔力池输出。"
+				""
+				"需要用&e森林法杖&r进行配置。"
+			]
+			id: "7AF1777A200B7447"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "0D209206ED1C368A"
+				item: "botania:mana_spreader"
+				type: "item"
+			}]
+			tasks: [{
+				id: "750A3A279E936CA4"
+				item: "botania:mana_spreader"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["05E155E32B07FA0F"]
+			id: "2EC0B749E448AACA"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0C86B31EC40A06D6"
+				item: "botania:runic_altar"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["0F80618A1BFD79A5"]
+			id: "05E155E32B07FA0F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "156397DB20C6E256"
+					item: "botania:mana_pool"
+					type: "item"
+				}
+				{
+					id: "38907B0A23CDDA31"
+					item: "ae2:annihilation_plane"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3146B8163BD563A4"
+				item: "botania:mana_pool"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["2EC0B749E448AACA"]
+			id: "32DA17FCB3C77C53"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "529412A78EE51686"
+				item: "botania:terra_plate"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["05E155E32B07FA0F"]
+			id: "474BA1BF2859240C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "71C2C5D1845C98F7"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				id: "6134108A76A48EC1"
+				item: "botania:manasteel_ingot"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["05E155E32B07FA0F"]
+			id: "3D095A2D5B1E11A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6FBA531D86197931"
+				item: "botania:mana_diamond"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0A27AF530BFF6CF8"
+				item: "botania:mana_diamond"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["05E155E32B07FA0F"]
+			id: "01CAF70C74EAD862"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "10A836FC4E45983C"
+				item: "botania:mana_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "02B7E12ECC0F42B6"
+				item: "botania:mana_pearl"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["05E155E32B07FA0F"]
+			id: "23DE6BF882D176EE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3C0AD8566C44DE02"
+				item: "botania:quartz_mana"
+				type: "item"
+			}]
+			tasks: [{
+				id: "0168E1AF46115327"
+				item: "botania:quartz_mana"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["41E29F198E54AB66"]
+			id: "17F55DF8D5CCC684"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0DC346113719DBD4"
+				item: "botania:hydroangeas"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1AEADF547338A481"
+				item: "botania:hydroangeas"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["32DA17FCB3C77C53"]
+			id: "12A294F94251200A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "03C05261CDA78664"
+				item: "botania:terrasteel_ingot"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -13.5d
+		}
+	]
+	title: "植物魔法"
+}

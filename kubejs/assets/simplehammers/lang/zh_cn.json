@@ -1,0 +1,21 @@
+{
+    "item.simplehammers.hammer": "锤子",
+    "item.simplehammers.hammer.description": "一个简单的锤子，可以用来敲打方块。",
+    "item.simplehammers.wooden_hammer": "木制锤子",
+    "item.simplehammers.stone_hammer": "石制锤子",
+    "item.simplehammers.iron_hammer": "铁制锤子",
+    "item.simplehammers.golden_hammer": "金制锤子",
+    "item.simplehammers.diamond_hammer": "钻石锤子",
+    "item.simplehammers.netherite_hammer": "下界合金锤子",
+    "item.simplehammers.emerald_hammer": "绿宝石锤子",
+    "item.simplehammers.copper_hammer": "铜制锤子",
+    "item.simplehammers.wooden_hammer_head": "木制锤头",
+    "item.simplehammers.stone_hammer_head": "石制锤头",
+    "item.simplehammers.iron_hammer_head": "铁制锤头",
+    "item.simplehammers.golden_hammer_head": "金制锤头",
+    "item.simplehammers.diamond_hammer_head": "钻石锤头",
+    "item.simplehammers.netherite_hammer_head": "下界合金锤头",
+    "item.simplehammers.emerald_hammer_head": "绿宝石锤头",
+    "item.simplehammers.copper_hammer_head": "铜制锤头",
+    "item.simplehammers.wooden_handle": "木制锤柄"
+}

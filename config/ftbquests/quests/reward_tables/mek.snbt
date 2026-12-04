@@ -1,0 +1,14 @@
+{
+	id: "43379FCFD48D820A"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{ item: "mekanism:basic_control_circuit", random_bonus: 2 }
+		{ item: "mekanism:advanced_control_circuit", weight: 0.1f }
+		{ item: "mekanism:elite_control_circuit", weight: 0.037f }
+		{ item: "mekanism:alloy_infused", random_bonus: 2 }
+		{ item: "mekanism:alloy_reinforced", weight: 0.2f }
+		{ item: "mekanism:steel_casing", random_bonus: 1, weight: 0.5f }
+	]
+	title: "Mek基础资源"
+}

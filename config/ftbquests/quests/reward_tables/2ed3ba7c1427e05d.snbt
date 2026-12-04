@@ -1,0 +1,15 @@
+{
+	id: "2ED3BA7C1427E05D"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ count: 3, item: "minecraft:iron_ingot" }
+		{ count: 5, item: "minecraft:copper_ingot" }
+		{ count: 8, item: "minecraft:redstone" }
+		{ item: "minecraft:diamond", weight: 0.2f }
+		{ count: 6, item: "minecraft:lapis_lazuli" }
+		{ count: 6, item: "minecraft:quartz" }
+		{ item: "minecraft:netherite_upgrade_smithing_template", weight: 0.02f }
+	]
+	title: "原版基础资源"
+}

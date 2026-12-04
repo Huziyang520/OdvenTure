@@ -1,0 +1,49 @@
+{
+	id: "5C8977F26EB65506"
+	loot_size: 1
+	order_index: 15
+	rewards: [
+		{ count: 2, item: "sophisticatedbackpacks:upgrade_base", random_bonus: 1 }
+		{ count: 2, item: "sophisticatedstorage:upgrade_base", random_bonus: 2 }
+		{
+			item: {
+				Count: 1
+				id: "sophisticatedstorage:packing_tape"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 0.8f
+		}
+		{
+			item: {
+				Count: 1
+				id: "sophisticatedstorage:super_packing_tape"
+				tag: {
+					Damage: 0
+				}
+			}
+			weight: 0.15f
+		}
+		{
+			item: {
+				Count: 1
+				id: "sophisticatedstorage:barrel"
+				tag: {
+					woodType: "oak"
+				}
+			}
+			weight: 0.81f
+		}
+		{ item: "sophisticatedbackpacks:backpack", weight: 0.6f }
+		{ item: "sophisticatedstorage:stack_upgrade_tier_1", random_bonus: 1, weight: 0.4f }
+		{ item: "immersiveengineering:ersatz_leather", random_bonus: 2, weight: 0.5f }
+		{ item: "storagedrawers:oak_full_drawers_1", weight: 0.8f }
+		{ item: "storagedrawers:obsidian_storage_upgrade", random_bonus: 1, weight: 0.4f }
+		{ count: 2, item: "storagedrawers:upgrade_template", random_bonus: 2 }
+		{ count: 4, item: "toms_storage:ts.inventory_cable", random_bonus: 4 }
+		{ count: 4, item: "ae2:fluix_glass_cable", random_bonus: 2, weight: 0.1f }
+		{ count: 4, item: "refinedstorage:cable", random_bonus: 2, weight: 0.1f }
+	]
+	title: "存储与物流"
+}

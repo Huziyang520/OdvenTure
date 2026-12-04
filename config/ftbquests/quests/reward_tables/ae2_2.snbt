@@ -1,0 +1,12 @@
+{
+	id: "01807AE6CDE0A934"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ count: 4, item: "ae2:certus_quartz_dust", random_bonus: 1 }
+		{ count: 3, item: "ae2:fluix_dust", random_bonus: 1 }
+		{ count: 3, item: "ae2:charged_certus_quartz_crystal", random_bonus: 1 }
+		{ item: "ae2:ender_dust", random_bonus: 1, weight: 0.5f }
+	]
+	title: "ae2 进阶"
+}

@@ -1,0 +1,1398 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "kaipian"
+	group: ""
+	icon: "minecraft:grass_block"
+	id: "44BEA5F47D04A44E"
+	images: [
+		{
+			height: 3.0d
+			image: "minecraft:item/nether_star"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: -5.043197278911592d
+			y: -7.064625850340143d
+		}
+		{
+			height: 1.6d
+			image: "minecraft:block/sculk_catalyst_side_bloom"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 1.6d
+			x: 5.5d
+			y: -4.5d
+		}
+	]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [{
+		id: "04AB54654C87108B"
+		linked_quest: "62D044CB33E6218F"
+		shape: "pentagon"
+		size: 1.3d
+		x: 0.0d
+		y: -18.0d
+	}]
+	quests: [
+		{
+			id: "2F8AB36B3E712D48"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0E226E8D3223E7ED"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "square"
+			size: 1.5d
+			tasks: [{
+				id: "4641F3D42973A04E"
+				title: "开篇"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: ["第一块铁锭。"]
+			id: "7FA81235B1D77D89"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "48D6563E31F6C59F"
+					item: "minecraft:coal"
+					type: "item"
+				}
+				{
+					id: "7D59D7EF1A0CCA10"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				id: "07E3D0BB5DA017E6"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			id: "1F8355BED2A320A6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "17CE50E120042781"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2D5D77AE5786295F"
+					table_id: 4604261169600016727L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3A16821F37DD46B2"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4462AC1151A90442"]
+			id: "0200870844570254"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "265018301712160D"
+					item: "easy_villagers:iron_farm"
+					type: "item"
+				}
+				{
+					id: "4A25D627C067400B"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "7F8F6AA9AE0062B6"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1FFE6ADE5E0DCC50"
+				item: "easy_villagers:iron_farm"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7FA81235B1D77D89"]
+			id: "55F0364A8A05FC71"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5F1ABE0B1BE274DB"
+				table_id: 4542763558491069150L
+				type: "random"
+			}]
+			tasks: [{
+				id: "279E7FDD58D37D75"
+				item: "minecraft:water_bucket"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["55F0364A8A05FC71"]
+			description: [
+				"无限供水,会向周围的容器自动输出。"
+				""
+				"周围不要放沉浸工程的流体阀。。。"
+			]
+			id: "034281A4CFCA3356"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A88150F0F8630A3"
+				item: "mysticalagriculture:water_essence"
+				type: "item"
+			}]
+			tasks: [{
+				id: "094A6269BFE6C30A"
+				item: "goety:haunted_jug"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7FA81235B1D77D89"]
+			id: "4462AC1151A90442"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "111A7A61F93F2372"
+				item: {
+					Count: 1
+					id: "immersiveengineering:metal_barrel"
+					tag: {
+						BlockEntityTag: {
+							ForgeCaps: { }
+							id: "immersiveengineering:metalbarrel"
+							sideConfig: [I;
+								2
+								1
+							]
+							tank: {
+								Amount: 12000
+								FluidName: "minecraft:lava"
+							}
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "3357B784683BA2BE"
+				item: "minecraft:lava_bucket"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["034281A4CFCA3356"]
+			description: [""]
+			hide_dependency_lines: true
+			icon_scale: 1.2d
+			id: "7802E24E2376A4D2"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "594CD267021ABEC2"
+				type: "xp_levels"
+				xp_levels: 5
+			}]
+			shape: "pentagon"
+			size: 1.6d
+			subtitle: "致敬传奇科技模组——懒人厨房。"
+			tasks: [{
+				id: "4C2FC52888F71013"
+				item: "cookingforblockheads:sink"
+				type: "item"
+			}]
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: [
+				"指南针搜索ancient city。"
+				""
+				"那里有丰厚的宝藏，以及强大的敌人！"
+			]
+			hide_dependency_lines: true
+			icon: "minecraft:sculk_shrieker"
+			icon_scale: 1.3d
+			id: "01D6905716FB2B63"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "412A0D50228C7EAE"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "69D02676CB15DACD"
+					item: "cagedmobs:warden_receptor"
+					type: "item"
+				}
+				{
+					id: "707DA120CCAEC88C"
+					item: "minecraft:ward_armor_trim_smithing_template"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "12B8FC0B9BDB5EB2"
+				type: "kill"
+				value: 1L
+			}]
+			title: "战胜强敌！"
+			x: 3.994897959183646d
+			y: -4.540816326530624d
+		}
+		{
+			id: "6992672AA1A7FB3D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "77AEE52D28CFB594"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "389B38C35F3677E4"
+				item: "minecraft:redstone"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			id: "0095F6F673E6066B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "5F7E5548935F1CC9"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4F0CB0BDED5A6997"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.5d
+		}
+		{
+			id: "06A7968547F31DC8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "0AABD40EA571595E"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "48B6D15650038850"
+				item: "minecraft:gold_ingot"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["06A7968547F31DC8"]
+			description: ["在下界y=15左右最多。"]
+			id: "7C0D308F1F7F01B0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68706808A4F25450"
+				item: "minecraft:ancient_debris"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7B10E21584364C78"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			id: "3C3C49C1547839E8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 6
+				id: "7590BFB9621AC14D"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "2BE1B27E6F621A16"
+				item: "minecraft:lapis_lazuli"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -3.5d
+		}
+		{
+			description: ["记得保留至少一个。。。"]
+			id: "00EFFE7B1592A963"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "34FCA81A0F52371B"
+					item: "minecraft:netherite_upgrade_smithing_template"
+					type: "item"
+				}
+				{
+					id: "0CD80A60CDF38023"
+					item: "minecraft:diamond"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			tasks: [{
+				id: "48DFB6124E137983"
+				item: "minecraft:netherite_upgrade_smithing_template"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -0.5d
+		}
+		{
+			description: ["解毒。。。"]
+			id: "4F75D202C1522EF6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22F3C1E4BAD2B83A"
+				item: {
+					Count: 1
+					id: "immersiveengineering:wooden_barrel"
+					tag: {
+						BlockEntityTag: {
+							ForgeCaps: { }
+							id: "immersiveengineering:woodenbarrel"
+							sideConfig: [I;
+								2
+								1
+							]
+							tank: {
+								Amount: 12000
+								FluidName: "minecraft:milk"
+							}
+						}
+						display: {
+							Lore: ["\"(+NBT)\""]
+						}
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "4DB0F7C95119B785"
+				item: "minecraft:milk_bucket"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1F8355BED2A320A6"]
+			id: "01257A3946EEE70A"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5DB3C8C298C5C774"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:protection"
+							lvl: 4s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				advancement: "minecraft:story/shiny_gear"
+				criterion: ""
+				id: "7CA55D92E1D8DE82"
+				type: "advancement"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"00EFFE7B1592A963"
+				"7C0D308F1F7F01B0"
+				"01257A3946EEE70A"
+			]
+			hide_dependency_lines: true
+			id: "65FAFB73E6A7FDC2"
+			optional: true
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "07C23722B6946355"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			tasks: [{
+				advancement: "minecraft:nether/netherite_armor"
+				criterion: ""
+				id: "34565C330DBF61A3"
+				type: "advancement"
+			}]
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1F8355BED2A320A6"]
+			description: ["前往下界！"]
+			id: "7F4B4754E333DE6C"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "72292174272B9069"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			tasks: [{
+				count: 10L
+				id: "02F468E02F1BF31E"
+				item: { Count: 10, id: "minecraft:obsidian" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: [
+				"穿戴金质装备，猪灵会把你当成朋友，除非你做出某些出格的行为。"
+				""
+				"可以用金锭跟猪灵交易。"
+				""
+				"其他禁止物品无法以物易物，猪灵会将其私吞。"
+			]
+			icon: "minecraft:respawn_anchor"
+			id: "6C90CDEF5EC1F083"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3CE68E80DEA1964D"
+					item: {
+						Count: 1
+						id: "minecraft:golden_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "19DE243585402ACC"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					id: "0B97221FC7D3D9A0"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "17B924136CC5DB28"
+				title: "下界之旅"
+				type: "dimension"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6C90CDEF5EC1F083"]
+			description: [
+				"潜行右键可以拿起猪灵，但这会惹怒周围的猪灵。"
+				""
+				"请将拿起的猪灵直接放在交易器中。"
+			]
+			id: "1C6E14A12B0393DE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4C71144230B074E3"
+				item: "minecraft:raw_gold"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4037C453FF096A56"
+				item: "easy_piglins:piglin"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			id: "1B1FF8A37D3737F9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 3
+				id: "431152331038AD72"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			tasks: [{
+				id: "14898009A1B69C0C"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["6C90CDEF5EC1F083"]
+			hide_dependency_lines: true
+			id: "4A69471D2D7CE2A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4A9C871146390AAB"
+				item: "minecraft:blaze_rod"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "minecraft:blaze"
+				id: "1FD897BE76931E0A"
+				type: "kill"
+				value: 2L
+			}]
+			x: -1.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"1B1FF8A37D3737F9"
+				"4A69471D2D7CE2A4"
+				"6C90CDEF5EC1F083"
+			]
+			id: "2E6B2235040102BA"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "0E48CCD9EB77BC2C"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			tasks: [{
+				id: "543C8EF026570FF7"
+				item: "minecraft:ender_eye"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1C6E14A12B0393DE"]
+			id: "6601CDE314A362D0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0E09C1985740F054"
+				item: "minecraft:nether_wart"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7315B87DEDDC8C54"
+				item: "easy_piglins:barterer"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6C90CDEF5EC1F083"]
+			hide_dependency_lines: true
+			id: "468F32B8DDBF2504"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5CFC81B299391A69"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					count: 2
+					id: "294568AFD0A04880"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:soul_speed"
+								lvl: 3s
+							}]
+						}
+					}
+					random_bonus: 1
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			tasks: [{
+				id: "7A070F9BD39926DD"
+				item: {
+					Count: 1
+					id: "minecraft:enchanted_book"
+					tag: {
+						StoredEnchantments: [{
+							id: "minecraft:soul_speed"
+							lvl: 3s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2E6B2235040102BA"]
+			id: "2CD35A80ED6CC05F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "77EF458CD8771BF4"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "48D381357F361A15"
+					item: "waystones:sandy_waystone"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				icon: "supplementaries:enderman_head"
+				id: "2696F0114E2DE4E2"
+				type: "dimension"
+			}]
+			title: "末地之旅"
+			x: 0.0d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: ["击杀末影龙后，通过折跃门前往外岛。"]
+			icon: "minecraft:dragon_head"
+			icon_scale: 1.3d
+			id: "261855D08B386E75"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "00853A9E58DD86B8"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FDFD46799AB42A6"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "minecraft:ender_dragon"
+				id: "65F720162EA7568A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: -13.6d
+		}
+		{
+			dependencies: ["6C90CDEF5EC1F083"]
+			description: ["现在，击杀凋零骷髅必定掉落头颅碎片。"]
+			id: "0CADC24F566550C8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "2ED5C25FB39D5F77"
+					item: "wstweaks:fragment"
+					type: "item"
+				}
+				{
+					id: "26D207351E5ACABA"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "18F0E23F6D5CCAC3"
+				item: "wstweaks:fragment"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"2F536C8079DAEFA0"
+				"0CADC24F566550C8"
+			]
+			hide_dependency_lines: true
+			id: "5451EE247A7173B3"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [
+				{
+					id: "5E1CAEE410D36642"
+					item: {
+						Count: 1
+						id: "wstweaks:lava_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "025EDE0A09165C28"
+					item: {
+						Count: 1
+						id: "wstweaks:blaze_blade"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			x: -7.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0CADC24F566550C8"]
+			icon: "minecraft:wither_skeleton_skull"
+			id: "2F536C8079DAEFA0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3E99BFB075E8255E"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			shape: "hexagon"
+			size: 1.6d
+			tasks: [{
+				entity: "minecraft:wither"
+				id: "1D57229A40158AC3"
+				type: "kill"
+				value: 1L
+			}]
+			x: -2.9571428571428697d
+			y: -6.960714285714289d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: [
+				"游戏开始。"
+				""
+				"在末地船中找到鞘翅，你还可以找到龙首。"
+			]
+			id: "240745837DD27BD7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "3D70CC59521E3CF5"
+					item: {
+						Count: 1
+						id: "minecraft:enchanted_book"
+						tag: {
+							StoredEnchantments: [{
+								id: "minecraft:unbreaking"
+								lvl: 3s
+							}]
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "7941CE93227B76C4"
+					table_id: 3374245587907502173L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 1.3d
+			tasks: [{
+				id: "0D84A2DC8AD9A25D"
+				item: {
+					Count: 1
+					id: "minecraft:elytra"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -16.25d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: ["用玻璃瓶接龙息。"]
+			hide_dependency_lines: true
+			id: "48E9A559580F4C37"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "3154DF80A8D0E956"
+					item: "minecraft:dragon_breath"
+					type: "item"
+				}
+				{
+					id: "385051489B299A72"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "7119A21F185D2E0D"
+				item: "minecraft:dragon_breath"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["48E9A559580F4C37"]
+			description: ["用来重置祸乱鬼魅模组【暗夜巫妖】【虚空之花】【黑曜巨石柱】【下界铁掌】BOSS结构。"]
+			hide_dependency_lines: true
+			id: "137E3FB3BAA4D5F7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "259333EB6DFD0E0A"
+				item: "bosses_of_mass_destruction:brimstone_nectar"
+				type: "item"
+			}]
+			tasks: [{
+				id: "64411D5B899865D8"
+				item: "bosses_of_mass_destruction:brimstone_nectar"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			id: "01CAC795A93F9392"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7EFA0B4605153887"
+				table_id: 4604261169600016727L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0EFC9F7CEEF43722"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C90CDEF5EC1F083"]
+			description: ["可恶，这些烦人的家伙。。。"]
+			hide_dependency_lines: true
+			id: "2B4B5D9635B84827"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7C7A86B828C4D0E7"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+						Enchantments: [{
+							id: "minecraft:mending"
+							lvl: 1s
+						}]
+						RepairCost: 1
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6A5B67BE0907F532"
+					item: "alexsmobs:mosquito_larva"
+					type: "item"
+				}
+				{
+					id: "7E5F81FCB43EB66A"
+					item: "alexsmobs:mosquito_proboscis"
+					type: "item"
+				}
+			]
+			x: 5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: [
+				"去末地城不要一直带着盾牌。。。"
+				""
+				"在合成界面，用复刻凝胶对着武器/工具/装备围一圈，可以进行复制。"
+				""
+				"复制获得的物品耐久为1，且不会继承经验修补魔咒。"
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:mimicream"
+			id: "78ED30158C748BC4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1E5D1969CAE95A17"
+				item: "alexsmobs:mimicream"
+				type: "item"
+			}]
+			tasks: [{
+				entity: "alexsmobs:mimicube"
+				id: "2E6B98095AAD1C22"
+				type: "kill"
+				value: 3L
+			}]
+			x: 1.5d
+			y: -13.5d
+		}
+		{
+			dependencies: [
+				"2B4B5D9635B84827"
+				"05B9BA9178802676"
+			]
+			description: ["将神秘蠕虫丢入虚空即可召唤。"]
+			hide_dependency_lines: true
+			icon: "alexsmobs:mysterious_worm"
+			id: "7C4E7FC9ED854F04"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1DA950E6499C3ACE"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [
+				{
+					entity: "alexsmobs:void_worm"
+					id: "52A2F3852977221E"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "alexsmobs:void_worm_part"
+					id: "4C21D2EBB5FA94EF"
+					type: "kill"
+					value: 1L
+				}
+			]
+			x: 2.5d
+			y: -15.5d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: ["其实并没有什么威胁。"]
+			hide_dependency_lines: true
+			id: "05B9BA9178802676"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2A9C5578D94EB4EF"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6060E576C43B4BC9"
+				item: "alexsmobs:capsid"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -15.5d
+		}
+		{
+			dependencies: [
+				"7C4E7FC9ED854F04"
+				"7C0D308F1F7F01B0"
+			]
+			description: ["开启通往重生点的门。"]
+			hide_dependency_lines: true
+			id: "64D537FFE58F3C0E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5A16822AA689F508"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1B3DC5594E37C367"
+				item: {
+					Count: 1
+					id: "alexsmobs:dimensional_carver"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: -17.0d
+		}
+		{
+			dependencies: [
+				"64D537FFE58F3C0E"
+				"05B9BA9178802676"
+			]
+			description: ["传送到千里之外（一百万格！）。"]
+			hide_dependency_lines: true
+			id: "09EF8878B84D6112"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "13AAA6F522C31CC5"
+				item: "minecraft:netherite_scrap"
+				type: "item"
+			}]
+			tasks: [{
+				id: "366593EEEBEE1DC8"
+				item: {
+					Count: 1
+					id: "alexsmobs:shattered_dimensional_carver"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 2.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["2CD35A80ED6CC05F"]
+			description: [
+				"在末地边境附近找到它们。"
+				""
+				"注意，Java版存在末地环的bug，使用破碎的维度撕裂者可能让你传送至虚空！请确保你有飞行能力。"
+			]
+			hide_dependency_lines: true
+			icon: "alexsmobs:farseer_arm"
+			id: "26016A3635106465"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2C615A0909984BED"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			tasks: [{
+				entity: "alexsmobs:farseer"
+				id: "3D5F4D98EFCEA075"
+				type: "kill"
+				value: 1L
+			}]
+			x: -1.5d
+			y: -17.0d
+		}
+		{
+			dependencies: [
+				"26016A3635106465"
+				"2F536C8079DAEFA0"
+			]
+			description: [""]
+			hide_dependency_lines: true
+			id: "642E5B37380350C3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1621760E126BF5A8"
+				table_id: 3374245587907502173L
+				type: "random"
+			}]
+			subtitle: "？！转换桌 ？！"
+			tasks: [{
+				id: "35F6C66EDAB1B3DF"
+				item: "alexsmobs:transmutation_table"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -17.0d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: ["3×3范围挖掘。"]
+			id: "779885421C69E457"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "54E22868BDB31E45"
+					table_id: 4542763558491069150L
+					type: "random"
+				}
+				{
+					id: "5F1C2AA83DC9E5D6"
+					item: {
+						Count: 1
+						id: "simplehammers:iron_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "21589A1CDC05F385"
+				item: {
+					Count: 1
+					id: "simplehammers:stone_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F8355BED2A320A6"]
+			description: [
+				"&e打磨&r：先抹上补土，再用砂纸打磨，翻面后重复，恢复全部耐久。"
+				""
+				"&e升级&r：在伤害，速度，耐久度，战利品中选择一项属性进行提升。"
+				""
+				"&e外观&r：武器升级时可以增加可选择外观数。"
+				""
+				"&e能力&r：升级可以获得能力，只能选择一种。"
+			]
+			hide_dependency_lines: true
+			id: "5676B6358E62B676"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5AF9369B98507E80"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			tasks: [{
+				id: "313C184D52F5A0F9"
+				item: "weaponmaster:workstation"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1F8355BED2A320A6"]
+			description: [
+				"做好后选择一把武器。"
+				""
+				"武器大师的武器可以不断成长。"
+				""
+				"你可以翻阅开局自带的蓝图绑定器查看本模组相关知识。"
+			]
+			hide_dependency_lines: true
+			id: "33E7CBD39937F3AC"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "4E1F8B0F809C0F36"
+				item: "weaponmaster:weaponkit"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2F536C8079DAEFA0"]
+			id: "46F97ABD2A4E45D6"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3CAC30CF4BA808D5"
+				item: "minecraft:beacon"
+				type: "item"
+			}]
+			tasks: [{
+				id: "554BE7B0302CB372"
+				item: "minecraft:beacon"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["261855D08B386E75"]
+			description: ["复活吧，我的龙！"]
+			hide_dependency_lines: true
+			id: "781BDA61024E5567"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4F498BB04B288649"
+				item: "minecraft:end_crystal"
+				type: "item"
+			}]
+			tasks: [{
+				id: "7EA2F6B5D1C8B2B9"
+				item: "minecraft:end_crystal"
+				type: "item"
+			}]
+			x: -1.5d
+			y: -13.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: [""]
+			id: "352E8F2C0CC25C96"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0EC21A7CABA93E37"
+					item: "botanypots:terracotta_hopper_botany_pot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "27673C8CC8D471A6"
+					table_id: 4542763558491069150L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1A8B2B3BFCB588E6"
+				item: "botanypots:terracotta_botany_pot"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2F8AB36B3E712D48"]
+			description: ["早期两倍矿。"]
+			id: "6F3438018D03AB7B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "68C31E1BE32C2DF9"
+				item: {
+					Count: 1
+					id: "alltheores:copper_ore_hammer"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "43095FA312A7FBEA"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "alltheores:ore_hammers"
+					}
+				}
+				title: "Any #alltheores:ore_hammers"
+				type: "item"
+			}]
+			title: "矿锤"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			id: "46AE7D6462E37541"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "6AD88103C6A23C4F"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "4BEF26D792A07727"
+				item: "minecraft:amethyst_shard"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4A69471D2D7CE2A4"]
+			id: "4AD2C5AC88A86441"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "32BEC1BBE977CC50"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "14EEA112B055A89B"
+					item: "minecraft:nether_wart"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1588184E508B5DB2"
+				item: "minecraft:brewing_stand"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -9.0d
+		}
+	]
+	subtitle: ["冒险是科技的调味料"]
+	title: "开篇"
+}

@@ -1,0 +1,20 @@
+{
+	id: "0CB4A7132CA27D0B"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{ count: 2, item: "immersiveengineering:rs_engineering", random_bonus: 2, weight: 1.6f }
+		{ item: "immersiveengineering:heavy_engineering", random_bonus: 2, weight: 0.5f }
+		{ count: 2, item: "immersiveengineering:light_engineering", random_bonus: 4, weight: 1.6f }
+		{ item: "immersiveengineering:storage_steel", random_bonus: 2, weight: 0.2f }
+		{ count: 2, item: "immersiveengineering:sheetmetal_steel", random_bonus: 2, weight: 0.5f }
+		{ count: 2, item: "immersiveengineering:sheetmetal_iron", random_bonus: 5, weight: 0.6f }
+		{ count: 2, item: "immersiveengineering:fluid_pipe", random_bonus: 6, weight: 0.7f }
+		{ count: 2, item: "immersiveengineering:conveyor_basic", random_bonus: 6, weight: 0.7f }
+		{ count: 2, item: "immersiveengineering:steel_fence", random_bonus: 4, weight: 0.25f }
+		{ count: 2, item: "immersiveengineering:treated_fence", random_bonus: 6, weight: 0.25f }
+		{ count: 2, item: "immersiveengineering:treated_wood_horizontal", random_bonus: 6 }
+		{ item: "immersiveengineering:steel_scaffolding_standard", random_bonus: 3 }
+	]
+	title: "IE多方块"
+}

@@ -1,0 +1,22 @@
+{
+	id: "7A3F9C2E1D5B8046"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{ count: 4, item: "create:andesite_alloy", random_bonus: 2 }
+		{ count: 2, item: "alltheores:iron_plate", random_bonus: 2 }
+		{ count: 2, item: "alltheores:copper_plate", random_bonus: 2 }
+		{ count: 2, item: "alltheores:zinc_ingot", random_bonus: 1 }
+		{ count: 2, item: "alltheores:brass_ingot", random_bonus: 1 }
+		{ count: 2, item: "alltheores:brass_plate", random_bonus: 1 }
+		{ item: "create:electron_tube", random_bonus: 1 }
+		{ item: "create:precision_mechanism", random_bonus: 1, weight: 0.3f }
+		{ count: 4, item: "create:cogwheel", random_bonus: 2 }
+		{ count: 2, item: "create:large_cogwheel", random_bonus: 2 }
+		{ count: 4, item: "create:shaft", random_bonus: 2 }
+		{ item: "create:andesite_casing", random_bonus: 2 }
+		{ item: "create:copper_casing", random_bonus: 1, weight: 0.5f }
+		{ item: "create:brass_casing", random_bonus: 1, weight: 0.3f }
+	]
+	title: "机械动力基础"
+}

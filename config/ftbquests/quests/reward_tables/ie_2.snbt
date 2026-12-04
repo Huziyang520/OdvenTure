@@ -1,0 +1,20 @@
+{
+	id: "73080F24A4DB90B6"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{ count: 6, item: "immersiveengineering:connector_lv", random_bonus: 4 }
+		{ count: 4, item: "immersiveengineering:connector_mv", random_bonus: 3, weight: 0.5f }
+		{ count: 3, item: "immersiveengineering:connector_hv", random_bonus: 2, weight: 0.2f }
+		{ count: 6, item: "immersiveengineering:connector_lv_relay", random_bonus: 4 }
+		{ count: 4, item: "immersiveengineering:connector_mv_relay", random_bonus: 3, weight: 0.5f }
+		{ count: 3, item: "immersiveengineering:connector_hv_relay", random_bonus: 2, weight: 0.2f }
+		{ count: 8, item: "immersiveengineering:wirecoil_copper", random_bonus: 2 }
+		{ count: 5, item: "immersiveengineering:wirecoil_electrum", random_bonus: 1, weight: 0.5f }
+		{ count: 3, item: "immersiveengineering:wirecoil_steel", random_bonus: 1, weight: 0.2f }
+		{ count: 32, item: "immersiveengineering:wirecoil_copper", weight: 0.05f }
+		{ count: 22, item: "immersiveengineering:wirecoil_electrum", weight: 0.05f }
+		{ count: 18, item: "immersiveengineering:wirecoil_steel", weight: 0.04f }
+	]
+	title: "IE电网"
+}

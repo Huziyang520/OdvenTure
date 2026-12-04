@@ -1,0 +1,231 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "keji-gongyexianfeng-fanyingdui"
+	group: "66EAA9D54FB968A2"
+	icon: "industrialforegoing:mycelial_reactor"
+	id: "0C4EA18D1065A58E"
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"每个发电机都要自动化产电，然后摆放在反应堆周围（实际上保证处于加载区块内即可），反应堆即可产电（每个发电机位置任意）。"
+				""
+				"如果你对各个发电机的维持很有信心，你可以堆量反应堆。"
+			]
+			id: "37EE7880A9B69CD1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 2
+				id: "6BE6E8B7261D16A1"
+				item: "industrialforegoing:machine_frame_supreme"
+				type: "item"
+			}]
+			size: 1.6d
+			subtitle: "没人觉得这很神圣吗？"
+			tasks: [{
+				id: "520066752C354702"
+				item: "industrialforegoing:mycelial_reactor"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7A6C429D2D0970AA"]
+			id: "5842BAC9A085C530"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "21A580A8C8C1DEAD"
+				item: "industrialforegoing:mycelial_furnace"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "3F2D7CE0A77D32C4"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "7F72A5AE0DD30DA5"
+				item: "industrialforegoing:mycelial_slimey"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7A6C429D2D0970AA"]
+			id: "0CE344E60B2FD35D"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6144DD27801BAD43"
+				item: "industrialforegoing:mycelial_culinary"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "4CEA4744265C6D89"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "765B13B0287FA447"
+				item: "industrialforegoing:mycelial_potion"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "5AA9054CFF78047F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "32D877EBBB34FA26"
+				item: "industrialforegoing:mycelial_disenchantment"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "6ECCDEF23944E02A"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0EA49DA8B6ECDC58"
+				item: "industrialforegoing:mycelial_ender"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "2BA5724B51952D81"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "1F3CF09563B58941"
+				item: "industrialforegoing:mycelial_explosive"
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7A6C429D2D0970AA"]
+			id: "7A1CC242F31CA182"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "37DE12550E5C4AD4"
+				item: "industrialforegoing:mycelial_frosty"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["56C8199BC1045F4A"]
+			id: "15DDA327E64D5434"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0D8D577936D03FD7"
+				item: "industrialforegoing:mycelial_halitosis"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "0394CF90E15688B8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "125FCA52A19158FB"
+				item: "industrialforegoing:mycelial_magma"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["7A6C429D2D0970AA"]
+			id: "2F176AC7CAF94B94"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "41689B33678BCF90"
+				item: "industrialforegoing:mycelial_pink"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["56C8199BC1045F4A"]
+			id: "35156825C2BDEB7F"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "61D337AE9F11174C"
+				item: "industrialforegoing:mycelial_netherstar"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "0C4F8B78A4EF3C82"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "41ECDA95E63D60BE"
+				item: "industrialforegoing:mycelial_death"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "31E45823F4804137"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "620BA2E25FFD4E83"
+				item: "industrialforegoing:mycelial_rocket"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["07E4EE788313B97E"]
+			id: "7242D883D0A56972"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6BB1C1010B8A09BC"
+				item: "industrialforegoing:mycelial_crimed"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["56C8199BC1045F4A"]
+			id: "6D46A3E6F8D360F6"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "360DABFDF1708A9E"
+				item: "industrialforegoing:mycelial_meatallurgic"
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+	]
+	title: "工业先锋-反应堆"
+}

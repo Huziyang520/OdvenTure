@@ -1,0 +1,1456 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "keji-jixiedongli"
+	group: "13C1AACD3766AB8A"
+	icon: "create:blaze_burner"
+	id: "2CBCB12585E0E406"
+	images: [
+		{
+			height: 4.0d
+			image: "ftbquests:textures/pictures/048.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			height: 4.0d
+			image: "ftbquests:textures/pictures/045.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: -9.0d
+			y: 10.0d
+		}
+		{
+			height: 4.0d
+			image: "ftbquests:textures/pictures/046.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			height: 4.0d
+			image: "ftbquests:textures/pictures/047.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.0d
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			height: 4.8d
+			image: "fancymenu:textures/widgets/checkbox/background_hover.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.8d
+			x: -9.0d
+			y: 10.0d
+		}
+		{
+			height: 4.8d
+			image: "fancymenu:textures/widgets/checkbox/background_hover.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.8d
+			x: -3.0d
+			y: 10.0d
+		}
+		{
+			height: 4.8d
+			image: "fancymenu:textures/widgets/checkbox/background_hover.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.8d
+			x: 3.0d
+			y: 10.0d
+		}
+		{
+			height: 4.8d
+			image: "fancymenu:textures/widgets/checkbox/background_hover.png"
+			order: -1
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 4.8d
+			x: 9.0d
+			y: 10.0d
+		}
+		{
+			height: 5.0d
+			image: "ftbquests:textures/pictures/021.png"
+			quest_enhance_exclude_from_box_selection: false
+			rotation: 0.0d
+			width: 3.0d
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+	order_index: 3
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["2A978DB0C17F13DD"]
+			description: [
+				"注意：机械动力&e自带极为细致且直观的教程&r，本章文字提示部分想比其他章节将&4大幅减少&r。"
+				""
+				"终局目标并要求发展本章节，但实际上本章适合很早就开始发展。"
+			]
+			icon: "create:wrench"
+			id: "1E63DA9E2F6C2B9E"
+			quest_enhance_disable_scroll_paging: false
+			size: 1.6d
+			tasks: [{
+				id: "25A64229D17DC9CB"
+				title: "机械动力"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			description: ["前期可以选择熔岩桶作为燃料，添加燃料需要用到动力臂。"]
+			id: "65CCE73402F62116"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6A9799562F817F24"
+					item: "create:empty_blaze_burner"
+					type: "item"
+				}
+				{
+					count: 9
+					id: "56520546E21F6A81"
+					item: "create:fluid_tank"
+					type: "item"
+				}
+				{
+					id: "331AAE270310B590"
+					item: "minecraft:charcoal"
+					type: "item"
+				}
+			]
+			size: 2.0d
+			tasks: [{
+				id: "03ACD8DD63B27BC6"
+				item: "create:empty_blaze_burner"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"65CCE73402F62116"
+				"04206C4A5107E9BE"
+			]
+			id: "4A20A9A12B93F504"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "736E9DEA287DA762"
+					item: "createaddition:straw"
+					type: "item"
+				}
+				{
+					id: "216A467B943E4EA6"
+					item: "minecraft:lava_bucket"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2876D4409152258B"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "50BCE8819C3B6370"
+				item: "createaddition:straw"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			id: "79AC7A50C3249DF3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4CAFF03EA54125F1"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "5CE7214B70372F27"
+				item: "create:stressometer"
+				type: "item"
+			}]
+			x: -3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			id: "07C33F6513153788"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "2D3584DB53A7463B"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "71B74D5103480B3D"
+				item: "create:speedometer"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["13308734609E6621"]
+			id: "323BFA565460DF23"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "13F9B47163D981E0"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "25F6E1991295D775"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0EA17836D5E888F1"
+				item: "create:mechanical_arm"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "1D8DD7F49DC7D2F5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 8
+					id: "43E8ECAF27FA1F01"
+					item: "alltheores:zinc_ingot"
+					type: "item"
+				}
+				{
+					count: 8
+					id: "3F34ED4C2EB17DDE"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "055A0ADFE74DD81C"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "525DDA487C8D0D0A"
+				item: "alltheores:brass_ingot"
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["70312888B14F22E0"]
+			id: "13308734609E6621"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "0244A6CD08ED0A10"
+					item: "create:precision_mechanism"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "19F021919E4FD023"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "1777195A77F8A33B"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["4BC36B291B154BDB"]
+			id: "70312888B14F22E0"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5CD7204086C8582B"
+					item: "create:deployer"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "561DFFB36D0D2E67"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "69D0D14B4DCDC12C"
+				item: "create:deployer"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "4D2C5DE25123BD5B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 12
+					id: "464FA4F25995566E"
+					item: "create:rose_quartz"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2E88FD29EC83B8AE"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "421AA0BCAE80E577"
+				item: "create:rose_quartz"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"4D2C5DE25123BD5B"
+				"25644DA17C381861"
+			]
+			id: "6F105715F1121619"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "35B05418E99C1C88"
+					item: "create:rose_quartz"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2EC835606959C18C"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "65331DF5442369E6"
+				item: "create:polished_rose_quartz"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["6F105715F1121619"]
+			id: "4BC36B291B154BDB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "4ABE75C4D6D4EB18"
+					item: "create:electron_tube"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3CEA14B9000837DB"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "524028AD40C0EBE5"
+				item: "create:electron_tube"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "25644DA17C381861"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "62304427D697BB5A"
+					item: {
+						Count: 1
+						id: "create:sand_paper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2CF085B01DE81B39"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "17672B709690C884"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "create:sandpaper"
+					}
+				}
+				title: "Any #create:sandpaper"
+				type: "item"
+			}]
+			title: "砂纸"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			id: "29610C6EA857C0E9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0B0AF6CD3ADCF4A3"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "30946843F715826B"
+				item: "create:andesite_funnel"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4BC36B291B154BDB"
+				"1D8DD7F49DC7D2F5"
+				"771ACDD35D8CF770"
+			]
+			id: "2829C2F41ECF96DD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "348DFC74F27D6733"
+					item: "create:brass_funnel"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "0CCA8CA1ECC2062B"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "088015B1FD71EABA"
+				item: "create:brass_funnel"
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1D8DD7F49DC7D2F5"]
+			id: "5600E8EF842F7061"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "735C9A5A20AC6D5F"
+					item: "alltheores:brass_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72BE1D672597032A"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "0B9B8EBF3AE86D5E"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"4BC36B291B154BDB"
+				"2F683E9B8FBD844E"
+				"771ACDD35D8CF770"
+			]
+			id: "2FA8E36AF0FF9B08"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "5124BDC339905D98"
+					item: "create:smart_chute"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "29DE84F5A07487DC"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "3148F1C11B496A9F"
+				item: "create:smart_chute"
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "04206C4A5107E9BE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5252C965121B9A95"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "36669273CB05FE1D"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "2F683E9B8FBD844E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "302DE9E66A2611B0"
+					item: "create:encased_fan"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "51792D6F2048D000"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "6F5417020E4B8C39"
+				item: "create:chute"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			description: ["锅炉可以提供大量应力。"]
+			id: "6096C9043CDF97B5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6FABF0B15E03F00B"
+					item: "create:steam_engine"
+					type: "item"
+				}
+				{
+					count: 18
+					id: "0277CB769F3C752D"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1B1DF298FE2B040D"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "4D264C1842FBFA5E"
+				item: "create:steam_engine"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			id: "27421B9A765C0467"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "6818900860B81BE6"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+				{
+					count: 16
+					id: "2802513A6239CDD0"
+					item: "create:gearbox"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "775CEE8E8A91F675"
+				item: "create:gearbox"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			id: "1035C85E2ACE79E5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3B779537F324D777"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "6A211C403EDF24DB"
+				item: "create:gearshift"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			description: ["重要的传动元件。"]
+			id: "6698D91EB14C93F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "3FB84F3F0E9EAFE0"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "114C3BB604159AE6"
+				item: "create:encased_chain_drive"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"44B63194C2879DCE"
+				"5380182C3AC79D64"
+			]
+			description: [
+				"机械动力的软管滑轮抽取的熔岩需要总共一万格以上才能视为无限抽取。"
+				""
+				"由于本整合包有跨纬度运输/访问方案（AE或者RS），你无需在主世界建造一个无限熔岩池。"
+			]
+			id: "583A01122732A03E"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "0BBEEBCFC5B9EAAF"
+				title: "无限熔岩"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5C500A8558BA6817"]
+			description: ["甚至可以作为一种物流方案。"]
+			id: "44B63194C2879DCE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "25F340EB2F667776"
+					item: "create:item_drain"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1340EECA0901EF7E"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "42D27107D9A1DEF8"
+				item: "create:item_drain"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5C500A8558BA6817"]
+			id: "5380182C3AC79D64"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "36B6696D1ACE7A35"
+					item: "create:spout"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "335A8A19219C5199"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "736AA8B0592C7870"
+				item: "create:spout"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5C500A8558BA6817"]
+			id: "0D44DE55786261CC"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "1F4CF9A9BFD91AC1"
+					item: "create:hose_pulley"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4E13EA20DE3B2BB8"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "09652077DC136746"
+				item: "create:hose_pulley"
+				type: "item"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			id: "5C500A8558BA6817"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "6F4409F20AA65193"
+					item: "alltheores:copper_plate"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "6DB00B264764D1AA"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "20951F0D2526856B"
+				item: "create:copper_casing"
+				type: "item"
+			}]
+			x: 0.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			description: ["“黄铜”级别的元件（漏斗，溜槽）等支持过滤并设置数量。用列表过滤器可设置多种物品。"]
+			id: "765B96F3351AFC5E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "79CC5DFF1C6A0F81"
+					item: "create:filter"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "02A952484C09D8D9"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "17144E7C2C8A3BCC"
+				item: "create:filter"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["13308734609E6621"]
+			id: "24430C83D164AB8E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "329FF3B3F717D769"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "3FF655F4898E0A0A"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [{
+				id: "112EACAB1461BDA6"
+				item: "create:rotation_speed_controller"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"5600E8EF842F7061"
+				"4BC36B291B154BDB"
+			]
+			id: "104AD10CC840AD8E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "55FFBA576C45E102"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "31D883799C35BDCD"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			size: 1.6d
+			tasks: [{
+				id: "4C419F9D76BE5545"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6EEBE24DA7ECF7B2"]
+			id: "3C4AB38214F75FB3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1D080D315CF26D5C"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "68B477FB2C5F4039"
+				item: "create:sequenced_gearshift"
+				type: "item"
+			}]
+			x: 22.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			description: [
+				"横向或竖向摆放均可。"
+				""
+				"竖向摆放可用安山/黄铜漏斗侧向输入。"
+			]
+			id: "72A115C7090D00A9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 16
+					id: "6549FC9041A4EBC5"
+					item: "create:andesite_alloy"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "1C66E0143BC792B4"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+				{
+					id: "3E0A34138609A54F"
+					item: "create:crushed_raw_iron"
+					type: "item"
+				}
+				{
+					id: "5927A9F42C926804"
+					item: "create:crushed_raw_gold"
+					type: "item"
+				}
+				{
+					id: "1705AA94D77ABA67"
+					item: "create:crushed_raw_copper"
+					type: "item"
+				}
+				{
+					id: "2EFF03468B3D6535"
+					item: "create:crushed_raw_zinc"
+					type: "item"
+				}
+				{
+					id: "6678C25D429E2117"
+					item: "create:crushed_raw_osmium"
+					type: "item"
+				}
+				{
+					id: "1776501E4EB5BAAD"
+					item: "create:crushed_raw_silver"
+					type: "item"
+				}
+				{
+					id: "449454D6439D04E9"
+					item: "create:crushed_raw_tin"
+					type: "item"
+				}
+				{
+					id: "1E9157F6577EC849"
+					item: "create:crushed_raw_lead"
+					type: "item"
+				}
+				{
+					id: "5D429F2A21C5E0F7"
+					item: "create:crushed_raw_aluminum"
+					type: "item"
+				}
+				{
+					id: "3A3FF619D8E5FF4A"
+					item: "create:crushed_raw_uranium"
+					type: "item"
+				}
+				{
+					id: "5C2B58AAA9D2D243"
+					item: "create:crushed_raw_nickel"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "3BA802715BA55858"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			x: 8.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			id: "679ECD2AE3C8B2A8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					exclude_from_claim_all: true
+					id: "0BF1E165400F53DF"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+				{
+					id: "5C56F21162A41D94"
+					item: "create_power_loader:andesite_chunk_loader"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "6158D86DF3B3BE74"
+					item: "minecraft:ghast_tear"
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "6ACDB278F6E630B2"
+				item: "create_power_loader:empty_brass_chunk_loader"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			description: ["这下不缺应力了。"]
+			id: "2D76C08BB6C1A940"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "602D06AD36B87743"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "23E91530155CD78D"
+				item: "createaddition:electric_motor"
+				type: "item"
+			}]
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			id: "61EE312FB0460B8D"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0CE5CB3D9904A1E2"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "69AEEEBFD75F1090"
+				item: "createaddition:alternator"
+				type: "item"
+			}]
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			id: "4CFDC1BEC8943C94"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5A778AE0993E8844"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "0334A2827D832E0C"
+				item: {
+					Count: 1
+					id: "create:extendo_grip"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["104AD10CC840AD8E"]
+			id: "2DCC760EB2BC618B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "534642900ED5FBA8"
+				table_id: 8808931118034944070L
+				type: "random"
+			}]
+			tasks: [{
+				id: "19CE0F4B8DE2C79F"
+				item: {
+					Count: 1
+					id: "create:potato_cannon"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6C93DB8D59C3BF72"]
+			description: ["搭配水车、动力轴承、移动式存储接口可以制作一个简单的自动树场。很简单，但效率并不低。"]
+			id: "0FFD4F1B5EC83D9A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "16D7C3088597B39C"
+					item: "minecraft:spruce_sapling"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "4C703FC7C356D9A8"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			subtitle: "树场"
+			tasks: [{
+				id: "4DCFB9C56DC31C9B"
+				item: "create:mechanical_saw"
+				type: "item"
+			}]
+			x: 17.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6C93DB8D59C3BF72"]
+			description: [""]
+			id: "15DAA22C213FAD99"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "05A0106C413D0449"
+					item: "occultism:datura_seeds"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "72A54D5E01C70B1F"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			subtitle: "农场"
+			tasks: [{
+				id: "61A571E5B4B4F16C"
+				item: "create:mechanical_harvester"
+				type: "item"
+			}]
+			x: 19.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["6C93DB8D59C3BF72"]
+			description: ["用于来回运动得收割设备，可搭配&e可编程齿轮箱&r使用。"]
+			id: "627A2120A212BD64"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "575D03C58EC4F993"
+					item: "create:redstone_contact"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "78D579C7CD651531"
+					table_id: 8808931118034944070L
+					type: "random"
+				}
+			]
+			tasks: [
+				{
+					id: "27E559942DA4FE5E"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+				{
+					id: "2FC2364C9381C441"
+					item: "create:gantry_shaft"
+					type: "item"
+				}
+			]
+			title: "起重机"
+			x: 18.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			id: "0D23D50D2CBCA696"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "680D30C972CE30F5"
+					item: "create:mechanical_bearing"
+					type: "item"
+				}
+				{
+					id: "2F3F090736380B6D"
+					item: "minecraft:slime_ball"
+					type: "item"
+				}
+			]
+			subtitle: "自动化工厂重要组件"
+			tasks: [{
+				id: "37384CFB600F9557"
+				item: "create:mechanical_bearing"
+				type: "item"
+			}]
+			x: -5.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			description: ["可互相自动连接为动态结构的一部分，省了强力胶。"]
+			id: "7AC37A357A4D1F7A"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "28FE0741DE3182CC"
+				item: "create:linear_chassis"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0D06970C8FAB8D89"
+					item: "create:linear_chassis"
+					type: "item"
+				}
+				{
+					id: "409486A360A6FF25"
+					item: "create:secondary_linear_chassis"
+					type: "item"
+				}
+			]
+			x: -5.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["7EA62305EBE758B5"]
+			description: ["远距离传输应力。准备一些锁链。"]
+			id: "7DA50D3D9EB0A59E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					id: "786DDCCC36EA2C9B"
+					item: "create:chain_conveyor"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "040126C88E9A47FB"
+					item: "minecraft:chain"
+					random_bonus: 4
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "34632F67C23526E5"
+				item: "create:chain_conveyor"
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["37FE9E3571B88646"]
+			id: "50A52248255E8CF5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 4
+				id: "3964C86D5F296B79"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			tasks: [{
+				id: "1EC311074C4F9D1E"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			id: "37FE9E3571B88646"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 16
+				id: "05E9869F41E789BD"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			tasks: [{
+				id: "479B9A3B0C1C92DB"
+				item: "create:fluid_pipe"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			id: "00FAEE08E241AB41"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "59487271489903C1"
+				item: "create:item_vault"
+				type: "item"
+			}]
+			tasks: [{
+				id: "2461771C80FC35F7"
+				item: "create:item_vault"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			description: [""]
+			id: "28881DC6470A9708"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "2E242F494F703BAD"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			tasks: [{
+				id: "080E6C3D54B9CB1C"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "机械动力"
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			id: "53386AA3620828A5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 32
+				id: "484621E02C40ACB8"
+				item: "create:shaft"
+				random_bonus: 32
+				type: "item"
+			}]
+			tasks: [{
+				id: "62C705C32CF27653"
+				item: "create:shaft"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			description: [""]
+			id: "771ACDD35D8CF770"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3A61E483B49763AE"
+				item: "minecraft:kelp"
+				type: "item"
+			}]
+			subtitle: "多“思索”。"
+			tasks: [{
+				id: "467095265A42765E"
+				title: "机械"
+				type: "checkmark"
+			}]
+			title: "物流元件"
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["771ACDD35D8CF770"]
+			id: "08D6E73495CC8CA1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				count: 8
+				id: "3851212CCC7D546F"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			tasks: [{
+				id: "55D244AA7D387AE0"
+				item: "create:fluid_tank"
+				type: "item"
+			}]
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1E63DA9E2F6C2B9E"]
+			id: "7EA62305EBE758B5"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "2D5AA59CECA895BD"
+				title: "传动元件"
+				type: "checkmark"
+			}]
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "6C93DB8D59C3BF72"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "28958C51FFB4CD66"
+				title: "功能模块"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: 4.5d
+		}
+		{
+			id: "6EEBE24DA7ECF7B2"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "6CC78451915F3DC3"
+				title: "控制设备"
+				type: "checkmark"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6EEBE24DA7ECF7B2"]
+			id: "7ACF3FC7F1A56D22"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "269D9B5B8BE17DF4"
+				item: "create:redstone_link"
+				type: "item"
+			}]
+			x: 22.5d
+			y: 4.5d
+		}
+	]
+	title: "机械动力"
+}
